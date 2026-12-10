@@ -1,0 +1,47 @@
+{
+  "name": "Inbound Content Marketing",
+  "containerId": "inbound-content-marketing-container",
+  "image": "assets/img/products/inbound-content-marketing.jpeg",
+  "overview": "Where our SEO service handles the technical side of ranking — site structure, page speed, metadata — this is about the substance that actually earns those rankings: blog posts, guides, and whitepapers that genuinely answer questions your prospective customers are searching for. Content built to demonstrate real expertise tends to outperform content built purely to hit a word count, both with readers and with search engines evaluating whether a page is actually useful.",
+  "additionalInfo": "The compounding value here is real but slow — a well-written guide can keep bringing in traffic and leads years after it's published, which is the opposite of paid advertising's stop-the-moment-you-stop-paying dynamic. We plan content around topics with lasting relevance to your business, not short-lived trends.",
+  "keyBenefits": [
+    "Increased Organic Traffic – SEO-optimized content that ranks higher in search engines.",
+    "Enhanced Brand Authority – Position your brand as a thought leader in your industry.",
+    "Lead Nurturing & Engagement – Convert visitors into loyal customers with valuable content.",
+    "Multi-Platform Reach – Distribute content across blogs, social media, email, and more.",
+    "Data-Driven Optimization – Improve content strategy with performance analytics and insights."
+  ],
+  "keyFeatures": [
+    "SEO-Optimized Blog Writing & Article Creation",
+    "Video Content Production for Engagement & Awareness",
+    "eBooks, Whitepapers & Lead Magnet Content Creation",
+    "Email & Social Media Content Strategy for Lead Nurturing",
+    "AI-Powered Content Analysis & Performance Tracking"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Content That Converts",
+      "text": "Engage your audience with valuable content that builds trust and drives sales."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Scalable & Evergreen Marketing",
+      "text": "Create high-impact content that continues to attract and convert leads over time."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does inbound content marketing drive business growth?",
+      "answer": "By answering the questions your prospective customers are already searching for, content builds trust and organic traffic that compounds over time rather than disappearing the moment a campaign budget runs out."
+    },
+    {
+      "question": "What types of content do you create?",
+      "answer": "Blog articles, guides, whitepapers, and lead magnets — the format depends on which best demonstrates real expertise on a given topic rather than defaulting to one content type across everything."
+    },
+    {
+      "question": "Can inbound content marketing help with lead generation?",
+      "answer": "Yes — well-targeted content is one of the more efficient lead-generation channels precisely because it earns attention rather than interrupting for it, though it works on a longer timeline than paid campaigns."
+    }
+  ]
+}

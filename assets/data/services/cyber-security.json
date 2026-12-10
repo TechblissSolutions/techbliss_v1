@@ -1,0 +1,56 @@
+{
+  "name": "Cyber Security",
+  "containerId": "cybersecurity-container",
+  "image": "assets/img/products/cyber-security.jpeg",
+  "overview": "Most breaches don't start with a sophisticated exploit — they start with a convincing phishing email that one tired employee clicks on a Monday morning. Our cyber security work starts by assessing where a business is actually exposed: unpatched endpoints, weak email filtering, admin accounts without MFA, and staff who've never seen what a phishing attempt looks like. From there we put layered protection in place across email, endpoints, and cloud accounts, and run an incident response plan so if something does get through, there's already a process instead of a scramble.",
+  "additionalInfo": "A one-time security setup goes stale — new threats, new staff, new devices. That's why this includes ongoing monitoring and periodic reassessment rather than a single install-and-forget project, plus phishing-simulation exercises so staff recognize a real attempt instead of learning the hard way. We're based in East Delhi and run cyber security assessments for businesses across Delhi NCR, Ghaziabad, and Noida.",
+  "comparisonTable": {
+    "headers": ["Layer", "Common risk", "What we set up"],
+    "rows": [
+      ["Email", "Phishing and business email compromise", "Anti-phishing filters, MFA, and staff simulation training"],
+      ["Endpoints", "Unpatched devices and malware", "Endpoint protection and patch management"],
+      ["Cloud accounts", "Account takeover on Google Workspace / Microsoft 365", "Conditional access and admin-level monitoring"],
+      ["Incident response", "No plan when something does get through", "A documented response process instead of a scramble"]
+    ]
+  },
+  "lastUpdated": "16 July 2026",
+  "keyBenefits": [
+    "Advanced Threat Protection – AI-driven security solutions to detect and mitigate risks",
+    "Data Encryption & Compliance – Secure sensitive business data and meet industry standards",
+    "Email & Network Security – Protect corporate email and IT networks from phishing & malware",
+    "24/7 Monitoring – Continuous security monitoring to prevent cyber attacks"
+  ],
+  "keyFeatures": [
+    "Cyber Threat Detection & Response",
+    "Firewall & Endpoint Security Management",
+    "Cloud Security for Google Workspace & Microsoft 365",
+    "Data Encryption & Compliance Solutions",
+    "24/7 Incident Response & Security Audits"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Comprehensive Protection",
+      "text": "Advanced security measures to protect against cyber threats and data breaches."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Cyber Support",
+      "text": "Expert assistance for security monitoring, threat mitigation, and IT protection."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is Cyber Security important for my business?",
+      "answer": "Most attacks target people, not just infrastructure — a convincing phishing email or a reused password is usually enough. Layered protection across email, endpoints, and account access closes the gaps a single tool can't cover on its own."
+    },
+    {
+      "question": "Do you provide Cyber Security solutions for cloud platforms?",
+      "answer": "Yes — we configure security settings within Google Workspace, Microsoft 365, and similar platforms directly, since cloud account takeovers are one of the more common attack paths now."
+    },
+    {
+      "question": "Can you help with compliance and security audits?",
+      "answer": "Yes, we run security posture assessments and identify gaps against relevant compliance standards, then prioritize fixes by actual risk rather than a generic checklist."
+    }
+  ]
+}

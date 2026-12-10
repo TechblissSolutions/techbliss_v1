@@ -1,0 +1,47 @@
+{
+  "name": "Employee Training",
+  "containerId": "employee-training-container",
+  "image": "assets/img/products/employee-training.jpeg",
+  "overview": "Buying software licenses without training the people using them is the most common way a technology investment underdelivers — a team given Microsoft 365 or a new CRM without proper onboarding will use maybe a third of what they're paying for. We run structured training across cloud tools, cybersecurity awareness, and whatever platform-specific software the business runs, scoped to actual job roles rather than one generic session for the whole company regardless of what each person's day-to-day work involves.",
+  "additionalInfo": "New hires and long-tenured staff need different training entirely — an onboarding crash course for someone new versus closing specific gaps for a team that's used a tool for years but never learned its more advanced features. We adjust the format (online, in-person, or hybrid) and depth to match which of those two situations we're actually addressing.",
+  "keyBenefits": [
+    "Enhanced Productivity – Equip employees with the latest digital skills and tools.",
+    "Customized Training Modules – Tailored courses based on your business needs.",
+    "Cybersecurity Awareness – Train employees to protect data and prevent cyber threats.",
+    "Cloud & IT Training – Improve adoption of cloud solutions like Google Workspace and Microsoft 365.",
+    "Flexible Learning – Online, on-premise, and hybrid training options available."
+  ],
+  "keyFeatures": [
+    "Google Workspace & Microsoft 365 Training – 60+ Modules",
+    "Cybersecurity Awareness & IT Best Practices",
+    "Cloud Computing & Digital Transformation Training",
+    "Customized Training Programs for Businesses",
+    "24/7 Support & Training Assistance"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Skill Enhancement",
+      "text": "Upskill employees with the latest technology and best industry practices."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Increased Efficiency",
+      "text": "Boost workplace productivity with structured and practical training programs."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What types of employee training programs do you offer?",
+      "answer": "General technology onboarding, cybersecurity awareness, and cloud tool adoption — for Google Workspace-specific training in depth, see our dedicated G-Suite Training service below."
+    },
+    {
+      "question": "Is your training suitable for all employee levels?",
+      "answer": "Yes — sessions are scoped by role and existing familiarity, since training a team that's never used cloud tools before looks different from upskilling staff who already have the basics down."
+    },
+    {
+      "question": "Can training be customized for our company's needs?",
+      "answer": "Yes, training is built around the specific tools and workflows your business actually uses, not a fixed generic curriculum."
+    }
+  ]
+}

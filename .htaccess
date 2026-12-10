@@ -1,0 +1,81 @@
+# Force HTTPS
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} off
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Force non-www (matches every page's canonical tag, which already points
+  # at the bare techbliss.in domain) -- avoids splitting SEO signals/backlinks
+  # between the www and non-www versions of the same URL.
+  RewriteCond %{HTTPS} on
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^(.*)$ https://%1/$1 [L,R=301]
+
+  # Old flat Google Workspace city/reseller URLs -> new /google-workspace/ folder structure
+  RewriteRule ^google-workspace-reseller-india\.html?$ /google-workspace/india/google-workspace-reseller-india.html [R=301,L]
+  RewriteRule ^google-workspace-reseller-noida\.html?$ /google-workspace/google-workspace-reseller-noida.html [R=301,L]
+  RewriteRule ^google-workspace-renewal-noida\.html?$ /google-workspace/google-workspace-renewal-noida.html [R=301,L]
+  RewriteRule ^google-workspace-reseller-gurgaon\.html?$ /google-workspace/google-workspace-reseller-gurgaon.html [R=301,L]
+  RewriteRule ^google-workspace-renewal-gurgaon\.html?$ /google-workspace/google-workspace-renewal-gurgaon.html [R=301,L]
+  RewriteRule ^google-workspace-reseller-ghaziabad\.html?$ /google-workspace/google-workspace-reseller-ghaziabad.html [R=301,L]
+  RewriteRule ^google-workspace-renewal-ghaziabad\.html?$ /google-workspace/google-workspace-renewal-ghaziabad.html [R=301,L]
+  RewriteRule ^google-workspace-reseller-east-delhi\.html?$ /google-workspace/google-workspace-reseller-east-delhi.html [R=301,L]
+  RewriteRule ^google-workspace-renewal-east-delhi\.html?$ /google-workspace/google-workspace-renewal-east-delhi.html [R=301,L]
+
+  # Extensionless URLs -> real .html file (e.g. /google-workspace -> /google-workspace.html)
+  # Skipped entirely for /blog, since that's the separate WordPress install.
+  RewriteCond %{REQUEST_URI} !^/blog
+  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]+$
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}.html -f
+  RewriteRule ^(.*?)/?$ /$1.html [R=301,L]
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Content-Security-Policy "default-src 'self' https: wss: data: blob: 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self'"
+</IfModule>
+
+# Browser caching -- images/fonts/CSS/JS are all versionless filenames here
+# (no cache-busting hash), so a long max-age plus a short revalidatable HTML
+# lifetime is the safe split: static assets get cached hard, pages themselves
+# stay fresh.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType application/font-woff "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(jpg|jpeg|png|webp|gif|svg|ico|woff|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# Gzip compression -- cuts transfer size (and therefore response time) for
+# every text-based asset; images are already compressed formats so excluded.
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css
+  AddOutputFilterByType DEFLATE application/javascript text/javascript
+  AddOutputFilterByType DEFLATE application/json application/xml
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>

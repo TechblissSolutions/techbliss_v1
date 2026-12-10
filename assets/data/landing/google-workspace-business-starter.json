@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Google Workspace Business Starter",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Business Starter</span> for Startups and Small Teams",
+    "subheading": "Custom-domain Gmail, 30 GB storage per user, Google Meet for up to 100 participants, and Gemini in Gmail — the entry point into Google Workspace, provisioned and supported by TechBliss Solutions, an authorized reseller in India.",
+    "trustBadges": [
+      { "icon": "fas fa-envelope", "text": "Custom Domain Email" },
+      { "icon": "fas fa-hdd", "text": "30 GB Storage / User" },
+      { "icon": "fas fa-video", "text": "100-Participant Meet" },
+      { "icon": "fas fa-magic", "text": "Gemini in Gmail" }
+    ],
+    "primaryCta": { "text": "Get Business Starter Pricing", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "30GB", "label": "Storage Per User" },
+      { "value": "100", "label": "Meet Participants" },
+      { "value": "₹144", "label": "Per User / Month" },
+      { "value": "24/7", "label": "Admin Support" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who Business Starter Is For",
+    "title": "Google Workspace Business Starter: The Right First Step for New Domains",
+    "text": "Most very small teams and early-stage startups don't need 2 TB of storage or advanced compliance controls on day one — they need a professional @yourcompany.com email address, a shared calendar, and video calls that don't cap out at a handful of participants. Business Starter covers exactly that: custom domain Gmail, 30 GB of pooled storage per user, Google Meet for up to 100 participants, and Gemini built into Gmail for drafting and summarizing email. As your Google Workspace reseller, TechBliss handles domain verification, DNS records, and mailbox setup so a brand-new company can be sending professional email within a day, with a clear upgrade path to Business Standard once storage needs grow.",
+    "cards": [
+      {
+        "icon": "fas fa-envelope",
+        "title": "Custom Domain Email",
+        "text": "Professional @yourcompany.com Gmail addresses instead of a free consumer email account, set up with proper DNS from day one."
+      },
+      {
+        "icon": "fas fa-hdd",
+        "title": "30 GB Storage Per User",
+        "text": "Pooled storage across Gmail and Drive, sized for small teams before file volumes grow enough to need Business Standard's 2 TB."
+      },
+      {
+        "icon": "fas fa-video",
+        "title": "Meet for Up to 100 Participants",
+        "text": "Video calls, screen sharing, and calendar-linked scheduling suitable for client calls and internal meetings alike."
+      },
+      {
+        "icon": "fas fa-magic",
+        "title": "Gemini in Gmail",
+        "text": "AI-assisted drafting and email summarization built into Gmail, without needing a higher-tier license."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What's Included",
+    "title": "Everything Provisioned With Your Business Starter License",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "Business Starter License Setup", "text": "Licenses provisioned under one consolidated invoice, sized exactly to your headcount from day one." },
+      { "icon": "fas fa-globe", "title": "Domain Verification & DNS", "text": "MX, SPF, DKIM, and DMARC records configured and verified so custom-domain email works correctly and lands in inboxes." },
+      { "icon": "fas fa-envelope", "title": "Mailbox Provisioning", "text": "Individual mailboxes created and configured for every team member, with groups and aliases set up as needed." },
+      { "icon": "fas fa-video", "title": "Meet & Calendar Setup", "text": "Google Meet and Calendar configured for scheduling, with guidance on running meetings for up to 100 participants." },
+      { "icon": "fas fa-magic", "title": "Gemini in Gmail Onboarding", "text": "Staff walked through Gemini's drafting and summarization features inside Gmail so the tools get used from week one." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Locked accounts, DNS issues, or admin console questions handled around the clock, not just during business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Business Starter Pricing",
+    "title": "Google Workspace Business Starter Pricing Through TechBliss",
+    "text": "Business Starter is priced at ₹144 per user, per month through TechBliss — the same reseller-quoted rate shown across our pricing and comparison pages, with domain setup, mailbox provisioning, and support included rather than billed separately.",
+    "plans": [
+      {
+        "name": "Business Starter",
+        "price": "₹144",
+        "period": "user/month",
+        "desc": "This plan — for small teams just starting their first business domain",
+        "features": ["30 GB storage per user", "Gmail with custom domain", "Meet for up to 100 participants", "Standard admin console"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Choose Starter", "href": "#contact" }
+      },
+      {
+        "name": "Business Standard",
+        "price": "₹738",
+        "period": "user/month",
+        "desc": "For growing teams that have outgrown 30 GB of storage",
+        "features": ["2 TB storage per user", "Meet recording included", "Up to 150 participants", "eSignature & Gemini included"],
+        "cta": { "text": "See Business Standard", "href": "google-workspace-business-standard.html" }
+      },
+      {
+        "name": "Business Plus",
+        "price": "₹1,380",
+        "period": "user/month",
+        "desc": "For teams that need Vault eDiscovery and endpoint management",
+        "features": ["5 TB storage per user", "Attendance tracking in Meet", "Vault for eDiscovery", "Advanced endpoint management"],
+        "cta": { "text": "See Business Plus", "href": "google-workspace-business-plus.html" }
+      },
+      {
+        "name": "Enterprise Plus",
+        "price": "Custom",
+        "period": "",
+        "desc": "For larger organizations needing advanced compliance controls",
+        "features": ["Storage as needed", "Up to 1,000 Meet participants", "DLP & noise cancellation", "Dedicated account manager"],
+        "cta": { "text": "See Enterprise Plus", "href": "google-workspace-enterprise-plus.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Business Starter Clients Have Achieved With TechBliss",
+    "items": [
+      { "value": "30GB", "label": "Storage Per User Delivered" },
+      { "value": "100", "label": "Max Meet Participants" },
+      { "value": "24hr", "label": "Average Domain Go-Live Time" },
+      { "value": "100%", "label": "Domains Verified First Attempt" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Features Bundled Into Business Starter",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Gmail (Custom Domain)" },
+      { "icon": "fas fa-hdd", "text": "Drive (30GB/user)" },
+      { "icon": "fas fa-file-alt", "text": "Docs" },
+      { "icon": "fas fa-table", "text": "Sheets" },
+      { "icon": "fas fa-video", "text": "Meet (100 participants)" },
+      { "icon": "fas fa-calendar-alt", "text": "Calendar" },
+      { "icon": "fas fa-magic", "text": "Gemini in Gmail" },
+      { "icon": "fas fa-users-cog", "text": "Admin Console" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Startups Choose TechBliss for Business Starter Setup",
+    "text": "Business Starter is often a new company's very first piece of IT infrastructure, and getting the domain and DNS setup wrong on day one causes headaches for months. As your Google Workspace reseller, we handle domain verification, mailbox provisioning, and email deliverability configuration correctly the first time, and we're the same team you call when it's time to upgrade to Business Standard.",
+    "cta": { "text": "Set Up Your Domain", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-certificate", "title": "Authorized Reseller Status", "text": "Business Starter licenses provisioned directly through Google's partner program, not a third-party markup layer." },
+      { "icon": "fas fa-clock", "title": "24/7 Unlimited Support", "text": "DNS issues, mailbox errors, or console questions get a response around the clock, even for a brand-new domain." },
+      { "icon": "fas fa-globe", "title": "Correct DNS the First Time", "text": "MX, SPF, DKIM and DMARC configured properly at setup so your email lands in inboxes, not spam folders." },
+      { "icon": "fas fa-arrow-up", "title": "Clear Upgrade Path", "text": "When 30 GB starts feeling tight, we move you to Business Standard without re-onboarding your entire domain." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person walkthroughs across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated account contact from day one instead of a rotating support queue for a brand-new business." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Business Starter Onboarding Process",
+    "steps": [
+      { "title": "Domain & Headcount Assessment", "text": "We confirm Business Starter's 30 GB and feature set actually fit your current team size and usage." },
+      { "title": "Domain Verification & DNS Setup", "text": "MX, SPF, DKIM, and DMARC records configured and verified before any mailbox goes live." },
+      { "title": "Mailbox & Meet Provisioning", "text": "Individual mailboxes, groups, and Meet/Calendar access set up for every team member." },
+      { "title": "Gemini Training & Ongoing Support", "text": "Staff shown how to use Gemini in Gmail, followed by 24/7 support as the team grows." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Fit Business Starter",
+    "items": [
+      { "icon": "fas fa-rocket", "text": "Early-Stage Startups" },
+      { "icon": "fas fa-building", "text": "Small Businesses & SMBs" },
+      { "icon": "fas fa-briefcase", "text": "Freelancers & Consultants" },
+      { "icon": "fas fa-shopping-bag", "text": "Small E-commerce Sellers" },
+      { "icon": "fas fa-home", "text": "Independent Real Estate Agents" },
+      { "icon": "fas fa-paint-brush", "text": "Creative Studios" },
+      { "icon": "fas fa-graduation-cap", "text": "Coaching & Training Businesses" },
+      { "icon": "fas fa-store", "text": "Local Retail & Services" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Business Starter, Set Up by TechBliss",
+    "items": [
+      { "quote": "We were a two-person startup running on a free Gmail account. TechBliss got our custom domain email live in a day and it made us look like a real company overnight.", "name": "Rohit Malhotra", "role": "Co-Founder, Noida" },
+      { "quote": "The DNS setup was the part I was dreading, and TechBliss just handled it. Our emails were landing in spam before, and that got fixed as part of the onboarding.", "name": "Priya Sinha", "role": "Operations Lead, East Delhi" },
+      { "quote": "Business Starter was the right size for our five-person team, and TechBliss was upfront that we didn't need Business Standard yet. That honesty is why we stayed with them.", "name": "Arjun Bhatia", "role": "Founder, Ghaziabad" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Business Starter",
+    "items": [
+      { "question": "How much storage does Google Workspace Business Starter include per user?", "answer": "Business Starter includes 30 GB of pooled storage per user across Gmail and Drive, suitable for small teams before file volumes grow large enough to need Business Standard's 2 TB." },
+      { "question": "Does Business Starter include a custom domain email address?", "answer": "Yes, Business Starter includes professional Gmail on your own domain (such as you@yourcompany.com), along with proper DNS configuration for deliverability." },
+      { "question": "How many participants can join a Google Meet call on Business Starter?", "answer": "Business Starter supports Google Meet calls with up to 100 participants, though it does not include Meet recording, which is available from Business Standard upward." },
+      { "question": "Is Gemini included in Business Starter?", "answer": "Yes, Gemini is available in Gmail on Business Starter for AI-assisted drafting and summarization, though the broader Gemini features across Docs, Sheets, and Slides are reserved for higher tiers." },
+      { "question": "What is the price of Google Workspace Business Starter through TechBliss?", "answer": "Business Starter is priced at ₹144 per user, per month through TechBliss, with domain setup, mailbox provisioning, and support included in that quote." },
+      { "question": "How is Business Starter different from Business Standard?", "answer": "Business Standard adds 2 TB of storage per user (versus 30 GB), Meet recording, 150-participant meetings, built-in eSignature, and broader Gemini access across Docs, Sheets, Slides and Meet." },
+      { "question": "Can we upgrade from Business Starter to Business Standard later?", "answer": "Yes, as your reseller we handle tier upgrades directly, adjusting billing and storage without requiring you to re-onboard your entire domain." },
+      { "question": "Is Business Starter suitable for a brand-new company with no existing email?", "answer": "Yes, it's specifically designed for this — we handle domain verification and DNS setup so a new company can be sending professional email within a day of signing up." },
+      { "question": "Do you support Business Starter clients outside Delhi NCR?", "answer": "Yes, while we're based in East Delhi and work closely with clients across Delhi NCR, Noida, and Ghaziabad, our Business Starter support is remote-first and available to businesses anywhere in India." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Get Your Team on Google Workspace Business Starter?",
+    "text": "Get a free domain and setup assessment for Business Starter from a Google Workspace reseller that answers the phone — no obligation, just a clear plan to get your custom-domain email live.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare Workspace Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Other Google Workspace Plans & Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "Compare All Workspace Plans", "href": "google-workspace-comparison.html" },
+      { "icon": "fas fa-rupee-sign", "text": "Google Workspace Pricing", "href": "google-workspace-pricing.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-hdd", "text": "Business Standard (2TB & eSignature)", "href": "google-workspace-business-standard.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Plus (5TB & Vault)", "href": "google-workspace-business-plus.html" },
+      { "icon": "fas fa-building", "text": "Enterprise Plus (Custom)", "href": "google-workspace-enterprise-plus.html" },
+      { "icon": "fas fa-server", "text": "Enterprise Standard (Custom)", "href": "google-workspace-enterprise-standard.html" },
+      { "icon": "fas fa-users", "text": "Essentials (No Gmail)", "href": "google-workspace-essentials.html" },
+      { "icon": "fas fa-user-hard-hat", "text": "Frontline Starter", "href": "google-workspace-frontline-starter.html" },
+      { "icon": "fas fa-user-shield", "text": "Frontline Standard", "href": "google-workspace-frontline-standard.html" }
+    ]
+  }
+}

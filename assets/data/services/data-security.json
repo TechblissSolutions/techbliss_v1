@@ -1,0 +1,46 @@
+{
+  "name": "Data Security",
+  "containerId": "data-security-container",
+  "image": "assets/img/products/data-security.jpeg",
+  "overview": "Data security is less about firewalls and more about a simple question: who can actually open this file, and should they be able to? We start by mapping where sensitive data lives — customer records, financial files, contracts — and setting up role-based access so people only reach what their job requires, not the whole shared drive by default. Encryption gets applied both at rest and in transit, and for businesses handling regulated data, retention and access policies are set up to match the compliance standard that actually applies to them rather than a generic template.",
+  "additionalInfo": "Access control decays over time if nobody maintains it — a contractor's account stays active after the project ends, a shared password never gets rotated. Reviews are built into the ongoing relationship, not treated as a one-time setup task, so permissions stay matched to who's actually still with the business.",
+  "keyBenefits": [
+    "End-to-End Encryption – Secure sensitive business data with advanced encryption techniques",
+    "Access Control & Identity Management – Implement role-based permissions and multi-factor authentication",
+    "Cloud & Email Security – Safeguard corporate data on Google Workspace, Microsoft 365, and Zoho",
+    "Backup & Disaster Recovery – Ensure business continuity with secure data backup solutions"
+  ],
+  "keyFeatures": [
+    "Data Encryption & Secure Storage",
+    "Multi-Factor Authentication & Access Management",
+    "Cloud Security for Google Workspace, Microsoft 365 & Zoho",
+    "Data Loss Prevention (DLP) & Compliance Management",
+    "24/7 Monitoring & Incident Response"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Robust Data Protection",
+      "text": "Implement enterprise-grade security measures to prevent data breaches and leaks."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Security Monitoring",
+      "text": "Continuous monitoring and threat detection to ensure data integrity and compliance."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is Data Security important for businesses?",
+      "answer": "Beyond the direct cost of a breach, most industries now carry compliance and contractual obligations around how customer and financial data is handled — access control and encryption aren't optional extras, they're what those obligations actually require."
+    },
+    {
+      "question": "Can you secure our cloud data in Google Workspace and Microsoft 365?",
+      "answer": "Yes — role-based access, sharing restrictions, and data loss prevention rules are configured directly within whichever platform your business already runs."
+    },
+    {
+      "question": "Do you provide backup and disaster recovery solutions?",
+      "answer": "Yes, see our dedicated Backup & Archiving service for the specifics — this Data Security service focuses on access control and encryption, while backup and recovery planning is handled as its own piece."
+    }
+  ]
+}

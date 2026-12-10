@@ -1,0 +1,257 @@
+[
+  {
+    "key": "googleWorkspace",
+    "containerId": "google-container",
+    "file": "assets/data/services/google-workspace.json"
+  },
+  {
+    "key": "microsoft365",
+    "containerId": "microsoft-container",
+    "file": "assets/data/services/microsoft365.json"
+  },
+  {
+    "key": "zohoMail",
+    "containerId": "zoho-container",
+    "file": "assets/data/services/zoho-mail.json"
+  },
+  {
+    "key": "hybridMail",
+    "containerId": "hybrid-container",
+    "file": "assets/data/services/hybrid-mail.json"
+  },
+  {
+    "key": "cyberSecurity",
+    "containerId": "cybersecurity-container",
+    "file": "assets/data/services/cyber-security.json"
+  },
+  {
+    "key": "dataSecurity",
+    "containerId": "data-security-container",
+    "file": "assets/data/services/data-security.json"
+  },
+  {
+    "key": "networkSecurity",
+    "containerId": "network-security-container",
+    "file": "assets/data/services/network-security.json"
+  },
+  {
+    "key": "backupArchiving",
+    "containerId": "backup-archiving-container",
+    "file": "assets/data/services/backup-archiving.json"
+  },
+  {
+    "key": "googleCloudPlatform",
+    "containerId": "gcp-container",
+    "file": "assets/data/services/google-cloud-platform.json"
+  },
+  {
+    "key": "microsoftAzure",
+    "containerId": "azure-container",
+    "file": "assets/data/services/microsoft-azure.json"
+  },
+  {
+    "key": "amazonWebServices",
+    "containerId": "aws-container",
+    "file": "assets/data/services/amazon-web-services.json"
+  },
+  {
+    "key": "hybridCloud",
+    "containerId": "hybrid-cloud-container",
+    "file": "assets/data/services/hybrid-cloud.json"
+  },
+  {
+    "key": "crm",
+    "containerId": "crm-container",
+    "file": "assets/data/services/crm.json"
+  },
+  {
+    "key": "erpSolution",
+    "containerId": "erp-container",
+    "file": "assets/data/services/erp-solution.json"
+  },
+  {
+    "key": "saasSolution",
+    "containerId": "saas-container",
+    "file": "assets/data/services/saas-solution.json"
+  },
+  {
+    "key": "aiSolution",
+    "containerId": "ai-container",
+    "file": "assets/data/services/ai-solution.json"
+  },
+  {
+    "key": "websiteSolution",
+    "containerId": "website-container",
+    "file": "assets/data/services/website-solution.json"
+  },
+  {
+    "key": "graphicsSolution",
+    "containerId": "graphics-container",
+    "file": "assets/data/services/graphics-solution.json"
+  },
+  {
+    "key": "mobileAppSolution",
+    "containerId": "mobile-app-container",
+    "file": "assets/data/services/mobile-app-solution.json"
+  },
+  {
+    "key": "ecommerceSolution",
+    "containerId": "ecommerce-container",
+    "file": "assets/data/services/ecommerce-solution.json"
+  },
+  {
+    "key": "seoSolution",
+    "containerId": "seo-container",
+    "file": "assets/data/services/seo-solution.json"
+  },
+  {
+    "key": "socialMediaMarketingSolution",
+    "containerId": "smm-container",
+    "file": "assets/data/services/social-media-marketing-solution.json"
+  },
+  {
+    "key": "performanceMarketingSolution",
+    "containerId": "performance-marketing-container",
+    "file": "assets/data/services/performance-marketing-solution.json"
+  },
+  {
+    "key": "ecommerceMarketingSolution",
+    "containerId": "ecommerce-marketing-container",
+    "file": "assets/data/services/ecommerce-marketing-solution.json"
+  },
+  {
+    "key": "setupImplementationSolution",
+    "containerId": "setup-implementation-container",
+    "file": "assets/data/services/setup-implementation-solution.json"
+  },
+  {
+    "key": "dataMigrationSolution",
+    "containerId": "data-migration-container",
+    "file": "assets/data/services/data-migration-solution.json"
+  },
+  {
+    "key": "employeeTrainingSolution",
+    "containerId": "employee-training-container",
+    "file": "assets/data/services/employee-training-solution.json"
+  },
+  {
+    "key": "gSuiteTrainingSolution",
+    "containerId": "g-suite-training-container",
+    "file": "assets/data/services/g-suite-training-solution.json"
+  },
+  {
+    "key": "managedSupport",
+    "containerId": "managed-support-container",
+    "file": "assets/data/services/managed-support.json"
+  },
+  {
+    "key": "chatbotSolution",
+    "containerId": "chatbot-container",
+    "file": "assets/data/services/chatbot-solution.json"
+  },
+  {
+    "key": "aiAgentsSolution",
+    "containerId": "ai-agents-container",
+    "file": "assets/data/services/ai-agents-solution.json"
+  },
+  {
+    "key": "aiInfluencersSolution",
+    "containerId": "ai-influencers-container",
+    "file": "assets/data/services/ai-influencers-solution.json"
+  },
+  {
+    "key": "aiGeneratedContent",
+    "containerId": "ai-generated-content-container",
+    "file": "assets/data/services/ai-generated-content.json"
+  },
+  {
+    "key": "leadGenerationSolution",
+    "containerId": "lead-generation-container",
+    "file": "assets/data/services/lead-generation-solution.json"
+  },
+  {
+    "key": "inboundContentMarketing",
+    "containerId": "inbound-content-marketing-container",
+    "file": "assets/data/services/inbound-content-marketing.json"
+  },
+  {
+    "key": "conversionRateOptimization",
+    "containerId": "cro-container",
+    "file": "assets/data/services/conversion-rate-optimization.json"
+  },
+  {
+    "key": "cloudTelephonySolution",
+    "containerId": "cloud-telephony-container",
+    "file": "assets/data/services/cloud-telephony-solution.json"
+  },
+  {
+    "key": "internetLeasedLineSolution",
+    "containerId": "internet-leased-line-container",
+    "file": "assets/data/services/internet-leased-line-solution.json"
+  },
+  {
+    "key": "outreachCampaign",
+    "containerId": "outreach-campaign-container",
+    "file": "assets/data/services/outreach-campaign.json"
+  },
+  {
+    "key": "endToEndSupport",
+    "containerId": "end-to-end-support-container",
+    "file": "assets/data/services/end-to-end-support.json"
+  },
+  {
+    "key": "sipTrunkSolution",
+    "containerId": "sip-trunk-container",
+    "file": "assets/data/services/sip-trunk-solution.json"
+  },
+  {
+    "key": "mplsSolution",
+    "containerId": "mpls-container",
+    "file": "assets/data/services/mpls-solution.json"
+  },
+  {
+    "key": "printMediaMarketing",
+    "containerId": "print-media-marketing-container",
+    "file": "assets/data/services/print-media-marketing.json"
+  },
+  {
+    "key": "celebrityInfluencerCollaborations",
+    "containerId": "celebrity-influencer-container",
+    "file": "assets/data/services/celebrity-influencer-collaborations.json"
+  },
+  {
+    "key": "eventMarketing",
+    "containerId": "event-marketing-container",
+    "file": "assets/data/services/event-marketing.json"
+  },
+  {
+    "key": "exhibitionMarketing",
+    "containerId": "exhibition-marketing-container",
+    "file": "assets/data/services/exhibition-marketing.json"
+  },
+  {
+    "key": "brandingORM",
+    "containerId": "branding-orm-container",
+    "file": "assets/data/services/branding-o-r-m.json"
+  },
+  {
+    "key": "commercialCorporateVideos",
+    "containerId": "commercial-corporate-container",
+    "file": "assets/data/services/commercial-corporate-videos.json"
+  },
+  {
+    "key": "highProductionCinematic",
+    "containerId": "high-production-cinematic-container",
+    "file": "assets/data/services/high-production-cinematic.json"
+  },
+  {
+    "key": "ecommerceProductVideos",
+    "containerId": "ecommerce-product-container",
+    "file": "assets/data/services/ecommerce-product-videos.json"
+  },
+  {
+    "key": "ugcSocialMediaVideos",
+    "containerId": "ugc-social-media-videos-container",
+    "file": "assets/data/services/ugc-social-media-videos.json"
+  }
+]

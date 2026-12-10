@@ -1,0 +1,47 @@
+{
+  "name": "Internet Leased Line",
+  "containerId": "internet-leased-line-container",
+  "image": "assets/img/products/internet-leased-line.jpeg",
+  "overview": "Regular broadband is shared with every other subscriber on the same line, which is why speeds dip during peak hours — a leased line is bandwidth dedicated entirely to your business, with symmetric upload and download speeds instead of the download-heavy asymmetry consumer plans are built around. It's the right call for businesses where an internet outage or slowdown directly costs money: video conferencing, cloud-hosted applications, or VoIP calls that can't tolerate lag.",
+  "additionalInfo": "The SLA is the part worth reading carefully, not just the headline speed number — what uptime is actually guaranteed, and what happens if it's not met. We help businesses understand what they're actually signing up for rather than just comparing advertised speeds.",
+  "keyBenefits": [
+    "Dedicated Bandwidth – No sharing, ensuring consistent speed and performance.",
+    "99.9% Uptime – Reliable connectivity with SLA-backed service agreements.",
+    "Symmetric Speeds – Equal upload and download speeds for efficient operations.",
+    "Low Latency – Ideal for VoIP, video conferencing, and cloud applications.",
+    "Secure & Scalable – Encrypted connections with the ability to scale as needed."
+  ],
+  "keyFeatures": [
+    "High-Speed Dedicated Internet with Symmetric Bandwidth",
+    "Low-Latency Connectivity for Business Applications",
+    "24/7 Network Monitoring & Technical Support",
+    "Secure Encrypted Connections for Data Protection",
+    "Scalable Bandwidth Plans for Growing Businesses"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Enterprise-Grade Connectivity",
+      "text": "Ensure seamless business operations with high-speed, dedicated internet access."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Uninterrupted Performance",
+      "text": "Benefit from 99.9% uptime and low-latency performance for critical applications."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is an Internet Leased Line, and how is it different from broadband?",
+      "answer": "It's bandwidth dedicated solely to your business rather than shared across a neighborhood of subscribers — that's why speeds stay consistent instead of dropping during peak usage hours the way broadband does."
+    },
+    {
+      "question": "Is a leased line suitable for VoIP and video conferencing?",
+      "answer": "Yes — the low, consistent latency is exactly what real-time applications like VoIP and video calls need, unlike shared connections where latency varies with network congestion."
+    },
+    {
+      "question": "Can I upgrade my leased line bandwidth as my business grows?",
+      "answer": "Yes, bandwidth can be scaled up as usage grows, without needing to switch providers or renegotiate the whole connection from scratch."
+    }
+  ]
+}

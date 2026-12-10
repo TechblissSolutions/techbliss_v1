@@ -1,0 +1,56 @@
+{
+  "name": "Microsoft 365",
+  "containerId": "microsoft-container",
+  "image": "assets/img/products/microsoft-365.jpeg",
+  "overview": "Moving to Microsoft 365 usually means untangling two things at once: getting mail flowing through Exchange Online without dropped messages during the DNS cutover, and deciding who actually needs access to which SharePoint site before permissions get copied over wholesale from the old file server. We handle both — mailbox and calendar migration from your current host, SharePoint and OneDrive structured around how your teams actually share files (not a flat dump of every old folder), and Teams rolled out with channels that match your departments instead of one unstructured chat for the whole company. Licensing gets scoped per person too: a Business Basic seat for someone who only needs email and Teams costs the business a lot less than defaulting everyone to Business Premium.",
+  "additionalInfo": "The tools are only as useful as the permissions behind them, which is why security configuration isn't an afterthought — multi-factor authentication, Intune device enrollment, and Entra ID conditional access get set up alongside the migration, not bolted on months later once something's already gone wrong. Support continues after go-live for the questions that only come up once people start actually using SharePoint and Teams day to day. We're based in East Delhi and run Microsoft 365 migrations and support for businesses across Delhi NCR, Ghaziabad, and Noida.",
+  "comparisonTable": {
+    "headers": ["Plan", "Desktop Office Apps", "Teams & Email", "Best for"],
+    "rows": [
+      ["Business Basic", "Web and mobile only", "Included", "Teams that only need email and browser-based Office apps"],
+      ["Business Standard", "Included", "Included", "Teams that need fully installed Word, Excel, and PowerPoint"],
+      ["Business Premium", "Included", "Included, plus Intune and Defender for Business", "Security-conscious SMBs needing device management"],
+      ["Enterprise E3/E5", "Included", "Included, plus advanced compliance and identity tools", "Larger organizations with unlimited user scale"]
+    ]
+  },
+  "lastUpdated": "16 July 2026",
+  "keyBenefits": [
+    "Real-Time Co-Authoring – Word, Excel, and PowerPoint files edited simultaneously without emailing versions back and forth",
+    "Structured File Sharing – OneDrive for personal files, SharePoint sites scoped to the teams that need them",
+    "Layered Security – MFA, Intune device policies, and Entra ID conditional access configured from day one",
+    "Right-Sized Licensing – Business Basic, Standard, or Premium assigned per role instead of one plan for everyone"
+  ],
+  "keyFeatures": [
+    "Exchange Online Mailbox & Calendar Migration",
+    "SharePoint Site Structure & Permission Design",
+    "Microsoft Teams Rollout by Department",
+    "Intune Device Enrollment & Entra ID Security Configuration",
+    "Post-Migration Support & License Management"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Scalable Solutions",
+      "text": "Add or reassign licenses as headcount changes, without re-architecting the whole tenant every time someone joins or leaves."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Technical Support",
+      "text": "Reachable for the account lockouts and permission issues that happen outside business hours, not just during the migration window."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can Microsoft 365 improve my business operations?",
+      "answer": "It replaces a patchwork of separate email hosting, file servers, and video-call tools with one connected platform — Teams for calls and chat, SharePoint and OneDrive for files, Exchange Online for mail — all under a single admin console instead of several unrelated logins."
+    },
+    {
+      "question": "Can you migrate our existing emails and data to Microsoft 365?",
+      "answer": "Yes — we migrate mailboxes, calendars, and existing files from your current provider, and validate mail flow before your team's next working day."
+    },
+    {
+      "question": "Do you offer technical support for Microsoft 365?",
+      "answer": "Yes, our team is reachable for troubleshooting, security configuration questions, and day-to-day Microsoft 365 administration after go-live."
+    }
+  ]
+}

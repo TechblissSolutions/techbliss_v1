@@ -1,0 +1,46 @@
+{
+  "name": "Social Media Marketing (SMM)",
+  "containerId": "smm-container",
+  "image": "assets/img/products/social-media-marketing.jpeg",
+  "overview": "A business posting the same content across Instagram, LinkedIn, and Facebook usually gets mediocre results on all three, because each platform's audience expects something different — LinkedIn rewards industry insight, Instagram rewards visual storytelling, and treating them identically leaves both underperforming. We build a content approach specific to which platforms your actual audience uses, rather than spreading the same posts everywhere out of habit.",
+  "additionalInfo": "Consistency matters more than volume — a steady, well-planned posting rhythm outperforms a burst of content followed by weeks of silence. We work from a content calendar built around your business's actual events and offerings, not generic filler posts scheduled just to keep the account active.",
+  "keyBenefits": [
+    "Increased Brand Awareness – Expand your reach on social media platforms",
+    "Higher Engagement – Build strong relationships with your target audience",
+    "Lead Generation – Drive more sales and inquiries through targeted campaigns",
+    "Analytics & Optimization – Track performance and improve results"
+  ],
+  "keyFeatures": [
+    "Social Media Account Setup & Management",
+    "Content Creation (Posts, Graphics, Videos)",
+    "Paid Advertising (Facebook, Instagram, LinkedIn, Twitter)",
+    "Influencer & Community Engagement Strategies",
+    "24/7 Monitoring & Performance Analytics"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Engaging & Impactful Campaigns",
+      "text": "Create compelling content and ads to captivate your audience."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Social Media Monitoring",
+      "text": "Ensure real-time engagement and reputation management with expert support."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which social media platforms do you manage?",
+      "answer": "Facebook, Instagram, LinkedIn, Pinterest, and YouTube — though we'd rather run two platforms well than five poorly, so we start by narrowing to where your actual audience spends time."
+    },
+    {
+      "question": "Do you provide paid advertising services?",
+      "answer": "Paid campaigns are handled under our Performance Marketing service specifically, since paid acquisition and organic content strategy need different metrics and different planning."
+    },
+    {
+      "question": "How do you measure social media success?",
+      "answer": "Engagement and follower growth matter, but we weight actual outcomes — website clicks, inquiries, saved posts — more heavily than vanity metrics that look good without driving anything."
+    }
+  ]
+}

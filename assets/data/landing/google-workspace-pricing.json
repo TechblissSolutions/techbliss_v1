@@ -1,0 +1,158 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fas fa-rupee-sign",
+    "eyebrow": "Transparent Google Workspace Pricing",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Pricing</span> for Indian Businesses",
+    "subheading": "Clear, per-user Google Workspace pricing in Indian Rupees, sized to your team by TechBliss Solutions — no hidden setup fees, no forced upgrades, and a reseller who helps you pick the plan you'll actually use.",
+    "trustBadges": [
+      { "icon": "fas fa-check-circle", "text": "No Hidden Fees" },
+      { "icon": "fas fa-rupee-sign", "text": "INR Billing" },
+      { "icon": "fas fa-sync-alt", "text": "Upgrade Anytime" },
+      { "icon": "fas fa-headset", "text": "24/7 Support Included" }
+    ],
+    "primaryCta": { "text": "Get a Custom Quote", "href": "#contact", "icon": "fas fa-calculator" },
+    "secondaryCta": { "text": "Talk to a Reseller", "href": "google-workspace-reseller.html", "icon": "fas fa-comments" },
+    "stats": [
+      { "value": "₹144", "label": "Starting Price per User/Month" },
+      { "value": "0", "label": "Hidden Setup Fees" },
+      { "value": "24/7", "label": "Billing & Admin Support" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Understanding the Cost",
+    "title": "What Google Workspace Pricing Actually Includes",
+    "text": "Google Workspace pricing is quoted per user, per month, and the number on Google's own site is only the starting point — what you actually pay depends on the plan tier, whether you're billed monthly or annually, and how many seats you commit to. TechBliss Solutions quotes Google Workspace pricing in Indian Rupees with every cost laid out upfront: license fee, migration, training, and support, so there's no surprise line item after you've already committed to a domain switch.",
+    "cards": [
+      { "icon": "fas fa-tags", "title": "Per-User Monthly Billing", "text": "Google Workspace pricing scales with headcount — add or remove seats as your team changes, billed monthly or at a discounted annual rate." },
+      { "icon": "fas fa-receipt", "title": "No Surprise Setup Charges", "text": "Domain verification, DNS setup, and mailbox migration are quoted upfront, not added as a separate invoice after go-live." },
+      { "icon": "fas fa-arrow-up", "title": "Upgrade Without Penalty", "text": "Moving from Business Starter to Standard or Plus doesn't require cancelling your existing plan or losing unused billing days." },
+      { "icon": "fas fa-hand-holding-usd", "title": "Annual Billing Discount", "text": "Committing to annual billing on Google Workspace pricing typically works out cheaper per user than paying month to month." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What's Covered",
+    "title": "What's Included in Every Google Workspace Pricing Plan",
+    "items": [
+      { "icon": "fas fa-envelope", "title": "Business Email on Your Domain", "text": "Gmail with your company's domain name, included in every Google Workspace pricing tier from Starter upward." },
+      { "icon": "fas fa-hdd", "title": "Cloud Storage per User", "text": "Storage ranges from 30 GB to 5 TB per user depending on tier, shared or individual depending on plan." },
+      { "icon": "fas fa-video", "title": "Google Meet Video Conferencing", "text": "Participant limits and recording features scale with your Google Workspace pricing tier." },
+      { "icon": "fas fa-shield-alt", "title": "Security & Admin Controls", "text": "Two-factor authentication and device management included from the Starter tier, with Vault added at Business Plus." },
+      { "icon": "fas fa-chalkboard-teacher", "title": "Onboarding & Training", "text": "Structured training across 60+ modules included with every Google Workspace pricing plan we set up." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Admin console and account issues get a response any time, not just during business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Current Plans",
+    "title": "Google Workspace Pricing Plans in India",
+    "text": "These are the current per-user Google Workspace pricing tiers we provision and support — every plan includes setup, migration, and training at no extra cost.",
+    "plans": [
+      { "name": "Business Starter", "price": "₹144", "period": "user/month", "desc": "For small teams just starting their first business domain", "features": ["30 GB storage per user", "Gmail with custom domain", "Meet for up to 100 participants", "Standard admin console"], "cta": { "text": "Choose Starter", "href": "#contact" } },
+      { "name": "Business Standard", "price": "₹738", "period": "user/month", "desc": "For growing teams that have outgrown basic storage", "features": ["2 TB storage per user", "Meet recording included", "Up to 150 participants", "Shared drive governance"], "featured": true, "featuredLabel": "Most Popular", "cta": { "text": "Choose Standard", "href": "#contact" } },
+      { "name": "Business Plus", "price": "₹1,380", "period": "user/month", "desc": "For teams that need enhanced security and eDiscovery", "features": ["5 TB storage per user", "Attendance tracking in Meet", "Vault for eDiscovery", "Advanced endpoint management"], "cta": { "text": "Choose Plus", "href": "#contact" } },
+      { "name": "Enterprise", "price": "Custom", "period": "", "desc": "For larger organizations needing advanced admin controls", "features": ["Storage as needed", "Up to 1,000 Meet participants", "Noise cancellation & DLP", "Dedicated account manager"], "cta": { "text": "Talk to Sales", "href": "#contact" } }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Why It Adds Up",
+    "title": "What Businesses Save With the Right Google Workspace Pricing Plan",
+    "items": [
+      { "value": "30%", "label": "Average Savings vs. Wrong-Sized Plans" },
+      { "value": "0", "label": "Surprise Renewal Charges" },
+      { "value": "24/7", "label": "Billing Support" },
+      { "value": "500+", "label": "Licenses Actively Managed" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "Every Plan Includes",
+    "title": "Apps Included in Every Google Workspace Pricing Tier",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Gmail" },
+      { "icon": "fas fa-hdd", "text": "Drive" },
+      { "icon": "fas fa-file-alt", "text": "Docs" },
+      { "icon": "fas fa-table", "text": "Sheets" },
+      { "icon": "fas fa-video", "text": "Meet" },
+      { "icon": "fas fa-calendar-alt", "text": "Calendar" },
+      { "icon": "fas fa-shield-alt", "text": "Vault" },
+      { "icon": "fas fa-users-cog", "text": "Admin Console" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Get Your Google Workspace Pricing Quote From TechBliss",
+    "text": "Anyone can send you Google's list price. What we quote is the real, all-in cost for your team size — migration, training, and support included — so the number you see is the number you pay.",
+    "cta": { "text": "Request a Quote", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-rupee-sign", "title": "All-In Rupee Pricing", "text": "One quoted number covers license, migration, and training — nothing added later." },
+      { "icon": "fas fa-balance-scale", "title": "Right-Sized Recommendations", "text": "We size the tier to your actual storage and security needs, not the highest-margin plan." },
+      { "icon": "fas fa-sync-alt", "title": "Flexible Upgrades", "text": "Move between tiers as your team grows without re-onboarding your domain." },
+      { "icon": "fas fa-clock", "title": "24/7 Billing Support", "text": "Questions about an invoice or renewal get answered any time, not just business hours." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person pricing walkthroughs across Delhi NCR, Noida, and Ghaziabad." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated account contact who already knows your billing history." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Quote",
+    "title": "How We Build Your Google Workspace Pricing Quote",
+    "steps": [
+      { "title": "Team Size & Needs Review", "text": "We review headcount, storage needs, and security requirements to shortlist the right tier." },
+      { "title": "Transparent Quote in INR", "text": "A single quote covering license, migration, and training, with no hidden line items." },
+      { "title": "Setup & Migration", "text": "Domain, DNS, and mailbox migration handled at the price quoted, not a cent more." },
+      { "title": "Ongoing Billing Support", "text": "Renewals, tier changes, and invoice questions handled by a dedicated contact." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Businesses That Trust Our Google Workspace Pricing",
+    "items": [
+      { "icon": "fas fa-building", "text": "Startups & SMBs" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-truck", "text": "Logistics" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Google Workspace Pricing",
+    "items": [
+      { "quote": "We'd been quoted three different numbers by three different resellers. TechBliss gave us one clear price and stuck to it, migration and training included.", "name": "Rohan Mehta", "role": "Operations Director, Noida" },
+      { "quote": "The per-user pricing breakdown made it easy to budget for next year's headcount growth without guessing.", "name": "Priya Nair", "role": "IT Manager, Ghaziabad" },
+      { "quote": "No surprise renewal invoice, no upsell call — just the plan we agreed on, billed exactly as quoted.", "name": "Amit Verma", "role": "CEO, AV Logistics, Delhi NCR" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Pricing",
+    "items": [
+      { "question": "How much does Google Workspace pricing cost per user in India?", "answer": "Google Workspace pricing starts around ₹144 per user per month for Business Starter and scales up to Business Plus and custom Enterprise pricing depending on storage and security needs." },
+      { "question": "Is Google Workspace pricing billed monthly or annually?", "answer": "Both options are available — monthly billing offers flexibility, while annual billing on Google Workspace pricing typically works out cheaper per user over the year." },
+      { "question": "Does Google Workspace pricing include migration and setup?", "answer": "When you buy through TechBliss as your reseller, yes — migration, DNS setup, and training are quoted as part of the overall price, not billed separately afterward." },
+      { "question": "Can I change my Google Workspace pricing tier later?", "answer": "Yes, you can upgrade or downgrade tiers as your team's needs change, and we handle the billing adjustment directly without requiring you to re-onboard your domain." },
+      { "question": "Does Google Workspace pricing differ by number of users?", "answer": "The per-user rate stays the same within a tier regardless of headcount, though annual commitments and larger enterprise deals can sometimes unlock custom pricing." },
+      { "question": "Are there any hidden fees in Google Workspace pricing?", "answer": "Not when quoted properly — the price you're given should include license, setup, and support. We flag all-in pricing upfront so there's no surprise invoice later." },
+      { "question": "What's the difference between Business Standard and Business Plus pricing?", "answer": "Business Plus costs more per user but adds 5 TB storage, Vault for eDiscovery, and advanced endpoint management compared to Standard's 2 TB and fewer admin controls." },
+      { "question": "Do you offer discounts on Google Workspace pricing for larger teams?", "answer": "Enterprise-tier pricing is customized based on team size and requirements, so larger organizations often see better per-user rates than list pricing suggests." }
+    ]
+  },
+  "cta": {
+    "title": "Ready for a Clear Google Workspace Pricing Quote?",
+    "text": "Get a free, all-in pricing breakdown for your team size — no obligation, no hidden line items.",
+    "primaryCta": { "text": "Get My Free Quote", "href": "#contact", "icon": "fas fa-calculator" },
+    "secondaryCta": { "text": "Talk to a Reseller", "href": "google-workspace-reseller.html", "icon": "fas fa-comments" }
+  },
+  "related": {
+    "title": "Explore Our Other TechBliss Services",
+    "items": [
+      { "icon": "fas fa-store", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-sync-alt", "text": "Google Workspace Renewal", "href": "google-workspace-renewal.html" },
+      { "icon": "fab fa-microsoft", "text": "Microsoft 365 Services", "href": "microsoft-365.html" },
+      { "icon": "fas fa-funnel-dollar", "text": "Lead Generation Company", "href": "lead-generation-company.html" },
+      { "icon": "fas fa-cogs", "text": "Cloud & Business Automation", "href": "cloud-business-automation.html" },
+      { "icon": "fas fa-bullhorn", "text": "Digital Marketing Agency", "href": "digital-marketing-agency.html" }
+    ]
+  }
+}

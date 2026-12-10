@@ -1,0 +1,46 @@
+{
+  "name": "Amazon Web Services (AWS)",
+  "containerId": "aws-container",
+  "image": "assets/img/products/amazon-web-services.jpeg",
+  "overview": "AWS has the widest service catalog of the major cloud providers, which is exactly why it also has the widest range of ways to misconfigure something — an over-permissioned IAM role, an S3 bucket left publicly accessible by mistake, an auto-scaling group sized for traffic that never materializes. We deploy on EC2 and Lambda based on actual workload patterns (steady traffic versus spiky, event-driven jobs), lock down IAM policies to the specific permissions each service needs, and set up CloudTrail logging so there's an audit trail if something does go wrong.",
+  "additionalInfo": "AWS billing is usage-based down to granular detail, which rewards careful architecture and punishes default settings left unreviewed. We monitor resource usage against actual need and adjust — reserved instances where usage is predictable, auto-scaling where it isn't — rather than leaving everything on-demand by default.",
+  "keyBenefits": [
+    "Scalable & High-Performance – Auto-scaling and reliable cloud infrastructure",
+    "Enterprise-Grade Security – Advanced encryption, IAM policies, and compliance",
+    "AI & Machine Learning – Leverage AWS AI tools like SageMaker for business insights",
+    "Cost Optimization – Reduce operational costs with AWS cost management solutions"
+  ],
+  "keyFeatures": [
+    "AWS Cloud Migration & Infrastructure Deployment",
+    "Elastic Compute Cloud (EC2) & Lambda Serverless Computing",
+    "AWS S3 Storage & Database Management (RDS, DynamoDB, Redshift)",
+    "Security & Compliance Implementation (IAM, WAF, CloudTrail)",
+    "24/7 AWS Monitoring & Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Seamless Cloud Transformation",
+      "text": "Efficient migration and optimization of workloads on AWS for improved performance."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 AWS Support",
+      "text": "Expert assistance for cloud operations, security, and cost management."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can AWS benefit my business?",
+      "answer": "AWS's breadth of services means infrastructure can be built precisely to match workload patterns — auto-scaling compute for variable traffic, serverless functions for event-driven jobs — instead of paying for capacity that sits idle most of the time."
+    },
+    {
+      "question": "Can you migrate our existing infrastructure to AWS?",
+      "answer": "Yes — migration is planned around your current architecture, with IAM permissions scoped tightly from the start rather than granting broad access and narrowing it later."
+    },
+    {
+      "question": "Do you provide ongoing support for AWS services?",
+      "answer": "Yes, including cost and security review — AWS's granular pricing and permission model both reward regular review rather than a set-and-forget approach."
+    }
+  ]
+}

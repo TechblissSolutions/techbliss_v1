@@ -1,0 +1,191 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fab fa-microsoft",
+    "eyebrow": "Microsoft 365 Enterprise E1",
+    "titleHtml": "Microsoft 365 Enterprise E1 <span class=\"landing-accent-text\">Setup & Support</span> for Large Organizations on a Budget",
+    "subheading": "E1 brings Enterprise-scale Microsoft 365 — unlimited users, Exchange, Teams, SharePoint, and OneDrive — without desktop Office apps or E3's advanced security and compliance stack. It's built for large organizations that need enterprise scale now and plan to layer in security later, or as a transition step toward E3. TechBliss sizes and configures it to match that path.",
+    "trustBadges": [
+      { "icon": "fas fa-infinity", "text": "No User Cap" },
+      { "icon": "fas fa-cloud", "text": "Web & Mobile Office Apps" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" },
+      { "icon": "fas fa-wallet", "text": "Entry Enterprise Tier" }
+    ],
+    "primaryCta": { "text": "Talk to a Licensing Expert", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "0", "label": "User Cap on This Tier" },
+      { "value": "1TB+", "label": "OneDrive Storage Per User" },
+      { "value": "24/7", "label": "Admin & Support Coverage" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad Coverage" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who This Tier Is For",
+    "title": "Why Large Organizations Start or Land on E1",
+    "text": "E1 is Microsoft's entry point into the Enterprise licensing family — no user cap, Exchange Online, Teams, SharePoint, and OneDrive, with Office apps delivered through web and mobile rather than desktop installs. We see two kinds of organizations choose it: large budget-constrained organizations that need enterprise-scale email and collaboration for hundreds or thousands of users without paying for desktop app licensing everyone doesn't need, and organizations mid-transition — moving off an older Business plan that hit its 300-user cap, using E1 as the affordable landing spot before deciding whether E3's compliance and desktop app licensing is worth the jump. E1 deliberately leaves out desktop Office apps, Intune, Defender, and the compliance tooling that come with E3, keeping the per-user cost the lowest in the Enterprise lineup. We configure it to be a genuine long-term fit or an honest stepping stone, whichever your organization actually needs.",
+    "cards": [
+      { "icon": "fas fa-infinity", "title": "No User Cap", "text": "Unlike Business tiers capped at 300 users, E1 scales to any organization size without a licensing ceiling." },
+      { "icon": "fas fa-cloud", "title": "Web & Mobile Office Apps", "text": "Word, Excel, PowerPoint, and Outlook available through browser and mobile app, keeping per-seat cost down for large headcounts." },
+      { "icon": "fas fa-exchange-alt", "title": "Enterprise Email & Collaboration", "text": "Exchange Online, Teams, SharePoint, and OneDrive at enterprise scale, the same collaboration backbone as E3 and E5." },
+      { "icon": "fas fa-life-ring", "title": "Support for Either Path", "text": "Whether E1 is your permanent fit or a stepping stone to E3, we configure and support it honestly for that intent." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Microsoft 365 Enterprise E1 Services We Provide",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "License Procurement", "text": "E1 seats provisioned for your organization at any scale, with no user cap limiting how large the tenant can grow." },
+      { "icon": "fas fa-exchange-alt", "title": "Mailbox & Data Migration", "text": "Exchange Online mailboxes, SharePoint, and OneDrive migrated at enterprise scale with mail flow validated before go-live." },
+      { "icon": "fas fa-users", "title": "Teams & SharePoint Rollout", "text": "Teams and SharePoint structured for departments and large teams, not a flat single-site default." },
+      { "icon": "fas fa-user-shield", "title": "Baseline Identity Security", "text": "Multi-factor authentication and standard identity protections configured across your entire tenant from day one." },
+      { "icon": "fas fa-route", "title": "Transition Planning to E3", "text": "For organizations using E1 as a stepping stone, we plan the E3 upgrade path so security and compliance can be added without re-doing your foundation." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Locked accounts, mail delivery issues, or Teams problems get a response around the clock, not just during business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Plans & Pricing",
+    "title": "Microsoft 365 Enterprise E1 Pricing",
+    "text": "E1 is licensed per user with no cap on total headcount, billed monthly or annually. Contact us for current per-seat pricing sized to your exact organization — we don't publish a flat number here because Microsoft's list pricing shifts and annual commitment terms change your effective rate.",
+    "plans": [
+      {
+        "name": "Business Premium",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "For organizations still under the 300-user cap needing security",
+        "features": ["Capped at 300 users", "Intune & Defender for Business", "See our Premium deep-dive page"],
+        "cta": { "text": "See Business Premium", "href": "microsoft-365-business-premium.html" }
+      },
+      {
+        "name": "Enterprise E1",
+        "price": "Contact Us",
+        "period": "user/month",
+        "desc": "Enterprise scale without desktop apps or advanced security",
+        "features": ["No user cap", "Web & mobile Office apps", "Exchange, Teams, SharePoint, OneDrive", "Baseline identity security"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Talk to Us", "href": "#contact" }
+      },
+      {
+        "name": "Enterprise E3",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "Adds desktop Office apps, DLP, and stronger identity protection",
+        "features": ["Desktop Office apps", "Data Loss Prevention", "Unlimited mailbox archiving", "See our E3 deep-dive page"],
+        "cta": { "text": "See Enterprise E3", "href": "microsoft-365-enterprise-e3.html" }
+      },
+      {
+        "name": "Enterprise E5",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "Full advanced security, compliance, and analytics suite",
+        "features": ["Full Defender suite", "Advanced compliance", "Power BI Pro included", "See our E5 deep-dive page"],
+        "cta": { "text": "See Enterprise E5", "href": "microsoft-365-enterprise-e5.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Enterprise E1 Clients Have Achieved",
+    "items": [
+      { "value": "2,000+", "label": "Enterprise Seats Migrated" },
+      { "value": "48hr", "label": "Average Bulk Migration Turnaround" },
+      { "value": "0", "label": "Downtime During Cutover" },
+      { "value": "24/7", "label": "Support Response Availability" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Tools in Microsoft 365 Enterprise E1",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Exchange Online" },
+      { "icon": "fas fa-users", "text": "Microsoft Teams" },
+      { "icon": "fas fa-cloud", "text": "SharePoint & OneDrive" },
+      { "icon": "fas fa-file-word", "text": "Word, Excel, PowerPoint (Web)" },
+      { "icon": "fas fa-video", "text": "Teams Meetings & Recording" },
+      { "icon": "fas fa-mobile-alt", "text": "Full Mobile App Access" },
+      { "icon": "fas fa-bullhorn", "text": "Viva Engage" },
+      { "icon": "fas fa-shield-alt", "text": "Baseline Identity Security" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Large Organizations Choose TechBliss for E1 Rollouts",
+    "text": "E1 rollouts at real enterprise scale need migration and identity setup that doesn't fall apart at a few thousand mailboxes. We've run bulk migrations and tenant configurations at that scale and know where E1 needs extra planning compared to smaller Business-tier projects — and we're upfront when a client's actual needs point toward E3 instead.",
+    "cta": { "text": "Start Your Rollout", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-exchange-alt", "title": "Enterprise-Scale Migration", "text": "Bulk mailbox and file migration processes built to handle thousands of users without cutting corners on validation." },
+      { "icon": "fas fa-user-shield", "title": "Identity Security From Day One", "text": "MFA and baseline conditional access configured across the entire tenant during initial rollout, not added later." },
+      { "icon": "fas fa-route", "title": "Honest E3 Transition Guidance", "text": "If your compliance or security needs actually require E3, we'll say so clearly before you commit long-term to E1." },
+      { "icon": "fas fa-clock", "title": "24/7 Support", "text": "Mail delivery issues and lockouts get a response outside business hours too, at any tenant size." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "In-person support available across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated contact who understands your tenant's scale and licensing history end to end." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Enterprise E1 Rollout Process",
+    "steps": [
+      { "title": "Scale & Needs Assessment", "text": "We confirm E1 fits your organization's size and whether it's a long-term fit or a transition step toward E3." },
+      { "title": "Bulk Migration & Domain Setup", "text": "Mailboxes, SharePoint, and OneDrive migrated at scale with DNS and mail flow validated before go-live." },
+      { "title": "Identity & Teams Configuration", "text": "MFA, baseline conditional access, and Teams/SharePoint structure configured across the entire tenant." },
+      { "title": "Ongoing Support & Transition Planning", "text": "24/7 support for day-to-day issues, plus a clear path mapped out if an E3 upgrade becomes necessary." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Rely on Enterprise E1",
+    "items": [
+      { "icon": "fas fa-industry", "text": "Large Manufacturing Groups" },
+      { "icon": "fas fa-shopping-bag", "text": "Retail & Distribution Chains" },
+      { "icon": "fas fa-building", "text": "Large Professional Services Firms" },
+      { "icon": "fas fa-hospital", "text": "Hospital Networks" },
+      { "icon": "fas fa-university", "text": "Educational Institutions" },
+      { "icon": "fas fa-landmark", "text": "Public Sector Bodies" },
+      { "icon": "fas fa-truck", "text": "Logistics Networks" },
+      { "icon": "fas fa-hand-holding-usd", "text": "Large Financial Groups" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Enterprise E1 Rollouts",
+    "items": [
+      { "quote": "We had over 2,000 employees stuck on a Business plan that had hit its user cap years ago. TechBliss moved us to E1 with zero mailbox downtime across the whole migration weekend.", "name": "Rajeev Malhotra", "role": "IT Director, Manufacturing Group, Delhi NCR" },
+      { "quote": "TechBliss was honest that we didn't need E3's full compliance suite yet and E1 would cover our actual needs at a fraction of the cost.", "name": "Anjali Kapoor", "role": "CIO, Retail Distribution Chain, Noida" },
+      { "quote": "They mapped out our future E3 transition path during the E1 rollout itself, so we're not starting from zero when we're ready to upgrade.", "name": "Vivek Chatterjee", "role": "Head of IT, Hospital Network, Ghaziabad" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Microsoft 365 Enterprise E1",
+    "items": [
+      { "question": "Does E1 include desktop Office apps?", "answer": "No, E1 only includes web and mobile versions of Word, Excel, PowerPoint, and Outlook. Organizations that need fully installed desktop apps should look at Enterprise E3 or E5." },
+      { "question": "Is there a user cap on E1?", "answer": "No, unlike Business tiers capped at 300 users, E1 has no user limit and scales to any organization size." },
+      { "question": "What's the difference between E1 and E3?", "answer": "E3 adds desktop Office apps, Data Loss Prevention, unlimited mailbox archiving, Intune, and stronger identity protection on top of everything in E1. E1 is the lighter, lower-cost enterprise entry tier." },
+      { "question": "How much does Microsoft 365 Enterprise E1 cost?", "answer": "Pricing is licensed per user per month, billed monthly or annually. Contact us for current pricing sized to your exact organization, since list pricing and commitment terms can change your effective rate." },
+      { "question": "Can you migrate our organization from an older Business plan to E1?", "answer": "Yes, we migrate mailboxes, SharePoint, and OneDrive at enterprise scale and validate mail flow before your team's next working day, regardless of how many users are involved." },
+      { "question": "Is E1 a good long-term fit, or just a stepping stone to E3?", "answer": "Both, depending on your organization. Some large organizations run E1 permanently because they don't need desktop apps or advanced compliance; others use it as an affordable landing spot before upgrading to E3. We assess which applies to you." },
+      { "question": "Does E1 include any advanced security features?", "answer": "E1 includes baseline identity security like MFA and standard conditional access, but not Intune, Defender for Business, or Entra ID P1's advanced conditional access, which arrive with Business Premium, E3, or E5." },
+      { "question": "Is support included after the E1 setup?", "answer": "Yes, our service includes 24/7 support for mail delivery issues, account lockouts, and Teams or SharePoint problems, not just support during initial rollout." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to License Your Organization at Enterprise Scale?",
+    "text": "Get a free assessment of your headcount, migration needs, and whether E1 or E3 is the right long-term fit — no obligation, just a clear plan.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Our Other Microsoft 365 Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "M365 Full Plan Comparison", "href": "m365-comparison.html" },
+      { "icon": "fab fa-microsoft", "text": "Microsoft 365 Overview", "href": "microsoft-365.html" },
+      { "icon": "fas fa-building", "text": "Enterprise E3 Deep Dive", "href": "microsoft-365-enterprise-e3.html" },
+      { "icon": "fas fa-shield-virus", "text": "Enterprise E5 Deep Dive", "href": "microsoft-365-enterprise-e5.html" },
+      { "icon": "fas fa-cloud", "text": "Business Basic Deep Dive", "href": "microsoft-365-business-basic.html" },
+      { "icon": "fas fa-desktop", "text": "Business Standard Deep Dive", "href": "microsoft-365-business-standard.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Premium Deep Dive", "href": "microsoft-365-business-premium.html" },
+      { "icon": "fas fa-mobile-alt", "text": "Frontline F1 Deep Dive", "href": "microsoft-365-frontline-f1.html" },
+      { "icon": "fas fa-user-shield", "text": "Frontline F3 Deep Dive", "href": "microsoft-365-frontline-f3.html" }
+    ]
+  }
+}

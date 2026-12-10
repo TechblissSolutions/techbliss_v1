@@ -1,0 +1,46 @@
+{
+  "name": "ERP Solution",
+  "containerId": "erp-container",
+  "image": "assets/img/products/erp-solution.jpeg",
+  "overview": "The usual sign a business is ready for ERP isn't growth alone — it's when finance is working off one spreadsheet, inventory is tracked in another, and nobody's numbers quite agree by month end. ERP implementation is really a data-consolidation project as much as a software one: we map how finance, inventory, and HR data currently live in separate systems, and bring them into one platform so a single number for stock-on-hand or monthly spend actually means the same thing across departments.",
+  "additionalInfo": "The implementation risk with ERP is usually scope, not the software itself — trying to migrate every process on day one instead of getting the core financial and inventory data right first. We stage the rollout so the business isn't running blind partway through a switch, and provide support past go-live while staff adjust from spreadsheets to a shared system.",
+  "keyBenefits": [
+    "Centralized Business Management – Integrate all key operations into a single platform",
+    "Improved Efficiency – Automate workflows and reduce manual errors",
+    "Scalability – Easily expand and adapt ERP solutions as your business grows",
+    "Data-Driven Decision Making – Real-time analytics for strategic planning"
+  ],
+  "keyFeatures": [
+    "ERP Implementation & Customization",
+    "Finance & Accounting Management",
+    "Inventory & Supply Chain Management",
+    "HR & Payroll Automation",
+    "24/7 ERP Support & Maintenance"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Seamless Business Integration",
+      "text": "Unify multiple departments with an all-in-one ERP solution tailored to your needs."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 ERP Support",
+      "text": "Expert assistance for smooth ERP operations and troubleshooting."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can an ERP solution benefit my business?",
+      "answer": "The clearest sign it's working is when finance, inventory, and operations stop needing separate reconciliation meetings because everyone's already looking at the same numbers."
+    },
+    {
+      "question": "Can you customize an ERP system to fit our business needs?",
+      "answer": "Yes — modules get scoped to which departments actually need them; a service business and a business holding physical inventory need very different configurations."
+    },
+    {
+      "question": "Do you provide ongoing ERP support and training?",
+      "answer": "Yes, including support through the adjustment period as staff move from separate spreadsheets to a single shared system, which is usually the harder part of the transition."
+    }
+  ]
+}

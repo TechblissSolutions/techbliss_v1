@@ -1,0 +1,46 @@
+{
+  "name": "Google Cloud Platform (GCP)",
+  "containerId": "gcp-container",
+  "image": "assets/img/products/google-cloud-platform.jpeg",
+  "overview": "GCP tends to make the most sense for businesses already leaning on data and analytics — BigQuery for querying large datasets without managing a warehouse, or GKE for running containerized applications that need to scale up and down without manual intervention. We handle the migration of existing workloads onto GCP, set up IAM roles so access follows the principle of least privilege from day one, and configure billing alerts early, since GCP's granular pricing can surprise a team that's used to flat-rate hosting.",
+  "additionalInfo": "Cost control on GCP is an ongoing task, not a one-time setup — unused compute instances and forgotten storage buckets are the most common source of a cloud bill that creeps upward for no clear reason. We review resource usage periodically and right-size instances rather than leaving that to happen by accident.",
+  "keyBenefits": [
+    "Scalability & Performance – Easily scale infrastructure with high-performance cloud computing",
+    "Secure Cloud Environment – Advanced security features, encryption, and compliance solutions",
+    "AI & Machine Learning – Harness AI-driven insights with GCP’s advanced ML tools",
+    "Cost Optimization – Efficient cloud resource management to reduce operational costs"
+  ],
+  "keyFeatures": [
+    "Cloud Migration & Infrastructure Setup",
+    "Google Kubernetes Engine (GKE) & Serverless Solutions",
+    "Cloud Storage & Database Management (BigQuery, Firestore, Cloud SQL)",
+    "Security & Compliance Management",
+    "24/7 Cloud Support & Monitoring"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Seamless Cloud Transformation",
+      "text": "Efficiently migrate and optimize your business operations on Google Cloud."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Cloud Support",
+      "text": "Expert assistance to ensure smooth cloud operations and security compliance."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can Google Cloud Platform benefit my business?",
+      "answer": "It's a strong fit if your business already relies on data analysis or needs to run containerized applications that scale automatically — BigQuery and GKE are the two services businesses most often move to GCP specifically for."
+    },
+    {
+      "question": "Can you migrate our existing infrastructure to Google Cloud?",
+      "answer": "Yes — we plan the migration around your existing workloads and cut over with a rollback plan in place, rather than moving everything at once with no fallback."
+    },
+    {
+      "question": "Do you provide ongoing support for GCP services?",
+      "answer": "Yes, including periodic cost review — GCP's granular, pay-per-use pricing needs active monitoring, or costs drift upward from unused resources nobody's tracking."
+    }
+  ]
+}

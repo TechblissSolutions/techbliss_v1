@@ -1,0 +1,46 @@
+{
+  "name": "Chatbot",
+  "containerId": "chatbot-container",
+  "image": "assets/img/products/chatbot.jpeg",
+  "overview": "A support team answering the same handful of questions dozens of times a day — order status, business hours, how to book an appointment — is spending time on repetition instead of the conversations that actually need a person. We build chatbots trained specifically on your business's common questions, deployed on your website, WhatsApp, or Facebook, with a clear handoff to a human the moment a question goes beyond what the bot can confidently answer.",
+  "additionalInfo": "A chatbot that pretends to understand everything and gives wrong answers does more damage to customer trust than no chatbot at all. We'd rather build one that knows its limits and escalates cleanly, since a bad automated answer costs more goodwill than a slightly slower human one.",
+  "keyBenefits": [
+    "24/7 Customer Engagement – Provide instant responses anytime",
+    "Automation & Efficiency – Reduce manual workload with AI-driven support",
+    "Multi-Platform Integration – Deploy chatbots on websites, WhatsApp, Facebook, and more",
+    "Personalized Interactions – AI-powered chatbots that adapt to user behavior"
+  ],
+  "keyFeatures": [
+    "AI & NLP-Based Chatbot Development",
+    "Website, WhatsApp, and Social Media Integration",
+    "Lead Generation & Customer Support Automation",
+    "Multi-Language Support & Custom Responses",
+    "24/7 Monitoring & Optimization"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "AI-Powered Assistance",
+      "text": "Enhance customer experience with smart, interactive chatbots."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Seamless Integration",
+      "text": "Deploy across multiple platforms for a unified customer experience."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What platforms can your chatbot be integrated with?",
+      "answer": "Website, WhatsApp, Facebook Messenger, and Instagram — deployed on whichever channels your customers actually use to reach you, not all of them by default."
+    },
+    {
+      "question": "Can the chatbot handle complex queries?",
+      "answer": "It's trained specifically on your common questions and workflows, and hands off to a human the moment a query goes beyond that — we don't try to make it pretend to handle everything."
+    },
+    {
+      "question": "Do you provide chatbot customization?",
+      "answer": "Yes, both the conversation flow and the tone are built around your specific business and brand voice, not a generic script with your logo added."
+    }
+  ]
+}

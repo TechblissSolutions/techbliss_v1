@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Google Workspace Frontline Starter",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Frontline Starter</span> for Deskless and Frontline Teams",
+    "subheading": "Gmail, Meet, and core productivity apps with 5 GB of storage per user and advanced endpoint management — built for deskless and frontline staff in retail, field service, and shift-based teams, provisioned by TechBliss Solutions.",
+    "trustBadges": [
+      { "icon": "fas fa-envelope", "text": "Gmail Included" },
+      { "icon": "fas fa-hdd", "text": "5 GB Storage / User" },
+      { "icon": "fas fa-video", "text": "100-Participant Meet" },
+      { "icon": "fas fa-mobile-alt", "text": "Advanced Endpoint Mgmt" }
+    ],
+    "primaryCta": { "text": "Get Frontline Starter Pricing", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "5GB", "label": "Storage Per User" },
+      { "value": "100", "label": "Meet Participants" },
+      { "value": "Custom", "label": "Pricing" },
+      { "value": "24/7", "label": "Admin Support" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who Frontline Starter Is For",
+    "title": "Google Workspace Frontline Starter: Built for Staff Who Aren't at a Desk",
+    "text": "Retail associates, warehouse staff, field technicians, and shift-based workers rarely need 2 TB of storage or advanced compliance tooling — they need a company email address, a way to join team huddles on Meet, and a phone that's centrally managed if it's lost or reassigned. Frontline Starter is Google's plan for exactly this group: Gmail is included (unlike Essentials, which has no email at all), 5 GB of storage per user, Google Meet for up to 100 participants, and advanced mobile endpoint management so IT can secure and wipe devices remotely. As your Google Workspace reseller, TechBliss provisions Frontline Starter for deskless teams and configures the endpoint management policies that keep shared or field devices under control.",
+    "cards": [
+      {
+        "icon": "fas fa-envelope",
+        "title": "Gmail Included",
+        "text": "Unlike Essentials, Frontline Starter includes a real company Gmail mailbox for every frontline employee."
+      },
+      {
+        "icon": "fas fa-hdd",
+        "title": "5 GB Storage Per User",
+        "text": "Lighter storage sized for staff who work primarily in Meet, Chat, and lightweight documents rather than heavy file storage."
+      },
+      {
+        "icon": "fas fa-video",
+        "title": "Meet for Up to 100 Participants",
+        "text": "Team huddles, shift briefings, and store-to-HQ calls supported without needing a higher-tier license."
+      },
+      {
+        "icon": "fas fa-mobile-alt",
+        "title": "Advanced Endpoint Management",
+        "text": "Shared and field devices can be remotely secured, locked, or wiped, protecting company data on hardware that isn't always at a desk."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What's Included",
+    "title": "Everything Provisioned With Your Frontline Starter License",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "Frontline Starter License Setup", "text": "Licenses provisioned for deskless and shift-based staff, sized to your actual frontline headcount." },
+      { "icon": "fas fa-envelope", "title": "Mailbox Provisioning", "text": "Gmail mailboxes created for every frontline employee, with groups and distribution lists for shift teams." },
+      { "icon": "fas fa-mobile-alt", "title": "Advanced Endpoint Management Setup", "text": "Mobile device policies configured so shared or field devices can be remotely locked, wiped, or secured if lost." },
+      { "icon": "fas fa-video", "title": "Meet & Chat Rollout", "text": "Video huddles and team messaging configured for shift briefings and store-to-HQ communication." },
+      { "icon": "fas fa-users-cog", "title": "Shared Device Configuration", "text": "Kiosk-style and shared-device account setups configured for environments where staff share hardware across shifts." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Locked accounts, device management issues, or console errors handled around the clock, across shift schedules." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Frontline Starter Pricing",
+    "title": "Google Workspace Frontline Starter Pricing Through TechBliss",
+    "text": "Google does not publish flat public per-seat pricing for Frontline Starter — as your Google Workspace reseller, TechBliss provides a custom quote based on your frontline headcount, with mailbox setup, endpoint management configuration, and support included rather than billed separately.",
+    "plans": [
+      {
+        "name": "Essentials",
+        "price": "Custom",
+        "period": "",
+        "desc": "For orgs that want collaboration tools with no Gmail",
+        "features": ["No Gmail included", "~1 TB pooled storage", "Meet for up to 150 participants", "Docs, Sheets, Slides & Sites"],
+        "cta": { "text": "See Essentials", "href": "google-workspace-essentials.html" }
+      },
+      {
+        "name": "Frontline Starter",
+        "price": "Custom",
+        "period": "",
+        "desc": "This plan — for deskless and frontline staff needing Gmail",
+        "features": ["Gmail included", "5 GB storage per user", "Meet for up to 100 participants", "Advanced endpoint management"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Get a Custom Quote", "href": "#contact" }
+      },
+      {
+        "name": "Frontline Standard",
+        "price": "Custom",
+        "period": "",
+        "desc": "For frontline teams that also need DLP and Vault",
+        "features": ["Everything in Starter", "DLP & Context-Aware Access", "Vault for eDiscovery", "Enterprise endpoint management"],
+        "cta": { "text": "See Frontline Standard", "href": "google-workspace-frontline-standard.html" }
+      },
+      {
+        "name": "Business Starter",
+        "price": "₹144",
+        "period": "user/month",
+        "desc": "For office-based small teams needing 30 GB storage",
+        "features": ["Gmail with custom domain", "30 GB storage per user", "Meet for up to 100 participants", "Standard admin console"],
+        "cta": { "text": "See Business Starter", "href": "google-workspace-business-starter.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Frontline Starter Clients Have Achieved With TechBliss",
+    "items": [
+      { "value": "5GB", "label": "Storage Per User Delivered" },
+      { "value": "100", "label": "Max Meet Participants" },
+      { "value": "24hr", "label": "Average Rollout Turnaround" },
+      { "value": "100%", "label": "Devices Enrolled in Endpoint Mgmt" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Features Bundled Into Frontline Starter",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Gmail" },
+      { "icon": "fas fa-hdd", "text": "Drive (5GB/user)" },
+      { "icon": "fas fa-file-alt", "text": "Docs" },
+      { "icon": "fas fa-table", "text": "Sheets" },
+      { "icon": "fas fa-video", "text": "Meet (100 participants)" },
+      { "icon": "fas fa-comments", "text": "Chat" },
+      { "icon": "fas fa-mobile-alt", "text": "Advanced Endpoint Management" },
+      { "icon": "fas fa-users-cog", "text": "Admin Console" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Frontline Teams Choose TechBliss for Frontline Starter Rollouts",
+    "text": "Frontline Starter's value depends heavily on endpoint management being configured correctly — shared devices, staff turnover, and field hardware all create risk if device policies are an afterthought. As your Google Workspace reseller, we configure endpoint management and shared-device setups from the start, so a lost phone or a shift change doesn't turn into a data exposure incident.",
+    "cta": { "text": "Roll Out Frontline Starter", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-certificate", "title": "Authorized Reseller Status", "text": "Frontline Starter licenses provisioned directly through Google's partner program, not a third-party markup layer." },
+      { "icon": "fas fa-mobile-alt", "title": "Endpoint Management Expertise", "text": "Device policies configured so shared or field hardware can be secured or wiped remotely without disrupting shift operations." },
+      { "icon": "fas fa-clock", "title": "24/7 Unlimited Support", "text": "Locked accounts or device issues get a response around the clock, across all shift schedules." },
+      { "icon": "fas fa-users-cog", "title": "Shared Device Setup", "text": "Kiosk-style account configurations for environments where multiple staff share the same hardware across shifts." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person walkthroughs across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated account contact who understands your frontline operations instead of a rotating support queue." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Frontline Starter Onboarding Process",
+    "steps": [
+      { "title": "Frontline Headcount & Device Assessment", "text": "We confirm Frontline Starter fits your shift-based headcount and how devices are shared or assigned." },
+      { "title": "Domain & Mailbox Setup", "text": "Gmail mailboxes and groups provisioned for every frontline employee, including shift-based distribution lists." },
+      { "title": "Endpoint Management Configuration", "text": "Mobile device policies configured so shared and field hardware can be remotely secured or wiped." },
+      { "title": "Team Training & Ongoing Support", "text": "Staff and supervisors trained on Meet, Chat, and device policies, followed by 24/7 support." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Fit Frontline Starter",
+    "items": [
+      { "icon": "fas fa-store", "text": "Retail Chains" },
+      { "icon": "fas fa-warehouse", "text": "Warehousing & Fulfillment" },
+      { "icon": "fas fa-truck", "text": "Field Service & Delivery" },
+      { "icon": "fas fa-hard-hat", "text": "Construction Crews" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Support Staff" },
+      { "icon": "fas fa-utensils", "text": "Hospitality & Food Service" },
+      { "icon": "fas fa-industry", "text": "Manufacturing Floor Staff" },
+      { "icon": "fas fa-shield-alt", "text": "Security & Facilities Staff" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Frontline Starter, Set Up by TechBliss",
+    "items": [
+      { "quote": "Our store staff never had a proper company email before. TechBliss set up Frontline Starter across all our locations and configured device management so a lost store phone isn't a crisis anymore.", "name": "Harpreet Bindra", "role": "Retail Operations Head, Ghaziabad" },
+      { "quote": "We needed something lighter than Business Starter for our field technicians, and Frontline Starter with TechBliss's endpoint setup was exactly the right fit and price point.", "name": "Sunil Grover", "role": "Field Operations Manager, Noida" },
+      { "quote": "Shared devices across shifts used to be a mess. TechBliss configured kiosk-style accounts so each shift logs in cleanly, and that alone was worth the switch.", "name": "Meenakshi Rawat", "role": "HR & Admin Lead, East Delhi" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Frontline Starter",
+    "items": [
+      { "question": "Does Google Workspace Frontline Starter include Gmail?", "answer": "Yes, Frontline Starter includes Gmail, unlike Essentials which has no email hosting at all. Every frontline employee gets a company mailbox." },
+      { "question": "How much storage does Frontline Starter include per user?", "answer": "Frontline Starter includes 5 GB of storage per user, a lighter allowance sized for staff who work primarily in Meet, Chat, and lightweight documents rather than heavy file storage." },
+      { "question": "How many participants can join a Google Meet call on Frontline Starter?", "answer": "Frontline Starter supports Google Meet calls with up to 100 participants." },
+      { "question": "What is advanced endpoint management in Frontline Starter?", "answer": "It lets your IT admin remotely secure, lock, or wipe mobile devices used by frontline staff, which matters for shared or field hardware that's more likely to be lost or reassigned than an office desktop." },
+      { "question": "How much does Google Workspace Frontline Starter cost?", "answer": "Google does not publish flat public per-seat pricing for Frontline Starter. As your reseller, TechBliss provides a custom quote based on your frontline headcount after a short assessment call." },
+      { "question": "How is Frontline Starter different from Frontline Standard?", "answer": "Frontline Standard includes everything in Frontline Starter plus enterprise DLP, Context-Aware Access, Vault for eDiscovery, enterprise endpoint management, and Cloud Identity Premium — additional security and compliance controls Frontline Starter doesn't have." },
+      { "question": "Is Frontline Starter suitable for staff who share devices across shifts?", "answer": "Yes, we configure shared or kiosk-style device setups specifically for environments where multiple staff use the same hardware across different shifts." },
+      { "question": "Can we upgrade from Frontline Starter to Frontline Standard later?", "answer": "Yes, as your reseller we handle tier upgrades directly, adding DLP, Context-Aware Access, and Vault without requiring you to re-onboard your entire domain." },
+      { "question": "Do you support Frontline Starter clients outside Delhi NCR?", "answer": "Yes, while we're based in East Delhi and work closely with clients across Delhi NCR, Noida, and Ghaziabad, our Frontline Starter support is remote-first and available to organizations anywhere in India." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Get Your Frontline Team on Google Workspace?",
+    "text": "Get a free frontline rollout and device management assessment from a Google Workspace reseller that answers the phone — no obligation, just a clear plan for your shift-based teams.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare Workspace Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Other Google Workspace Plans & Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "Compare All Workspace Plans", "href": "google-workspace-comparison.html" },
+      { "icon": "fas fa-rupee-sign", "text": "Google Workspace Pricing", "href": "google-workspace-pricing.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-user-shield", "text": "Frontline Standard (DLP & Vault)", "href": "google-workspace-frontline-standard.html" },
+      { "icon": "fas fa-rocket", "text": "Business Starter (30GB)", "href": "google-workspace-business-starter.html" },
+      { "icon": "fas fa-hdd", "text": "Business Standard (2TB & eSignature)", "href": "google-workspace-business-standard.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Plus (5TB & Vault)", "href": "google-workspace-business-plus.html" },
+      { "icon": "fas fa-building", "text": "Enterprise Plus (Custom)", "href": "google-workspace-enterprise-plus.html" },
+      { "icon": "fas fa-server", "text": "Enterprise Standard (Custom)", "href": "google-workspace-enterprise-standard.html" },
+      { "icon": "fas fa-users", "text": "Essentials (No Gmail)", "href": "google-workspace-essentials.html" }
+    ]
+  }
+}

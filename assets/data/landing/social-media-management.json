@@ -1,0 +1,158 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fab fa-instagram",
+    "eyebrow": "Social Media Management for Growing Brands",
+    "titleHtml": "Social Media <span class=\"landing-accent-text\">Management</span> That Builds Real Audience, Not Just Posts",
+    "subheading": "TechBliss Solutions handles social media management across Instagram, LinkedIn, and Facebook with a content calendar, community management, and reporting tied to engagement and leads — not just how many posts went out this month.",
+    "trustBadges": [
+      { "icon": "fas fa-calendar-alt", "text": "Content Calendar" },
+      { "icon": "fas fa-comments", "text": "Community Management" },
+      { "icon": "fas fa-chart-line", "text": "Engagement Reporting" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" }
+    ],
+    "primaryCta": { "text": "Get My Free Audit", "href": "#contact", "icon": "fas fa-magnifying-glass-chart" },
+    "secondaryCta": { "text": "See Our Process", "href": "#contact", "icon": "fas fa-route" },
+    "stats": [
+      { "value": "13+", "label": "Years in Content & Marketing" },
+      { "value": "40%", "label": "Average Engagement Growth" },
+      { "value": "24/7", "label": "Community Monitoring" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why Consistency Matters",
+    "title": "What Social Media Management Should Actually Deliver",
+    "text": "Posting randomly whenever someone on the team remembers isn't social media management — it's a to-do list nobody's accountable for. TechBliss Solutions builds a content calendar, handles community replies, and reports on engagement and follower growth as a managed function, not a side task squeezed between other work.",
+    "cards": [
+      { "icon": "fas fa-calendar-alt", "title": "A Real Content Calendar", "text": "Planned posts across platforms instead of reactive, last-minute content." },
+      { "icon": "fas fa-comments", "title": "Community Management Included", "text": "Comments and DMs get responded to promptly, not left unanswered for days." },
+      { "icon": "fas fa-palette", "title": "On-Brand Visual Consistency", "text": "Graphics and video content that look consistent across every platform, not mismatched templates." },
+      { "icon": "fas fa-chart-bar", "title": "Reporting Beyond Vanity Metrics", "text": "Engagement and follower growth tracked against actual business goals, not just likes." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Offer",
+    "title": "Our Social Media Management Services",
+    "items": [
+      { "icon": "fas fa-calendar-alt", "title": "Content Calendar Planning", "text": "Monthly content plans across Instagram, LinkedIn, and Facebook aligned to your business goals." },
+      { "icon": "fas fa-pen-nib", "title": "Content Creation", "text": "Graphics, captions, and short-form video created specifically for each platform." },
+      { "icon": "fas fa-comments", "title": "Community Management", "text": "Comments, DMs, and reviews monitored and responded to promptly." },
+      { "icon": "fas fa-hashtag", "title": "Hashtag & SEO Strategy", "text": "Platform-specific discoverability strategy to reach beyond your existing followers." },
+      { "icon": "fas fa-ad", "title": "Paid Social Boosting", "text": "Strategic ad spend behind top-performing organic content." },
+      { "icon": "fas fa-chart-bar", "title": "Monthly Performance Reporting", "text": "Engagement, reach, and follower growth reported against real business goals." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "How We Price",
+    "title": "Social Media Management Packages",
+    "text": "Every social media management engagement is scoped to your platforms and posting frequency — here's the general shape of our packages.",
+    "plans": [
+      { "name": "Starter", "price": "₹15,000", "period": "month", "desc": "For businesses managing one platform consistently", "features": ["1 platform managed", "12 posts per month", "Basic community management", "Monthly reporting"], "cta": { "text": "Start Here", "href": "#contact" } },
+      { "name": "Growth", "price": "₹35,000", "period": "month", "desc": "For businesses active across multiple platforms", "features": ["2-3 platforms managed", "20+ posts per month", "Full community management", "Bi-weekly reporting"], "featured": true, "featuredLabel": "Most Popular", "cta": { "text": "Choose Growth", "href": "#contact" } },
+      { "name": "Enterprise", "price": "Custom", "period": "", "desc": "For brands needing a dedicated content team", "features": ["All major platforms", "Daily posting & engagement", "Dedicated content team", "Weekly reporting"], "cta": { "text": "Talk to Sales", "href": "#contact" } },
+      { "name": "Campaign-Based", "price": "Custom", "period": "", "desc": "For a single launch or seasonal campaign", "features": ["Scoped content deliverables", "Fixed timeline", "One-time reporting", "No long-term contract"], "cta": { "text": "Get a Quote", "href": "#contact" } }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Social Media Management Clients Have Achieved",
+    "items": [
+      { "value": "40%", "label": "Average Engagement Growth" },
+      { "value": "2x", "label": "Average Follower Growth" },
+      { "value": "100+", "label": "Content Calendars Managed" },
+      { "value": "24/7", "label": "Community Monitoring" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "Platforms We Manage",
+    "title": "Platforms Covered by Our Social Media Management",
+    "items": [
+      { "icon": "fab fa-instagram", "text": "Instagram" },
+      { "icon": "fab fa-linkedin", "text": "LinkedIn" },
+      { "icon": "fab fa-facebook-f", "text": "Facebook" },
+      { "icon": "fab fa-youtube", "text": "YouTube" },
+      { "icon": "fab fa-whatsapp", "text": "WhatsApp Business" },
+      { "icon": "fas fa-calendar-alt", "text": "Scheduling Tools" },
+      { "icon": "fas fa-chart-bar", "text": "Analytics Dashboards" },
+      { "icon": "fas fa-ad", "text": "Paid Social Ads" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Brands Choose TechBliss for Social Media Management",
+    "text": "We've managed social media for founders posting their first brand content and for established businesses running multi-platform content calendars. What stays consistent is accountability — someone owns the calendar every single week.",
+    "cta": { "text": "Get a Free Audit", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-calendar-alt", "title": "Consistent Posting Calendar", "text": "Planned content, not reactive last-minute posts." },
+      { "icon": "fas fa-comments", "title": "Real Community Management", "text": "Comments and DMs answered promptly, not left unread." },
+      { "icon": "fas fa-palette", "title": "Consistent Brand Visuals", "text": "Graphics and video that look consistent across every platform." },
+      { "icon": "fas fa-chart-bar", "title": "Business-Tied Reporting", "text": "Reports tracked against real goals, not just vanity metrics." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person content strategy sessions across Delhi NCR, Noida, and Ghaziabad." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated content manager who knows your brand voice." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Social Media Management Process",
+    "steps": [
+      { "title": "Brand & Audience Review", "text": "We review your current presence, competitors, and target audience before planning content." },
+      { "title": "Content Calendar Build", "text": "A monthly content plan is built and approved before anything goes live." },
+      { "title": "Post & Engage", "text": "Content is published on schedule, with comments and DMs monitored daily." },
+      { "title": "Report & Refine", "text": "Monthly reporting drives what content gets repeated or adjusted." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries Our Social Media Management Supports",
+    "items": [
+      { "icon": "fas fa-building", "text": "Startups & SMBs" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-truck", "text": "Logistics" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Social Media Management",
+    "items": [
+      { "quote": "We used to post whenever someone remembered. Now there's an actual calendar and our engagement has genuinely grown month over month.", "name": "Rohan Mehta", "role": "Founder, Noida" },
+      { "quote": "Having someone answer our Instagram DMs within the hour instead of days made a visible difference in customer trust.", "name": "Priya Nair", "role": "Marketing Lead, Ghaziabad" },
+      { "quote": "The monthly reports actually tie back to leads, not just likes, which is what convinced us to keep the retainer going.", "name": "Amit Verma", "role": "CEO, AV Logistics, Delhi NCR" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Social Media Management",
+    "items": [
+      { "question": "What does social media management include?", "answer": "Social media management typically includes content calendar planning, content creation, community management (responding to comments and DMs), and monthly performance reporting across chosen platforms." },
+      { "question": "How much does social media management cost?", "answer": "Packages typically start around ₹15,000 per month for single-platform management and scale to custom enterprise pricing for multi-platform, daily-posting engagements." },
+      { "question": "Which platforms does social media management cover?", "answer": "Most engagements cover Instagram, LinkedIn, and Facebook, with YouTube and WhatsApp Business often added depending on the brand's audience." },
+      { "question": "Does social media management include paid ads?", "answer": "Paid social boosting behind top-performing organic content is often included or available as an add-on, depending on the package." },
+      { "question": "How is social media management different from just posting content?", "answer": "Management includes strategy, a content calendar, community engagement, and reporting — not just scheduling posts without a plan or follow-up." },
+      { "question": "How long before social media management shows results?", "answer": "Engagement improvements can appear within the first month, while meaningful follower and reach growth typically builds over 3-6 months of consistent posting." },
+      { "question": "Do you create the content or do we provide it?", "answer": "We handle content creation — graphics, captions, and video — as part of the service, though we can also incorporate content you provide." },
+      { "question": "Can social media management help generate leads, not just engagement?", "answer": "Yes, when paired with clear calls-to-action and lead capture, social media management can be tied directly to lead generation goals, not just vanity engagement metrics." }
+    ]
+  },
+  "cta": {
+    "title": "Ready for Social Media Management That Actually Gets Managed?",
+    "text": "Get a free audit of your current social presence — no obligation, just a clear picture of what's working and what's not.",
+    "primaryCta": { "text": "Get My Free Audit", "href": "#contact", "icon": "fas fa-magnifying-glass-chart" },
+    "secondaryCta": { "text": "Talk to Our Team", "href": "#contact", "icon": "fas fa-comments" }
+  },
+  "related": {
+    "title": "Explore Our Other TechBliss Services",
+    "items": [
+      { "icon": "fas fa-bullhorn", "text": "Digital Marketing Agency", "href": "digital-marketing-agency.html" },
+      { "icon": "fas fa-funnel-dollar", "text": "Lead Generation Company", "href": "lead-generation-company.html" },
+      { "icon": "fab fa-linkedin", "text": "LinkedIn Automation Agency", "href": "linkedin-automation-agency.html" },
+      { "icon": "fas fa-chart-line", "text": "Performance Marketing Agency", "href": "performance-marketing-agency.html" },
+      { "icon": "fas fa-search", "text": "SEO and AEO Agency", "href": "seo-aeo-agency.html" },
+      { "icon": "fas fa-robot", "text": "AI Automation Agency", "href": "ai-automation-agency.html" }
+    ]
+  }
+}

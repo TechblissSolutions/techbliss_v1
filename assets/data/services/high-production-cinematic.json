@@ -1,0 +1,47 @@
+{
+  "name": "High-Production Cinematic Content",
+  "containerId": "high-production-cinematic-container",
+  "image": "assets/img/products/high-production-cinematic.jpeg",
+  "overview": "This is the tier for a brand film or flagship advertisement where the production value itself is part of the message — a luxury property, a major product launch, a company's signature piece of content meant to run for years, not a quarter. Drone cinematography, color grading, and sound design get the time and budget that a routine promotional video wouldn't justify, because the goal here is a specific emotional impression, not just information delivery.",
+  "additionalInfo": "This level of production isn't the right fit for every video need, and we'll say so directly — a routine product announcement doesn't need a cinematic brand film, and spending that budget there would be wasted. This service exists for the specific moments where the investment actually matches the stakes.",
+  "keyBenefits": [
+    "Hollywood-Level Production – Stunning visuals with professional-grade equipment and techniques.",
+    "Compelling Storytelling – Emotion-driven narratives that create lasting brand impressions.",
+    "Multi-Platform Optimization – Cinematic content tailored for web, social media, and broadcast.",
+    "Enhanced Brand Perception – Elevate your brand’s identity with premium visual aesthetics.",
+    "High Engagement & Conversion – Visually striking content that drives audience interaction."
+  ],
+  "keyFeatures": [
+    "Cinematic Advertisements & Brand Films",
+    "4K/8K Video Production & Drone Cinematography",
+    "Advanced Motion Graphics & Visual Effects",
+    "Storyboarding, Scriptwriting & Concept Development",
+    "Post-Production Editing, Color Grading & Sound Design"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Premium Visual Experience",
+      "text": "We craft high-definition, cinematic visuals that elevate your brand’s storytelling."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Cutting-Edge Production Techniques",
+      "text": "Utilizing the latest filming, editing, and VFX technology to create breathtaking content."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What industries benefit from high-production cinematic content?",
+      "answer": "Luxury, real estate, tourism, and flagship product launches tend to justify this investment most — categories where the emotional impression of premium visuals directly supports the brand's positioning."
+    },
+    {
+      "question": "Do you handle concept development and scripting?",
+      "answer": "Yes, full creative development including scripting, storyboarding, and direction — the concept is developed before any filming happens, not improvised on set."
+    },
+    {
+      "question": "Can cinematic content be optimized for different platforms?",
+      "answer": "Yes, though we'd flag upfront if a project's goals don't actually call for this level of production — matching the investment to the actual stakes matters more than defaulting to the most premium option."
+    }
+  ]
+}

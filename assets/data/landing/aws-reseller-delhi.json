@@ -1,0 +1,486 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/aws.png",
+    "badgeIcon": "fab fa-aws",
+    "eyebrow": "Authorized AWS Partner in Delhi",
+    "titleHtml": "AWS Cloud <span class=\"landing-accent-text\">Reseller</span> in Delhi",
+    "subheading": "Delhi's business landscape spans Connaught Place, Okhla, and Netaji Subhash Place, with companies ranging across corporate head offices, it services & consulting, and e-commerce & d2c. TechBliss Solutions works with Delhi businesses to get AWS architecture, migration, and cost optimization handled by people who actually pick up the phone, not a rotating support queue.",
+    "trustBadges": [
+      {
+        "icon": "fas fa-check-circle",
+        "text": "Certified AWS Partner"
+      },
+      {
+        "icon": "fas fa-headset",
+        "text": "24/7 Support"
+      },
+      {
+        "icon": "fas fa-exchange-alt",
+        "text": "Zero-Downtime Migration"
+      },
+      {
+        "icon": "fas fa-coins",
+        "text": "Cost Optimization"
+      }
+    ],
+    "primaryCta": {
+      "text": "Talk to a Cloud Architect",
+      "href": "#contact",
+      "icon": "fas fa-comments"
+    },
+    "secondaryCta": {
+      "text": "Explore AWS Services",
+      "href": "../aws.html",
+      "icon": "fab fa-aws"
+    },
+    "stats": [
+      {
+        "value": "13+",
+        "label": "Years Supporting Cloud Migrations"
+      },
+      {
+        "value": "24/7",
+        "label": "Infrastructure Monitoring"
+      },
+      {
+        "value": "30%",
+        "label": "Avg. Cost Reduction Post-Optimization"
+      },
+      {
+        "value": "Delhi",
+        "label": "Delhi Coverage"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why Work With an AWS Partner",
+    "title": "What an AWS Partner Does for Delhi Businesses",
+    "text": "Delhi's business landscape spans Connaught Place, Okhla, and Netaji Subhash Place, with companies ranging across corporate head offices, it services & consulting, and e-commerce & d2c. TechBliss Solutions works with Delhi businesses to get AWS architecture, migration, and cost optimization handled by a team that understands the local business mix, not a one-size-fits-all rollout. Working with a partner who reviews your architecture regularly means you catch cost and security issues before they become expensive problems.",
+    "cards": [
+      {
+        "icon": "fas fa-drafting-compass",
+        "title": "Right-Sized Architecture",
+        "text": "EC2 instance types, storage classes, and networking designed around your actual workload, not the defaults AWS's console nudges you toward."
+      },
+      {
+        "icon": "fas fa-route",
+        "title": "Migration Without Downtime",
+        "text": "Phased cutovers with rollback plans in place, so production traffic keeps flowing while the underlying infrastructure changes underneath it."
+      },
+      {
+        "icon": "fas fa-coins",
+        "title": "Cost Optimization That Sticks",
+        "text": "Reserved instances, savings plans, and right-sizing reviewed on a schedule, not a one-time audit that goes stale within a quarter."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Security & Compliance Built In",
+        "text": "IAM least-privilege policies, VPC isolation, and encryption configured correctly before go-live, not retrofitted after an audit finding."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "AWS Services We Provide",
+    "items": [
+      {
+        "icon": "fas fa-cloud-upload-alt",
+        "title": "Cloud Migration & Assessment",
+        "text": "Workload discovery and migration planning from on-premise, other clouds, or legacy hosting, with a phased cutover plan built around your risk tolerance."
+      },
+      {
+        "icon": "fas fa-server",
+        "title": "Compute & EC2 Provisioning",
+        "text": "Instance types, auto-scaling groups, and load balancers sized for your actual traffic patterns, not guessed at during a rushed setup."
+      },
+      {
+        "icon": "fas fa-database",
+        "title": "Database & Storage Architecture",
+        "text": "RDS, DynamoDB, and S3 configured for performance and durability, with backup and disaster recovery built in from day one."
+      },
+      {
+        "icon": "fas fa-user-shield",
+        "title": "Security & IAM Configuration",
+        "text": "Least-privilege IAM policies, VPC network isolation, and encryption at rest and in transit configured before any workload goes live."
+      },
+      {
+        "icon": "fas fa-chart-line",
+        "title": "Monitoring & Cost Optimization",
+        "text": "CloudWatch dashboards, budget alerts, and quarterly right-sizing reviews so your bill reflects what you actually use."
+      },
+      {
+        "icon": "fas fa-headset",
+        "title": "24/7 Managed Support",
+        "text": "Infrastructure incidents, scaling events, and configuration issues get a response around the clock, not just during business hours."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Engagement Options",
+    "title": "AWS Packages Available Through Your Partner",
+    "text": "AWS itself bills on consumption, not a flat per-user fee — the packages below cover the architecture, migration, and management work TechBliss does around that AWS bill. Pick the engagement level that matches where your infrastructure is today.",
+    "plans": [
+      {
+        "name": "Cloud Starter",
+        "price": "₹25,000",
+        "period": "one-time",
+        "desc": "For teams launching their first production AWS workload",
+        "features": [
+          "Architecture design & setup",
+          "Up to 5 EC2/RDS resources",
+          "Basic IAM & security config",
+          "30 days post-launch support"
+        ],
+        "cta": {
+          "text": "Choose Starter",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Migration & Scale",
+        "price": "₹75,000",
+        "period": "one-time",
+        "desc": "For teams migrating an existing workload to AWS",
+        "features": [
+          "Full workload migration",
+          "Auto-scaling & load balancing",
+          "Backup & disaster recovery setup",
+          "90 days post-launch support"
+        ],
+        "featured": true,
+        "featuredLabel": "Most Popular",
+        "cta": {
+          "text": "Choose Migration",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Managed AWS",
+        "price": "₹35,000",
+        "period": "month",
+        "desc": "For teams that want ongoing infrastructure management",
+        "features": [
+          "24/7 monitoring & incident response",
+          "Monthly cost optimization review",
+          "Security patching & audits",
+          "Dedicated account contact"
+        ],
+        "cta": {
+          "text": "Choose Managed",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "period": "",
+        "desc": "For larger organizations with complex multi-account setups",
+        "features": [
+          "Multi-account AWS Organizations",
+          "Custom compliance architecture",
+          "Dedicated cloud architect",
+          "SLA-backed support"
+        ],
+        "cta": {
+          "text": "Talk to Sales",
+          "href": "#contact"
+        }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our AWS Clients Have Achieved",
+    "items": [
+      {
+        "value": "150+",
+        "label": "Workloads Migrated"
+      },
+      {
+        "value": "30%",
+        "label": "Avg. Cost Reduction"
+      },
+      {
+        "value": "99.9%",
+        "label": "Uptime SLA Delivered"
+      },
+      {
+        "value": "24hr",
+        "label": "Avg. Support Response Time"
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What We Work With",
+    "title": "AWS Services You Get Through Your Partner",
+    "items": [
+      {
+        "icon": "fas fa-server",
+        "text": "EC2"
+      },
+      {
+        "icon": "fas fa-hdd",
+        "text": "S3"
+      },
+      {
+        "icon": "fas fa-database",
+        "text": "RDS"
+      },
+      {
+        "icon": "fas fa-bolt",
+        "text": "Lambda"
+      },
+      {
+        "icon": "fas fa-network-wired",
+        "text": "VPC"
+      },
+      {
+        "icon": "fas fa-globe",
+        "text": "CloudFront"
+      },
+      {
+        "icon": "fas fa-user-shield",
+        "text": "IAM"
+      },
+      {
+        "icon": "fas fa-chart-area",
+        "text": "CloudWatch"
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss as Their AWS Partner",
+    "text": "As an AWS partner, we've supported Delhi startups launching their first production workload and established companies migrating hundreds of resources at once. What stays consistent across both is that we treat your AWS bill as something to actively manage, not a fixed cost to accept.",
+    "cta": {
+      "text": "Start Your Migration",
+      "href": "#contact"
+    },
+    "items": [
+      {
+        "icon": "fas fa-certificate",
+        "title": "Certified AWS Partner",
+        "text": "Architecture and migration work backed by certified AWS expertise, not a generalist IT vendor learning on your infrastructure."
+      },
+      {
+        "icon": "fas fa-clock",
+        "title": "24/7 Infrastructure Support",
+        "text": "A weekend scaling event or security alert gets a response the same night, not a Monday-morning callback."
+      },
+      {
+        "icon": "fas fa-coins",
+        "title": "Active Cost Management",
+        "text": "Reserved instances, savings plans, and right-sizing reviewed quarterly, not set once and forgotten."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Security-First Architecture",
+        "text": "IAM least-privilege, VPC isolation, and encryption enforced from the first deployment, not retrofitted later."
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "title": "Based in East Delhi, Active Across Delhi",
+        "text": "Based in East Delhi with dedicated remote-first support for Delhi clients across Connaught Place, Okhla, Netaji Subhash Place, not just an offshore ticket queue."
+      },
+      {
+        "icon": "fas fa-comments",
+        "title": "One Point of Contact",
+        "text": "A dedicated cloud architect who already knows your architecture history instead of a rotating support queue."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our AWS Onboarding Process",
+    "steps": [
+      {
+        "title": "Cloud Assessment & Architecture Design",
+        "text": "We review your current workload, traffic patterns, and compliance needs to design the right AWS architecture."
+      },
+      {
+        "title": "Migration Planning & Execution",
+        "text": "A phased cutover plan with rollback options in place, so production traffic keeps flowing throughout."
+      },
+      {
+        "title": "Go-Live & Validation",
+        "text": "Load testing and monitoring validation before declaring the migration complete, not just a DNS switch and hope."
+      },
+      {
+        "title": "Ongoing Monitoring & Optimization",
+        "text": "CloudWatch dashboards, budget alerts, and quarterly cost reviews to keep your architecture and bill aligned with actual usage."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries We Support as Your Delhi AWS Partner",
+    "items": [
+      {
+        "icon": "fas fa-building",
+        "text": "Corporate Head Offices"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "IT Services & Consulting"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "E-commerce & D2C"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "EdTech"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "Government & PSU Adjacent"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "Media & Publishing"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "Healthcare Networks"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "Manufacturing & Trading"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Delhi Clients Say About Our AWS Support",
+    "items": [
+      {
+        "quote": "Our compliance team needed VPC isolation and IAM audit trails documented clearly enough to hand to an external auditor. That documentation is now part of our standard process.",
+        "name": "Rajeev Malhotra",
+        "role": "IT Director, Corporate Head Office, Connaught Place"
+      },
+      {
+        "quote": "Peak traffic during sale season used to mean panic. Auto-scaling groups configured properly means our ops team sleeps through it now.",
+        "name": "Priya Sinha",
+        "role": "Head of Engineering, E-commerce Company, Okhla"
+      },
+      {
+        "quote": "We needed a partner who understood both AWS and our existing on-prem setup for a phased migration. TechBliss planned it in stages instead of pushing an all-at-once cutover.",
+        "name": "Karan Bhatia",
+        "role": "Founder, IT Services Firm, Netaji Subhash Place"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — AWS Partner — Delhi",
+    "items": [
+      {
+        "question": "What does an AWS partner do differently than buying directly from Amazon?",
+        "answer": "An AWS partner handles architecture design, migration planning, security configuration, and ongoing cost optimization, so your team isn't left configuring VPCs and IAM policies alone or waiting in AWS's general support queue."
+      },
+      {
+        "question": "Is TechBliss a certified AWS partner?",
+        "answer": "Yes. TechBliss Solutions works with certified AWS expertise to provision, architect, and support AWS infrastructure for businesses across India."
+      },
+      {
+        "question": "Can you migrate our existing infrastructure to AWS without downtime?",
+        "answer": "Yes. We plan phased migrations with rollback options in place, validating each stage before moving to the next, so production traffic keeps flowing throughout the cutover."
+      },
+      {
+        "question": "How is AWS pricing structured when working with a partner?",
+        "answer": "AWS itself bills on consumption — compute, storage, and data transfer used. Our engagement packages cover the architecture, migration, and management work around that usage, priced separately from your AWS bill."
+      },
+      {
+        "question": "Can you help reduce our existing AWS costs?",
+        "answer": "Yes, cost optimization reviews are a core part of our managed AWS service — reserved instances, savings plans, and right-sizing typically reduce client bills by 20-30% in the first quarter."
+      },
+      {
+        "question": "What happens if we need to scale our infrastructure later?",
+        "answer": "As your AWS partner, we handle scaling directly — adjusting auto-scaling groups, instance types, and architecture as your traffic and storage needs grow, without requiring a full re-architecture."
+      },
+      {
+        "question": "Do you support businesses outside Delhi NCR?",
+        "answer": "Yes, while we're based in East Delhi, our AWS support is remote-first and available to businesses in Delhi and anywhere in India."
+      },
+      {
+        "question": "How long does a typical AWS migration take?",
+        "answer": "Most small to mid-sized migrations complete within two to six weeks, depending on workload complexity and data volume, with a rollback plan kept in place until the new environment is fully validated."
+      },
+      {
+        "question": "Is technical support included after the migration?",
+        "answer": "Yes, our managed AWS service includes 24/7 support for infrastructure incidents, scaling events, and security alerts, not just support during the initial setup window."
+      },
+      {
+        "question": "Do you offer in-person consultations in Delhi?",
+        "answer": "Yes, for Delhi clients across Connaught Place, Okhla, Netaji Subhash Place, we can schedule in-person architecture reviews and onboarding sessions in addition to remote support."
+      },
+      {
+        "question": "Can you configure AWS for compliance-heavy industries?",
+        "answer": "Yes, we regularly configure VPC isolation, encryption at rest, and audit logging for clients in fintech, healthcare, and other regulated industries who need to satisfy compliance and data residency requirements."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Move to AWS in Delhi?",
+    "text": "Get a free architecture and cost assessment from an AWS partner that answers the phone — no obligation, just a clear migration plan.",
+    "primaryCta": {
+      "text": "Book a Free Assessment",
+      "href": "#contact",
+      "icon": "fas fa-calendar-check"
+    },
+    "secondaryCta": {
+      "text": "Explore AWS Services",
+      "href": "../aws.html",
+      "icon": "fab fa-aws"
+    }
+  },
+  "related": {
+    "title": "Explore AWS Reseller in Other Cities",
+    "items": [
+      {
+        "icon": "fab fa-aws",
+        "text": "AWS Services Overview",
+        "href": "../aws.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "Hybrid Cloud Solutions",
+        "href": "../hybrid-cloud.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "AWS Reseller in Mumbai",
+        "href": "aws-reseller-mumbai.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "AWS Reseller in Bangalore",
+        "href": "aws-reseller-bangalore.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "AWS Reseller in Hyderabad",
+        "href": "aws-reseller-hyderabad.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "AWS Reseller in Chennai",
+        "href": "aws-reseller-chennai.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "AWS Reseller in Kolkata",
+        "href": "aws-reseller-kolkata.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "AWS Reseller in Pune",
+        "href": "aws-reseller-pune.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "AWS Reseller in Ahmedabad",
+        "href": "aws-reseller-ahmedabad.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Enterprise Google Workspace Partner",
+    "titleHtml": "Enterprise-Grade Google Workspace, <span class=\"landing-accent-text\">Backed by Experts</span>",
+    "subheading": "Rolling out Google Workspace across a larger organization means IAM policies, device management, and eDiscovery need to be right the first time, not retrofitted after an audit finding. TechBliss works with IT and security teams to deploy Google Workspace with enterprise-grade governance and a dedicated account manager who already knows your setup.",
+    "trustBadges": [
+      {
+        "icon": "fas fa-check-circle",
+        "text": "Certified Partner"
+      },
+      {
+        "icon": "fas fa-headset",
+        "text": "SLA-Backed Support"
+      },
+      {
+        "icon": "fas fa-gift",
+        "text": "Security-First Setup"
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "text": "Dedicated Account Manager"
+      }
+    ],
+    "primaryCta": {
+      "text": "Talk to a Solutions Architect",
+      "href": "#contact",
+      "icon": "fas fa-comments"
+    },
+    "secondaryCta": {
+      "text": "Call +91 9716813099",
+      "href": "tel:+919716813099",
+      "icon": "fas fa-phone"
+    },
+    "stats": [
+      {
+        "value": "13+",
+        "label": "Years Supporting Enterprise Rollouts"
+      },
+      {
+        "value": "24/7",
+        "label": "SLA-Backed Support"
+      },
+      {
+        "value": "500+",
+        "label": "Mailboxes Migrated"
+      },
+      {
+        "value": "100%",
+        "label": "Domains Kept Live During Cutover"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Enterprise Google Workspace Partner",
+    "title": "Enterprise-Grade Google Workspace, Backed by Experts",
+    "text": "Enterprise IT teams don’t just need licenses provisioned — they need a partner who understands audit requirements, can document configuration decisions, and answers escalations quickly. That’s the standard we hold every enterprise engagement to.",
+    "cards": [
+      {
+        "icon": "fas fa-user-shield",
+        "title": "Security-First Configuration",
+        "text": "Two-factor enforcement, device policy, and DLP rules configured as part of the initial rollout, not added after a security review flags a gap."
+      },
+      {
+        "icon": "fas fa-balance-scale",
+        "title": "Compliance-Ready Setup",
+        "text": "Vault retention, audit logging, and eDiscovery configured to satisfy regulatory record-keeping requirements from day one."
+      },
+      {
+        "icon": "fas fa-user-tie",
+        "title": "Dedicated Account Manager",
+        "text": "One point of contact who knows your domain history and admin console configuration, instead of a rotating support queue."
+      },
+      {
+        "icon": "fas fa-file-contract",
+        "title": "SLA-Backed Support",
+        "text": "Guaranteed response times for admin console issues and account incidents, documented in your service agreement."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "What’s Included",
+    "items": [
+      {
+        "icon": "fas fa-user-shield",
+        "title": "Security-First Configuration",
+        "text": "Two-factor enforcement, device policy, and DLP rules configured as part of the initial rollout, not added after a security review flags a gap."
+      },
+      {
+        "icon": "fas fa-balance-scale",
+        "title": "Compliance-Ready Setup",
+        "text": "Vault retention, audit logging, and eDiscovery configured to satisfy regulatory record-keeping requirements from day one."
+      },
+      {
+        "icon": "fas fa-user-tie",
+        "title": "Dedicated Account Manager",
+        "text": "One point of contact who knows your domain history and admin console configuration, instead of a rotating support queue."
+      },
+      {
+        "icon": "fas fa-file-contract",
+        "title": "SLA-Backed Support",
+        "text": "Guaranteed response times for admin console issues and account incidents, documented in your service agreement."
+      },
+      {
+        "icon": "fas fa-sitemap",
+        "title": "Admin Console Governance",
+        "text": "Organizational units, group policies, and access controls structured to match your reporting lines, not a flat default."
+      },
+      {
+        "icon": "fas fa-globe",
+        "title": "Multi-Domain Management",
+        "text": "Managing multiple domains or subsidiaries under a unified Workspace setup with consistent policy enforcement."
+      }
+    ]
+  },
+  "pricing": null,
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Google Workspace Clients Have Achieved",
+    "items": [
+      {
+        "value": "500+",
+        "label": "Mailboxes Migrated"
+      },
+      {
+        "value": "24hr",
+        "label": "Average Migration Turnaround"
+      },
+      {
+        "value": "40%",
+        "label": "Fewer Support Tickets Post-Onboarding"
+      },
+      {
+        "value": "100%",
+        "label": "Domains Kept Live During Cutover"
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What’s Included",
+    "title": "Google Workspace Apps You Get",
+    "items": [
+      {
+        "icon": "fas fa-envelope",
+        "text": "Gmail"
+      },
+      {
+        "icon": "fas fa-hdd",
+        "text": "Drive"
+      },
+      {
+        "icon": "fas fa-file-alt",
+        "text": "Docs"
+      },
+      {
+        "icon": "fas fa-table",
+        "text": "Sheets"
+      },
+      {
+        "icon": "fas fa-video",
+        "text": "Meet"
+      },
+      {
+        "icon": "fas fa-calendar-alt",
+        "text": "Calendar"
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "text": "Vault"
+      },
+      {
+        "icon": "fas fa-users-cog",
+        "text": "Admin Console"
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss",
+    "text": "Enterprise IT teams don’t just need licenses provisioned — they need a partner who understands audit requirements, can document configuration decisions, and answers escalations quickly. That’s the standard we hold every enterprise engagement to.",
+    "cta": {
+      "text": "Talk to a Solutions Architect",
+      "href": "#contact"
+    },
+    "items": [
+      {
+        "icon": "fas fa-certificate",
+        "title": "Certified Partner Status",
+        "text": "Enterprise deployments handled by a Google-authorized partner, not a generalist IT vendor learning on your infrastructure."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Security-First by Default",
+        "text": "IAM, DLP, and device policy considered part of the setup, not an afterthought."
+      },
+      {
+        "icon": "fas fa-user-tie",
+        "title": "One Dedicated Contact",
+        "text": "A named account manager instead of a ticket queue that starts from zero every time."
+      },
+      {
+        "icon": "fas fa-file-contract",
+        "title": "Documented SLA Response Times",
+        "text": "Support commitments your IT team can actually put in a vendor risk assessment."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Process",
+    "steps": [
+      {
+        "title": "Assessment",
+        "text": "We review your team size, current setup, and requirements to recommend the right approach."
+      },
+      {
+        "title": "Setup & Verification",
+        "text": "Domain, DNS, and admin console configured and verified before anything goes live."
+      },
+      {
+        "title": "Migration & Go-Live",
+        "text": "Data migrated with a rollback plan in place, validated before we call it complete."
+      },
+      {
+        "title": "Training & Ongoing Support",
+        "text": "Staff training delivered, followed by 24/7 support for admin console and account issues."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries We Support",
+    "items": [
+      {
+        "icon": "fas fa-chart-line",
+        "text": "Financial Services"
+      },
+      {
+        "icon": "fas fa-laptop-code",
+        "text": "IT & Product Companies"
+      },
+      {
+        "icon": "fas fa-shopping-cart",
+        "text": "E-commerce & D2C"
+      },
+      {
+        "icon": "fas fa-industry",
+        "text": "Manufacturing"
+      },
+      {
+        "icon": "fas fa-hospital",
+        "text": "Healthcare"
+      },
+      {
+        "icon": "fas fa-hotel",
+        "text": "Hospitality"
+      },
+      {
+        "icon": "fas fa-graduation-cap",
+        "text": "Education"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "Corporate Offices"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Our Clients Say",
+    "items": [
+      {
+        "quote": "The pricing was exactly what was quoted, no surprise add-ons when the invoice came. That alone made this an easy decision.",
+        "name": "Aditi Rao",
+        "role": "Operations Head, Financial Services Firm"
+      },
+      {
+        "quote": "Our migration happened over a weekend and nobody on Monday morning even noticed anything had changed.",
+        "name": "Farhan Sheikh",
+        "role": "IT Manager, Media Company"
+      },
+      {
+        "quote": "Support actually picks up the phone. That shouldn’t be a selling point but after our last vendor, it is.",
+        "name": "Neha Kulkarni",
+        "role": "Founder, Product Startup"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Can you configure Workspace for compliance-heavy industries?",
+        "answer": "Yes, we regularly configure Vault retention, DLP policies, and audit logging for financial services, healthcare, and other regulated clients who need to satisfy record-keeping requirements."
+      },
+      {
+        "question": "Do we get a dedicated point of contact?",
+        "answer": "Yes, enterprise engagements include a dedicated account manager who already knows your domain and configuration history, rather than a rotating support queue."
+      },
+      {
+        "question": "What does SLA-backed support actually mean?",
+        "answer": "Response time commitments are documented in your service agreement, so your IT team has something concrete to reference for vendor risk assessments."
+      },
+      {
+        "question": "Can you manage multiple domains or subsidiaries?",
+        "answer": "Yes, we can structure a unified Workspace setup across multiple domains with consistent policy enforcement."
+      },
+      {
+        "question": "Is TechBliss an authorized Google Workspace partner?",
+        "answer": "Yes, TechBliss Solutions is a trusted Google partner authorized to provision, license, and support Google Workspace accounts for businesses across India."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready for an Enterprise-Grade Rollout?",
+    "text": "Talk to a solutions architect about security, compliance, and dedicated support for your organization.",
+    "primaryCta": {
+      "text": "Talk to a Solutions Architect",
+      "href": "#contact",
+      "icon": "fas fa-calendar-check"
+    },
+    "secondaryCta": {
+      "text": "Call +91 9716813099",
+      "href": "tel:+919716813099",
+      "icon": "fas fa-phone"
+    }
+  },
+  "comparisonTable": {
+    "eyebrow": "Compare",
+    "title": "Standard Rollout vs. Enterprise-Managed Rollout",
+    "headers": [
+      "What You Get",
+      "Standard Rollout",
+      "Enterprise-Managed"
+    ],
+    "rows": [
+      [
+        "Security configuration",
+        "Basic defaults",
+        "DLP, IAM, device policy from day one"
+      ],
+      [
+        "Compliance documentation",
+        "Not included",
+        "Vault retention & audit logging"
+      ],
+      [
+        "Support contact",
+        "General queue",
+        "Dedicated account manager"
+      ],
+      [
+        "Response time",
+        "Best-effort",
+        "SLA-backed"
+      ],
+      [
+        "Multi-domain support",
+        "Manual",
+        "Unified governance"
+      ]
+    ]
+  },
+  "related": null
+}

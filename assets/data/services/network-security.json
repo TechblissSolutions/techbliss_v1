@@ -1,0 +1,46 @@
+{
+  "name": "Network Security",
+  "containerId": "network-security-container",
+  "image": "assets/img/products/network-security.jpeg",
+  "overview": "This is the layer most businesses never look at until something goes wrong with it — the firewall rules, the office Wi-Fi that hasn't been re-configured since it was installed, the VPN that half the remote team can't reliably connect through. We configure firewalls and network segmentation so a compromised device in one part of the network can't freely reach everything else, set up intrusion detection to flag unusual traffic, and build VPN access that's actually reliable for remote and hybrid staff instead of the flaky connection most teams learn to work around.",
+  "additionalInfo": "Network configurations drift — a firewall rule gets added for a one-off project and never removed, a guest Wi-Fi network ends up on the same segment as internal systems. Periodic review catches that drift before it becomes the gap an attacker finds first.",
+  "keyBenefits": [
+    "Advanced Threat Protection – Detect and prevent cyber threats in real-time",
+    "Secure Remote Access – Implement VPNs and access controls for remote workforce security",
+    "Firewall & Intrusion Prevention – Block unauthorized access and malicious attacks",
+    "Continuous Monitoring – 24/7 network surveillance to prevent data breaches"
+  ],
+  "keyFeatures": [
+    "Firewall Deployment & Network Segmentation",
+    "Intrusion Detection & Prevention Systems (IDS/IPS)",
+    "Virtual Private Network (VPN) & Remote Access Security",
+    "Endpoint Security & Secure Wi-Fi Configuration",
+    "24/7 Network Monitoring & Threat Intelligence"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Robust Network Protection",
+      "text": "Ensure business continuity with proactive threat detection and secure network infrastructure."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Network Security Support",
+      "text": "Get expert assistance to monitor, detect, and mitigate security threats in real-time."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is Network Security important for businesses?",
+      "answer": "It's the layer everything else runs on top of — even well-secured accounts and encrypted data are exposed if the underlying network lets an attacker move freely once they're in."
+    },
+    {
+      "question": "Can you secure remote access for employees?",
+      "answer": "Yes — we set up VPN access paired with multi-factor authentication so remote connections are both reliable and properly authenticated, not just password-protected."
+    },
+    {
+      "question": "Do you offer real-time network monitoring services?",
+      "answer": "Yes, intrusion detection and traffic monitoring are configured to flag unusual activity, so a problem gets noticed early instead of during an after-the-fact investigation."
+    }
+  ]
+}

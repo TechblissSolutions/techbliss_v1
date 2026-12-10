@@ -1,0 +1,46 @@
+{
+  "name": "Graphics Solution",
+  "containerId": "graphics-container",
+  "image": "assets/img/products/graphics-solution.jpeg",
+  "overview": "A business with five different logo variations floating around, inconsistent colors between its website and its social posts, and a pitch deck that looks like it belongs to a different company — that inconsistency is what makes a brand forgettable, not any single weak design. We build a coherent visual identity once (logo, color palette, typography) and apply it consistently across everything after — social graphics, presentations, print materials — so every touchpoint reinforces the same brand instead of looking like separate projects.",
+  "additionalInfo": "Design work holds up over time when there's a clear system behind it, not just a one-off file handed over with no guidance. We document the brand guidelines alongside the deliverables, so future materials — whether we produce them or someone else does — stay consistent with what's already been built.",
+  "keyBenefits": [
+    "Brand Identity – Create a unique and recognizable brand presence",
+    "Engaging Visuals – High-quality graphics that capture audience attention",
+    "Marketing Impact – Enhance social media, ads, and print materials",
+    "Custom Designs – Tailored graphics that fit your business needs"
+  ],
+  "keyFeatures": [
+    "Logo & Brand Identity Design",
+    "Social Media & Marketing Graphics",
+    "UI/UX Design for Websites & Apps",
+    "Corporate Presentations & Infographics",
+    "24/7 Graphic Design Support & Revisions"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Creative & Unique Designs",
+      "text": "Enhance brand recognition with professional, customized graphics."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Graphic Design Support",
+      "text": "Get expert assistance for revisions, updates, and creative guidance."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What types of graphic design services do you offer?",
+      "answer": "Logo and brand identity, social media graphics, UI/UX design, and print or presentation materials — all built from the same underlying brand system so nothing looks disconnected from the rest."
+    },
+    {
+      "question": "Can you create graphics tailored to our brand guidelines?",
+      "answer": "Yes — if brand guidelines already exist we work within them; if they don't, we help establish them as part of the project so future materials have something consistent to follow."
+    },
+    {
+      "question": "Do you provide unlimited revisions on designs?",
+      "answer": "We include multiple rounds of revisions to get the direction right, since the goal is a design the business is actually confident using everywhere, not just one that technically meets the brief."
+    }
+  ]
+}

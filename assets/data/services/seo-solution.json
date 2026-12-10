@@ -1,0 +1,55 @@
+{
+  "name": "Search Engine Optimization (SEO)",
+  "containerId": "seo-container",
+  "image": "assets/img/products/seo-solution.jpeg",
+  "overview": "SEO is the marketing channel that keeps paying off after you stop actively spending on it, which is exactly why it's worth doing properly instead of as an afterthought. We start with keyword research grounded in what your actual customers search for (not just high-volume terms with no buying intent behind them), fix the technical issues that quietly cap a site's ranking potential — slow load times, missing structured data, broken internal linking — and build content around topics your business can genuinely speak to with authority.",
+  "additionalInfo": "Rankings move slowly and unevenly, which is worth setting expectations around honestly rather than promising fast results a search algorithm doesn't actually deliver. We report on real movement — ranking positions, organic traffic, and which pages are actually earning clicks — instead of vanity metrics that look good but don't reflect anything happening in search results. We're based in East Delhi and run SEO for businesses across Delhi NCR, Ghaziabad, and Noida.",
+  "comparisonTable": {
+    "headers": ["Discipline", "What it targets", "Typical format that wins"],
+    "rows": [
+      ["SEO", "Classic Google search rankings", "Technically clean pages with clear on-page structure"],
+      ["AEO (Answer Engine Optimization)", "Featured snippets and voice/AI answers", "Direct, self-contained answers and FAQ blocks"],
+      ["GEO (Generative Engine Optimization)", "Being cited inside ChatGPT, Gemini, and Perplexity", "Original data points and balanced, factual comparisons"]
+    ]
+  },
+  "lastUpdated": "16 July 2026",
+  "keyBenefits": [
+    "Higher Search Rankings – Improve visibility on Google, Bing, and other search engines",
+    "Increased Organic Traffic – Drive targeted visitors to your website",
+    "Better User Experience – Optimize website performance and usability",
+    "Sustainable Growth – Long-term digital success with white-hat SEO strategies"
+  ],
+  "keyFeatures": [
+    "Keyword Research & Competitor Analysis",
+    "On-Page & Off-Page SEO Optimization",
+    "Technical SEO & Website Speed Optimization",
+    "Local SEO & Google My Business Management",
+    "24/7 SEO Performance Tracking & Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Data-Driven SEO Strategies",
+      "text": "Boost rankings with customized SEO techniques tailored to your business."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 SEO Monitoring & Support",
+      "text": "Ensure continuous optimization and performance tracking with expert assistance."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long does it take to see SEO results?",
+      "answer": "Meaningful movement typically takes a few months rather than weeks, since search engines need to recrawl and re-evaluate a site before rankings shift — how competitive your industry is affects the timeline more than anything we control directly."
+    },
+    {
+      "question": "Do you provide local SEO services?",
+      "answer": "Yes — Google Business Profile optimization and local citation consistency matter most for businesses that depend on nearby customers finding them, which local SEO specifically targets."
+    },
+    {
+      "question": "Can you help with e-Commerce SEO?",
+      "answer": "Yes, including product page structure and structured data, since product pages have different SEO requirements than a typical content page."
+    }
+  ]
+}

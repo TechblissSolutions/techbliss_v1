@@ -1,0 +1,158 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fas fa-funnel-dollar",
+    "eyebrow": "B2B & B2C Lead Generation Company",
+    "titleHtml": "The Lead Generation <span class=\"landing-accent-text\">Company</span> That Reports on Pipeline, Not Just Clicks",
+    "subheading": "TechBliss Solutions is a lead generation company building targeted campaigns, landing pages, and qualification workflows that hand your sales team real, sales-ready conversations — not a spreadsheet of unqualified form fills.",
+    "trustBadges": [
+      { "icon": "fas fa-bullseye", "text": "Qualified Leads Only" },
+      { "icon": "fas fa-chart-line", "text": "CRM-Synced Reporting" },
+      { "icon": "fas fa-robot", "text": "AI-Powered Targeting" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" }
+    ],
+    "primaryCta": { "text": "Get My Free Audit", "href": "#contact", "icon": "fas fa-magnifying-glass-chart" },
+    "secondaryCta": { "text": "See Our Process", "href": "#contact", "icon": "fas fa-route" },
+    "stats": [
+      { "value": "40%", "label": "Average Lead Quality Improvement" },
+      { "value": "24/7", "label": "Campaign Monitoring" },
+      { "value": "13+", "label": "Years in Lead Generation" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why Volume Isn't the Goal",
+    "title": "What a Lead Generation Company Should Actually Deliver",
+    "text": "A lead generation company that only optimizes for form-fill volume ends up handing your sales team a list of names that never answer the phone. TechBliss Solutions builds lead generation campaigns around qualification first — targeting the right job titles, industries, and buying signals so the leads that reach your CRM are ones your sales team can actually close.",
+    "cards": [
+      { "icon": "fas fa-bullseye", "title": "Targeting Before Volume", "text": "Campaigns built around your ideal customer profile, not the broadest possible audience." },
+      { "icon": "fas fa-filter", "title": "Qualification Built In", "text": "Forms and chat flows filter for budget, timeline, and fit before a lead ever reaches your sales team." },
+      { "icon": "fas fa-sync-alt", "title": "CRM-Synced Pipeline", "text": "Every lead is logged directly into your existing CRM, so nothing gets lost in a spreadsheet handoff." },
+      { "icon": "fas fa-chart-bar", "title": "Cost-Per-Qualified-Lead Reporting", "text": "We report on qualified leads and pipeline value, not just raw form submissions." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Offer",
+    "title": "Our Lead Generation Company Services",
+    "items": [
+      { "icon": "fas fa-bullseye", "title": "Ideal Customer Targeting", "text": "Campaigns built around job title, industry, and company size to reach real decision-makers." },
+      { "icon": "fas fa-file-alt", "title": "High-Converting Landing Pages", "text": "Pages designed specifically to convert paid and organic traffic into form fills." },
+      { "icon": "fas fa-robot", "title": "AI-Powered Lead Qualification", "text": "Chatbots and forms that filter for fit before a lead reaches your sales team." },
+      { "icon": "fas fa-ad", "title": "Paid Lead Generation Campaigns", "text": "Google and Meta ad campaigns built specifically around lead-generation goals, not brand awareness." },
+      { "icon": "fas fa-sync-alt", "title": "CRM Integration", "text": "Leads logged automatically into your existing sales pipeline in real time." },
+      { "icon": "fas fa-chart-bar", "title": "Pipeline Reporting", "text": "Weekly and monthly reporting tied to qualified leads and pipeline value." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "How We Price",
+    "title": "Lead Generation Company Engagement Options",
+    "text": "Lead generation campaigns are scoped to your target audience and channels — here's the general shape of how engagements are structured.",
+    "plans": [
+      { "name": "Starter Campaign", "price": "₹20,000", "period": "month", "desc": "For businesses testing their first structured lead campaign", "features": ["1 ad platform managed", "Basic landing page", "Monthly reporting", "Email support"], "cta": { "text": "Start Here", "href": "#contact" } },
+      { "name": "Growth Campaign", "price": "₹45,000", "period": "month", "desc": "For businesses scaling qualified lead volume", "features": ["2-3 ad platforms managed", "AI-qualified lead flows", "CRM integration", "Bi-weekly reporting"], "featured": true, "featuredLabel": "Most Popular", "cta": { "text": "Choose Growth", "href": "#contact" } },
+      { "name": "Enterprise Pipeline", "price": "Custom", "period": "", "desc": "For larger teams needing a dedicated pipeline strategy", "features": ["Full-funnel campaign strategy", "Dedicated account team", "Advanced CRM workflows", "Weekly reporting"], "cta": { "text": "Talk to Sales", "href": "#contact" } },
+      { "name": "Project-Based", "price": "Custom", "period": "", "desc": "For a single campaign or product launch", "features": ["Scoped deliverables", "Fixed timeline", "One-time reporting", "No long-term contract"], "cta": { "text": "Get a Quote", "href": "#contact" } }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Lead Generation Company Clients Have Achieved",
+    "items": [
+      { "value": "40%", "label": "Average Lead Quality Improvement" },
+      { "value": "3x", "label": "Average Pipeline Growth" },
+      { "value": "100+", "label": "Campaigns Managed" },
+      { "value": "24/7", "label": "Campaign Monitoring" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "Our Stack",
+    "title": "Platforms Our Lead Generation Company Works With",
+    "items": [
+      { "icon": "fab fa-google", "text": "Google Ads" },
+      { "icon": "fab fa-meta", "text": "Meta Ads" },
+      { "icon": "fab fa-linkedin", "text": "LinkedIn Ads" },
+      { "icon": "fas fa-users-cog", "text": "CRM Systems" },
+      { "icon": "fas fa-envelope-open-text", "text": "Email Automation" },
+      { "icon": "fas fa-comments", "text": "Chatbot Qualification" },
+      { "icon": "fas fa-file-alt", "text": "Landing Page Builders" },
+      { "icon": "fas fa-chart-bar", "text": "Analytics Dashboards" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss as Their Lead Generation Company",
+    "text": "We've run lead generation for startups needing their first ten qualified conversations and for enterprises scaling a multi-channel pipeline. What stays consistent is that we report on qualified leads and pipeline value, not just volume.",
+    "cta": { "text": "Get a Free Audit", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-bullseye", "title": "Qualification-First Campaigns", "text": "Targeting and filtering built in before a lead ever reaches your sales team." },
+      { "icon": "fas fa-sync-alt", "title": "CRM-Synced Reporting", "text": "Every lead tracked back to your existing sales pipeline." },
+      { "icon": "fas fa-robot", "title": "AI-Powered Targeting", "text": "Smarter targeting and lead scoring than manual list-building alone." },
+      { "icon": "fas fa-chart-bar", "title": "Pipeline-Based Reporting", "text": "Reports tied to qualified leads and revenue impact, not just clicks." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person strategy sessions across Delhi NCR, Noida, and Ghaziabad." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated account manager who knows your campaign history." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Lead Generation Company Process",
+    "steps": [
+      { "title": "ICP & Channel Strategy", "text": "We define your ideal customer profile and the channels most likely to reach them." },
+      { "title": "Campaign Build", "text": "Landing pages, ad campaigns, and qualification flows are built and launched." },
+      { "title": "Qualify & Route", "text": "Leads are filtered for fit and routed directly into your CRM in real time." },
+      { "title": "Report & Optimize", "text": "Campaigns are refined monthly based on qualified lead volume and pipeline value." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries Our Lead Generation Company Supports",
+    "items": [
+      { "icon": "fas fa-building", "text": "Startups & SMBs" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-truck", "text": "Logistics" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Lead Generation Company",
+    "items": [
+      { "quote": "Our old lead gen vendor sent us 200 form fills a month that never converted. TechBliss sends us fewer leads, but they actually pick up the phone.", "name": "Rohan Mehta", "role": "Operations Director, Noida" },
+      { "quote": "Having every lead sync directly into our CRM meant our sales team never lost track of a warm conversation again.", "name": "Priya Nair", "role": "Sales Manager, Ghaziabad" },
+      { "quote": "The qualification questions built into the forms meant our team stopped wasting time on leads with no budget.", "name": "Amit Verma", "role": "CEO, AV Logistics, Delhi NCR" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Lead Generation Company",
+    "items": [
+      { "question": "What does a lead generation company actually do?", "answer": "A lead generation company builds and runs campaigns — ads, landing pages, and qualification workflows — designed to generate qualified prospects for a business's sales team, rather than just raw website traffic." },
+      { "question": "How much does a lead generation company cost?", "answer": "Packages typically start around ₹20,000 per month for a single-channel starter campaign, scaling to custom enterprise pricing for multi-channel pipeline strategies." },
+      { "question": "How does a lead generation company qualify leads?", "answer": "Qualification typically happens through form questions, chatbot conversations, or scoring criteria based on budget, timeline, and fit before a lead is passed to your sales team." },
+      { "question": "Can a lead generation company integrate with our CRM?", "answer": "Yes, leads are typically synced directly into your existing CRM in real time so your sales team can follow up without manual data entry." },
+      { "question": "How long before a lead generation company shows results?", "answer": "Paid campaigns can generate initial leads within days to weeks, while organic and content-driven lead generation typically builds over a few months." },
+      { "question": "Does a lead generation company work for B2B and B2C?", "answer": "Yes, campaign strategy and targeting differ between B2B and B2C, but a good lead generation company should be able to run both depending on the business." },
+      { "question": "What's the difference between leads and qualified leads?", "answer": "A lead is anyone who filled out a form; a qualified lead has been filtered for actual fit — budget, timeline, and genuine interest — making them far more likely to convert." },
+      { "question": "Do I need a long-term contract with a lead generation company?", "answer": "We offer both ongoing monthly campaigns and project-based engagements, so a long-term contract isn't required to get started." }
+    ]
+  },
+  "cta": {
+    "title": "Ready for a Lead Generation Company That Reports on Pipeline?",
+    "text": "Get a free audit of your current lead funnel — no obligation, just a clear picture of where leads are falling off.",
+    "primaryCta": { "text": "Get My Free Audit", "href": "#contact", "icon": "fas fa-magnifying-glass-chart" },
+    "secondaryCta": { "text": "Talk to Our Team", "href": "#contact", "icon": "fas fa-comments" }
+  },
+  "related": {
+    "title": "Explore Our Other TechBliss Services",
+    "items": [
+      { "icon": "fas fa-bullhorn", "text": "Digital Marketing Agency", "href": "digital-marketing-agency.html" },
+      { "icon": "fas fa-chart-line", "text": "Performance Marketing Agency", "href": "performance-marketing-agency.html" },
+      { "icon": "fab fa-linkedin", "text": "LinkedIn Automation Agency", "href": "linkedin-automation-agency.html" },
+      { "icon": "fab fa-instagram", "text": "Social Media Management", "href": "social-media-management.html" },
+      { "icon": "fas fa-search", "text": "SEO and AEO Agency", "href": "seo-aeo-agency.html" },
+      { "icon": "fas fa-robot", "text": "AI Automation Agency", "href": "ai-automation-agency.html" }
+    ]
+  }
+}

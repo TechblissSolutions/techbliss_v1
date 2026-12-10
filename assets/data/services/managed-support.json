@@ -1,0 +1,47 @@
+{
+  "name": "Managed Support",
+  "containerId": "managed-support-container",
+  "image": "assets/img/products/managed-support.jpeg",
+  "overview": "Most small and mid-sized businesses don't need a full-time in-house IT department, they need someone to call when a laptop won't connect to the printer or an employee's account gets locked out — and ideally, someone who catches problems before they become a call at all. Managed Support is that ongoing relationship: a helpdesk for day-to-day issues, proactive monitoring to catch problems early, and a single point of contact instead of juggling separate vendors for hardware, software, and cloud platforms.",
+  "additionalInfo": "The value compounds the longer the relationship runs — a support team that already knows your systems, your staff, and your past issues resolves things faster than starting from scratch with a new provider every time something breaks. We aim to be that continuity, not a rotating cast of unfamiliar technicians.",
+  "keyBenefits": [
+    "24/7 Proactive Monitoring – Minimize downtime with real-time system tracking.",
+    "Enhanced Security – Advanced threat detection and risk mitigation strategies.",
+    "Cost Efficiency – Reduce operational costs with outsourced IT support.",
+    "Scalability – Flexible support solutions that grow with your business needs.",
+    "Expert Assistance – Access to certified IT professionals and consultants."
+  ],
+  "keyFeatures": [
+    "24/7 IT Helpdesk & Remote Support",
+    "Cloud Infrastructure Management (AWS, Azure, Google Cloud)",
+    "Cybersecurity Monitoring & Threat Prevention",
+    "Data Backup & Disaster Recovery",
+    "Software Updates & Patch Management"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Proactive IT Maintenance",
+      "text": "We continuously monitor, detect, and resolve issues before they impact business operations."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Dedicated IT Support Team",
+      "text": "Our certified professionals provide round-the-clock support for all IT needs."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What does Managed Support include?",
+      "answer": "Day-to-day helpdesk support, system monitoring, and coordination with our specialized services (security, backup, cloud) when a specific issue calls for them — it's the ongoing relationship layer that ties everything else together."
+    },
+    {
+      "question": "Can you support hybrid cloud environments?",
+      "answer": "Yes — on-premise, cloud, and hybrid setups are all within scope, since most businesses don't run purely one or the other."
+    },
+    {
+      "question": "How does Managed Support reduce IT costs?",
+      "answer": "It replaces the cost of hiring, training, and retaining a full in-house IT team with ongoing support scaled to what the business actually needs, which is usually far less than a full-time headcount for smaller organizations."
+    }
+  ]
+}

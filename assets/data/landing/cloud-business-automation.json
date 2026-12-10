@@ -1,0 +1,158 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fas fa-cloud",
+    "eyebrow": "Cloud & Business Automation Solutions",
+    "titleHtml": "Cloud & Business <span class=\"landing-accent-text\">Automation</span> Under One Roof",
+    "subheading": "TechBliss Solutions brings cloud infrastructure, ERP, SaaS, and workflow automation together instead of leaving you to stitch together separate vendors for hosting, systems, and process automation.",
+    "trustBadges": [
+      { "icon": "fas fa-cloud", "text": "Azure & AWS Ready" },
+      { "icon": "fas fa-cogs", "text": "ERP & SaaS Integration" },
+      { "icon": "fas fa-bolt", "text": "Workflow Automation" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" }
+    ],
+    "primaryCta": { "text": "Plan My Cloud Setup", "href": "#contact", "icon": "fas fa-cloud-upload-alt" },
+    "secondaryCta": { "text": "See Our Process", "href": "#contact", "icon": "fas fa-route" },
+    "stats": [
+      { "value": "13+", "label": "Years in Cloud & IT Infrastructure" },
+      { "value": "99.9%", "label": "Uptime on Managed Cloud" },
+      { "value": "24/7", "label": "Infrastructure Monitoring" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why One Provider",
+    "title": "What Cloud & Business Automation Should Look Like Together",
+    "text": "Cloud infrastructure and business automation are usually sold as separate services — one vendor hosts your servers, another sets up your ERP, and a third builds your workflow automations, with none of them talking to each other. TechBliss Solutions plans cloud and business automation together from the start, so your infrastructure, systems, and automated workflows are designed to work as one stack, not three disconnected projects.",
+    "cards": [
+      { "icon": "fas fa-cloud", "title": "Right-Sized Cloud Infrastructure", "text": "Azure, AWS, or hybrid cloud setups sized to your actual workload, not over-provisioned for a scale you don't need yet." },
+      { "icon": "fas fa-cogs", "title": "ERP & SaaS That Talk to Each Other", "text": "Business systems integrated so data moves between them automatically instead of manual re-entry." },
+      { "icon": "fas fa-bolt", "title": "Automation Built Into the Stack", "text": "Workflow automation planned alongside infrastructure, not bolted on as an afterthought." },
+      { "icon": "fas fa-shield-alt", "title": "Security From Day One", "text": "Cloud and business automation setups include access control and backup planning from the initial architecture." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Our Cloud & Business Automation Services",
+    "items": [
+      { "icon": "fas fa-cloud", "title": "Cloud Infrastructure Setup", "text": "Azure, AWS, and hybrid cloud architecture sized and configured for your workload." },
+      { "icon": "fas fa-cogs", "title": "ERP Implementation", "text": "ERP systems set up and integrated with your existing tools and data sources." },
+      { "icon": "fas fa-layer-group", "title": "SaaS Solution Deployment", "text": "Business SaaS tools configured and connected into your broader workflow." },
+      { "icon": "fas fa-bolt", "title": "Workflow Automation", "text": "Automating data flow between cloud systems, ERP, and day-to-day business tools." },
+      { "icon": "fas fa-exchange-alt", "title": "Data Migration", "text": "Moving existing systems and data to your new cloud and automation setup without downtime." },
+      { "icon": "fas fa-headset", "title": "24/7 Infrastructure Support", "text": "Ongoing monitoring and support for cloud uptime and automation reliability." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "How We Price",
+    "title": "Cloud & Business Automation Engagement Options",
+    "text": "Cloud and business automation projects vary by infrastructure size and system complexity — here's the general shape of how engagements are scoped.",
+    "plans": [
+      { "name": "Cloud Starter", "price": "₹40,000", "period": "setup", "desc": "For businesses moving their first workload to the cloud", "features": ["Single cloud environment", "Basic security setup", "Data migration included", "30-day support"], "cta": { "text": "Start Here", "href": "#contact" } },
+      { "name": "Cloud + Automation", "price": "₹95,000", "period": "setup", "desc": "For businesses wanting cloud and workflow automation together", "features": ["Cloud infrastructure setup", "2-3 workflows automated", "ERP/SaaS integration", "60-day support"], "featured": true, "featuredLabel": "Most Popular", "cta": { "text": "Choose This", "href": "#contact" } },
+      { "name": "Full Business Stack", "price": "₹2,00,000+", "period": "setup", "desc": "For businesses consolidating cloud, ERP, and automation", "features": ["Full cloud architecture", "ERP implementation", "Multi-workflow automation", "Dedicated support team"], "cta": { "text": "Talk to Sales", "href": "#contact" } },
+      { "name": "Managed Cloud Partner", "price": "Custom", "period": "month", "desc": "For ongoing infrastructure and automation management", "features": ["24/7 monitoring", "Monthly optimization", "Priority support", "Quarterly architecture review"], "cta": { "text": "Get a Quote", "href": "#contact" } }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Cloud & Business Automation Clients Have Achieved",
+    "items": [
+      { "value": "99.9%", "label": "Average Cloud Uptime" },
+      { "value": "35%", "label": "Average Manual Process Reduction" },
+      { "value": "50+", "label": "Cloud & ERP Deployments" },
+      { "value": "24/7", "label": "Infrastructure Monitoring" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What We Work With",
+    "title": "Platforms Our Cloud & Business Automation Team Uses",
+    "items": [
+      { "icon": "fab fa-microsoft", "text": "Microsoft Azure" },
+      { "icon": "fab fa-aws", "text": "Amazon Web Services" },
+      { "icon": "fas fa-cogs", "text": "ERP Systems" },
+      { "icon": "fas fa-layer-group", "text": "SaaS Platforms" },
+      { "icon": "fas fa-project-diagram", "text": "Workflow Tools" },
+      { "icon": "fas fa-shield-alt", "text": "Cloud Security" },
+      { "icon": "fas fa-database", "text": "Data Migration Tools" },
+      { "icon": "fas fa-chart-bar", "text": "Monitoring Dashboards" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss for Cloud & Business Automation",
+    "text": "We've set up cloud infrastructure for startups running their first production workload and for enterprises consolidating ERP systems across departments. What stays consistent is planning cloud and automation together, not as separate projects.",
+    "cta": { "text": "Plan My Stack", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-cloud", "title": "Right-Sized Infrastructure", "text": "Cloud environments sized to your actual workload, not over-provisioned." },
+      { "icon": "fas fa-cogs", "title": "Systems That Talk to Each Other", "text": "ERP, SaaS, and cloud integrated as one stack instead of separate silos." },
+      { "icon": "fas fa-bolt", "title": "Automation Built In", "text": "Workflow automation planned alongside infrastructure from day one." },
+      { "icon": "fas fa-shield-alt", "title": "Security From the Start", "text": "Access control and backup planning included in the initial architecture." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person architecture reviews across Delhi NCR, Noida, and Ghaziabad." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated infrastructure lead who already knows your systems." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Cloud & Business Automation Process",
+    "steps": [
+      { "title": "Infrastructure & Workflow Review", "text": "We review your current systems, hosting, and manual processes before recommending an architecture." },
+      { "title": "Cloud & System Setup", "text": "Cloud environments and ERP/SaaS systems are configured and integrated." },
+      { "title": "Automation Layer Added", "text": "Workflow automation connects your systems so data moves without manual entry." },
+      { "title": "Monitor & Optimize", "text": "Ongoing monitoring catches infrastructure issues and automation failures before they impact your team." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries Our Cloud & Business Automation Team Supports",
+    "items": [
+      { "icon": "fas fa-building", "text": "Startups & SMBs" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-truck", "text": "Logistics" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Cloud & Business Automation Work",
+    "items": [
+      { "quote": "We had our ERP on one vendor, cloud hosting on another, and neither talked to the other. TechBliss brought it all under one architecture and it just works now.", "name": "Rohan Mehta", "role": "Operations Director, Noida" },
+      { "quote": "Our cloud migration happened with zero downtime, and the automation layer they added has saved our ops team hours every week.", "name": "Priya Nair", "role": "IT Manager, Ghaziabad" },
+      { "quote": "Having one team responsible for cloud, ERP, and automation meant no more finger-pointing when something broke.", "name": "Amit Verma", "role": "CEO, AV Logistics, Delhi NCR" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Cloud & Business Automation",
+    "items": [
+      { "question": "What is cloud and business automation together?", "answer": "Cloud and business automation combines infrastructure hosting (like Azure or AWS) with workflow automation and ERP/SaaS integration, planned as one connected system instead of separate vendor projects." },
+      { "question": "How much does cloud and business automation cost?", "answer": "A basic cloud setup starts around ₹40,000, while combined cloud and automation engagements typically range from ₹95,000 upward depending on system complexity." },
+      { "question": "Can you migrate our existing ERP to the cloud?", "answer": "Yes, we handle ERP and data migration to cloud infrastructure with a rollback plan in place to minimize downtime during the switch." },
+      { "question": "Does business automation work with our existing software?", "answer": "Yes, workflow automation is built to integrate with your existing ERP, SaaS tools, and cloud systems rather than requiring a full replacement." },
+      { "question": "Do you support both Azure and AWS?", "answer": "Yes, we architect and manage cloud infrastructure on both Microsoft Azure and Amazon Web Services, as well as hybrid cloud setups." },
+      { "question": "How long does a cloud and business automation setup take?", "answer": "A single cloud environment setup can take a few weeks, while combined cloud, ERP, and automation projects typically take one to three months depending on scope." },
+      { "question": "Is ongoing support included after setup?", "answer": "Yes, our cloud and business automation engagements include 24/7 infrastructure monitoring and support, not just a one-time setup." },
+      { "question": "Can small businesses use cloud and business automation services?", "answer": "Yes, our Cloud Starter package is scoped specifically for smaller businesses moving their first workload to the cloud." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Bring Cloud and Automation Under One Roof?",
+    "text": "Get a free infrastructure and workflow review — no obligation, just a clear architecture plan.",
+    "primaryCta": { "text": "Get My Free Review", "href": "#contact", "icon": "fas fa-cloud-upload-alt" },
+    "secondaryCta": { "text": "Talk to Our Team", "href": "#contact", "icon": "fas fa-comments" }
+  },
+  "related": {
+    "title": "Explore Our Other TechBliss Services",
+    "items": [
+      { "icon": "fas fa-store", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-robot", "text": "AI Automation Agency", "href": "ai-automation-agency.html" },
+      { "icon": "fab fa-microsoft", "text": "Microsoft 365", "href": "microsoft-365.html" },
+      { "icon": "fas fa-cloud", "text": "Hybrid Cloud", "href": "hybrid-cloud.html" },
+      { "icon": "fas fa-layer-group", "text": "SaaS Solutions", "href": "saas-solution.html" },
+      { "icon": "fas fa-cogs", "text": "ERP Solutions", "href": "erp-solution.html" }
+    ]
+  }
+}

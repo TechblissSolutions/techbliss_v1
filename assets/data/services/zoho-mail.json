@@ -1,0 +1,46 @@
+{
+  "name": "Zoho Mail",
+  "containerId": "zoho-container",
+  "image": "assets/img/products/zoho-mail.jpeg",
+  "overview": "Zoho Mail's biggest selling point isn't a feature list — it's what's missing: no ads scanning your inbox, no bundled apps you didn't ask for, and pricing that stays reasonable as you add mailboxes. We set up your custom domain, configure SPF/DKIM so your outgoing mail doesn't land in spam folders, and connect Zoho Mail to the rest of Zoho Workplace — Cliq for chat, Calendar for scheduling — so it isn't just an inbox sitting on its own. For businesses coming from a free email provider or an outgrown legacy host, migration includes moving existing mail, contacts, and folder structure across without asking staff to re-learn where everything lives.",
+  "additionalInfo": "Admin panel setup matters more than most businesses expect from an email switch — who can create new mailboxes, what the spam filter thresholds are, whether archiving is on by default. We configure that up front instead of leaving it on default settings, and stay reachable afterward for the account and delivery questions that come up once a team is actually using it daily.",
+  "keyBenefits": [
+    "Ad-Free Email – Secure, encrypted, and professional email experience",
+    "Seamless Collaboration – Integrated with Zoho Workplace apps for productivity",
+    "Advanced Security – Two-factor authentication, encryption, and anti-spam filters",
+    "Mobile & Web Access – Work from any device with a cloud-based interface"
+  ],
+  "keyFeatures": [
+    "Custom Domain Email Setup & Migration",
+    "Zoho Mail Admin Panel & Security Configuration",
+    "Integration with Zoho Workplace & Third-Party Apps",
+    "Advanced Spam Filtering & Email Archiving",
+    "24/7 Support & Zoho Mail Training"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Secure & Reliable",
+      "text": "Enjoy encrypted and ad-free email hosting for business communication."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Technical Support",
+      "text": "Expert assistance for setup, troubleshooting, and Zoho Mail management."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How is Zoho Mail different from other email services?",
+      "answer": "Unlike ad-supported free email, Zoho Mail runs on a paid, ad-free model built specifically for business use — custom domains, admin-level control over mailboxes, and native integration with the rest of Zoho Workplace instead of relying on third-party add-ons."
+    },
+    {
+      "question": "Can you migrate our existing emails to Zoho Mail?",
+      "answer": "Yes — we migrate existing mail, contacts, and folder structure from your current provider, and confirm mail delivery is working correctly before considering the switch complete."
+    },
+    {
+      "question": "Do you offer technical support for Zoho Mail?",
+      "answer": "Yes, our team is reachable for mailbox setup, delivery troubleshooting, and admin panel configuration after the initial rollout."
+    }
+  ]
+}

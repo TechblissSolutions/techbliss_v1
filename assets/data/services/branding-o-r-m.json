@@ -1,0 +1,47 @@
+{
+  "name": "Branding & Online Reputation Management (ORM)",
+  "containerId": "branding-orm-container",
+  "image": "assets/img/products/branding-orm.jpeg",
+  "overview": "Branding is what you build proactively; reputation management is what protects it when something goes wrong — a bad review left unanswered, a customer complaint that goes viral, a competitor spreading misinformation. We handle both sides: developing a coherent brand identity from the start, and monitoring mentions and reviews afterward so a problem gets a response within hours, not discovered weeks later when it's already done damage.",
+  "additionalInfo": "Responding to a negative review well often does more for trust than the review itself does harm — a thoughtful, professional reply signals a business that takes feedback seriously, which prospective customers reading reviews notice as much as the complaint itself.",
+  "keyBenefits": [
+    "Strong Brand Identity – Develop a recognizable and impactful brand presence.",
+    "Reputation Protection – Proactively manage online reviews and feedback.",
+    "Crisis Management – Address negative publicity and protect brand image.",
+    "Increased Customer Trust – Build credibility with a positive online reputation.",
+    "Multi-Platform Monitoring – Track brand mentions across social media and search engines."
+  ],
+  "keyFeatures": [
+    "Brand Strategy & Positioning",
+    "Logo Design & Brand Identity Development",
+    "Social Media Reputation Management",
+    "Online Review & Feedback Monitoring",
+    "Crisis Management & Damage Control"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Brand Visibility Enhancement",
+      "text": "Strengthen brand recognition through strategic branding and reputation management."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Trust & Credibility Building",
+      "text": "Manage online conversations to maintain a positive brand perception and customer trust."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is Online Reputation Management (ORM) important?",
+      "answer": "Most customers check reviews before making a decision — an unaddressed negative review sitting at the top of search results costs more business than the original complaint did."
+    },
+    {
+      "question": "How can branding improve my business growth?",
+      "answer": "A consistent, well-defined brand identity makes a business more memorable and trustworthy at first glance, which matters most when a prospective customer is comparing you against competitors."
+    },
+    {
+      "question": "Do you provide crisis management for negative reviews?",
+      "answer": "Yes, including monitoring for new negative mentions and drafting professional responses quickly, since how fast and how well a business responds matters as much as the response itself."
+    }
+  ]
+}

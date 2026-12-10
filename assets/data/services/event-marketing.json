@@ -1,0 +1,47 @@
+{
+  "name": "Event Marketing",
+  "containerId": "event-marketing-container",
+  "image": "assets/img/products/event-marketing.jpeg",
+  "overview": "A product launch or corporate conference lives or dies on details that are easy to overlook until they go wrong — the registration flow, the run-of-show timing, whether the promotion actually reaches the audience you want in the room. We plan the full event from concept through execution: audience targeting and promotion beforehand, on-the-ground coordination during, and follow-up outreach to attendees after, rather than treating the event day itself as the entire scope.",
+  "additionalInfo": "The value of an event compounds after it ends if the follow-up is handled properly — attendee contact information and engagement data are worth little sitting unused, so we build a post-event retargeting and outreach plan into the event strategy from the start, not as an afterthought once it's over.",
+  "keyBenefits": [
+    "Increased Brand Awareness – Boost visibility through dynamic event marketing strategies.",
+    "Audience Engagement – Captivate and interact with attendees effectively.",
+    "Data-Driven Approach – Utilize analytics to measure event success and ROI.",
+    "Seamless Execution – End-to-end event marketing solutions tailored to your goals.",
+    "Innovative Promotion Techniques – Leverage social media, email campaigns, and influencer marketing."
+  ],
+  "keyFeatures": [
+    "Event Planning & Strategy",
+    "Brand Activation & Live Experiences",
+    "Social Media & Influencer Marketing",
+    "Real-Time Audience Engagement",
+    "Post-Event Analysis & Retargeting"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_3.svg",
+      "title": "Targeted Event Campaigns",
+      "text": "Ensure your brand reaches the right audience with customized marketing strategies."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_4.svg",
+      "title": "Full-Service Event Management",
+      "text": "From concept to execution, we manage all aspects of your event marketing."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What types of events do you specialize in?",
+      "answer": "Corporate conferences, product launches, and brand activations — for trade show and exhibition booths specifically, see our dedicated Exhibition Marketing service."
+    },
+    {
+      "question": "How can event marketing help my business?",
+      "answer": "A well-run event generates both immediate engagement and a list of genuinely interested contacts to follow up with afterward — the follow-up is where a lot of the actual value gets realized."
+    },
+    {
+      "question": "Do you provide post-event analytics?",
+      "answer": "Yes, attendance, engagement, and conversion tracking feed directly into the post-event outreach plan rather than sitting in a report nobody acts on."
+    }
+  ]
+}

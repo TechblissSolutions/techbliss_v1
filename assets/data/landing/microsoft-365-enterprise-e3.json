@@ -1,0 +1,180 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fab fa-microsoft",
+    "eyebrow": "Microsoft 365 Enterprise E3",
+    "titleHtml": "Microsoft 365 <span class=\"landing-accent-text\">Enterprise E3</span> Setup & Support for Unlimited-Scale Organizations",
+    "subheading": "E3 removes the 300-user cap that limits Business Premium and adds unlimited mailbox archiving, Data Loss Prevention, and Azure Information Protection P1 — the compliance baseline larger organizations need without paying for the advanced threat protection bundled into E5. TechBliss migrates, configures, and supports E3 tenants of any size.",
+    "trustBadges": [
+      { "icon": "fas fa-infinity", "text": "No User Cap" },
+      { "icon": "fas fa-archive", "text": "Unlimited Mailbox Archiving" },
+      { "icon": "fas fa-user-lock", "text": "Data Loss Prevention" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" }
+    ],
+    "primaryCta": { "text": "Talk to a Licensing Expert", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "0", "label": "User Cap — Scales With Headcount" },
+      { "value": "Full", "label": "Desktop Office Apps Included" },
+      { "value": "24/7", "label": "Admin & Compliance Support" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad Coverage" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who This Tier Is For",
+    "title": "Why Larger Organizations Move Past Business Premium to E3",
+    "text": "Business Premium's 300-user cap is a hard wall, not a soft recommendation — once headcount crosses it, licensing has to move to an Enterprise tier regardless of whether the extra security features are needed yet. Microsoft 365 Enterprise E3 is that entry point: full desktop Office apps, unlimited scale, unlimited mailbox archiving instead of the partial archive included lower down, Data Loss Prevention, and Azure Information Protection P1 for document classification and rights management. What E3 deliberately leaves out is the advanced threat protection and premium compliance tooling bundled into E5 — Defender for Office 365 P2, Defender for Endpoint P2, Insider Risk Management, and eDiscovery Premium are E5-only. For organizations that need scale and a solid compliance baseline but aren't yet dealing with advanced persistent threats or regulatory eDiscovery demands, E3 is the tier that avoids overpaying for capability that would otherwise sit unused.",
+    "cards": [
+      { "icon": "fas fa-infinity", "title": "No User Cap", "text": "License as many seats as your organization needs — E3 has no 300-user ceiling to plan around." },
+      { "icon": "fas fa-archive", "title": "Unlimited Mailbox Archiving", "text": "In-place archive mailboxes with no storage ceiling, versus Business Premium's partial archive support." },
+      { "icon": "fas fa-user-lock", "title": "Data Loss Prevention", "text": "Policies that block sensitive data — card numbers, IDs, confidential labels — from leaving the organization by email or file share." },
+      { "icon": "fas fa-tags", "title": "Azure Information Protection P1", "text": "Document classification and rights management so sensitive files stay protected even if they're shared outside the tenant." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Microsoft 365 Enterprise E3 Services We Provide",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "License Procurement at Scale", "text": "E3 seats provisioned for organizations of any size, without the 300-user ceiling that applies to Business Premium." },
+      { "icon": "fas fa-exchange-alt", "title": "Enterprise-Scale Migration", "text": "Mailboxes, SharePoint, and OneDrive migrated across large user counts with a phased cutover plan, not a single risky weekend." },
+      { "icon": "fas fa-user-lock", "title": "DLP Policy Configuration", "text": "Data Loss Prevention rules built around what your organization actually needs to protect — financial data, PII, or contractual documents." },
+      { "icon": "fas fa-tags", "title": "Azure Information Protection Setup", "text": "Sensitivity labels and rights management configured so classified documents stay protected even outside the tenant." },
+      { "icon": "fas fa-mobile-alt", "title": "Intune & Endpoint Management", "text": "Device enrollment and app protection policies at enterprise scale across managed and BYOD devices." },
+      { "icon": "fas fa-headset", "title": "24/7 Enterprise Support", "text": "A dedicated point of contact for admin console issues, compliance questions, and account problems around the clock." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Plans & Pricing",
+    "title": "Microsoft 365 Enterprise E3 Pricing",
+    "text": "E3 is licensed per user per month with annual billing commitment and no user cap. Contact us for current pricing sized to your organization — Enterprise licensing terms vary with volume and existing agreements, so we don't publish a flat number here.",
+    "plans": [
+      {
+        "name": "Business Premium",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "For organizations under 300 users needing Intune and Defender for Business",
+        "features": ["Capped at 300 users", "Intune & Defender for Business included", "Entra ID P1 conditional access", "See our Business Premium deep-dive page"],
+        "cta": { "text": "See Business Premium", "href": "microsoft-365-business-premium.html" }
+      },
+      {
+        "name": "Enterprise E3",
+        "price": "Contact Us",
+        "period": "user/month",
+        "desc": "No user cap, full desktop apps, DLP, and unlimited archiving",
+        "features": ["No user cap", "Unlimited mailbox archiving", "Data Loss Prevention", "Azure Information Protection P1"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Talk to Us", "href": "#contact" }
+      },
+      {
+        "name": "Enterprise E5",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "Everything in E3, plus advanced threat protection and premium compliance",
+        "features": ["Defender for Office 365 P2", "Insider Risk Management", "eDiscovery Premium", "See our E5 deep-dive page"],
+        "cta": { "text": "See Enterprise E5", "href": "microsoft-365-enterprise-e5.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Enterprise E3 Clients Have Achieved",
+    "items": [
+      { "value": "1000+", "label": "Mailboxes Migrated to E3 Tenants" },
+      { "value": "Phased", "label": "Cutover Plans for Large Rollouts" },
+      { "value": "0", "label": "Data Loss Incidents Post-DLP Rollout" },
+      { "value": "24/7", "label": "Enterprise Support Coverage" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Compliance Tools in Enterprise E3",
+    "items": [
+      { "icon": "fas fa-file-word", "text": "Desktop Office Apps" },
+      { "icon": "fas fa-envelope", "text": "Exchange Online (Unlimited Archive)" },
+      { "icon": "fas fa-users", "text": "Microsoft Teams" },
+      { "icon": "fas fa-cloud", "text": "SharePoint & OneDrive" },
+      { "icon": "fas fa-user-lock", "text": "Data Loss Prevention" },
+      { "icon": "fas fa-tags", "text": "Azure Information Protection P1" },
+      { "icon": "fas fa-mobile-alt", "text": "Microsoft Intune" },
+      { "icon": "fas fa-search", "text": "eDiscovery (Standard)" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Larger Organizations Choose TechBliss for E3 Rollouts",
+    "text": "Enterprise migrations fail more often from poor sequencing than from the technology itself — moving 2,000 mailboxes in one weekend instead of phased batches, or turning on DLP policies without first auditing what data actually flows where. We plan E3 rollouts around your organization's real usage patterns, not a generic enterprise checklist.",
+    "cta": { "text": "Start Your E3 Rollout", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-layer-group", "title": "Phased Migration Planning", "text": "Large user counts migrated in batches with rollback points, not a single high-risk cutover." },
+      { "icon": "fas fa-user-lock", "title": "DLP Built on Real Data Flows", "text": "Policies configured after auditing what sensitive data actually moves through your organization, not a generic template." },
+      { "icon": "fas fa-tags", "title": "Sensitivity Labels That Get Used", "text": "Classification schemes simple enough that employees actually apply them correctly." },
+      { "icon": "fas fa-clock", "title": "24/7 Enterprise Support", "text": "A response outside business hours for compliance and account issues, not just a ticket in a queue." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "In-person support available across Delhi NCR, Noida, and Ghaziabad." },
+      { "icon": "fas fa-user-tie", "title": "Dedicated Account Contact", "text": "One contact who knows your tenant's compliance and migration history end to end." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Enterprise E3 Rollout Process",
+    "steps": [
+      { "title": "License & Compliance Assessment", "text": "We review headcount, existing compliance requirements, and whether E3 or E5 is the right fit before licensing." },
+      { "title": "Phased Migration Planning", "text": "Large user bases migrated in batches with a rollback plan at each stage, keeping mail flow live throughout." },
+      { "title": "DLP & Information Protection Setup", "text": "Data Loss Prevention and Azure Information Protection policies configured around your actual sensitive-data flows." },
+      { "title": "Training & Ongoing Support", "text": "Admin and staff training delivered, followed by 24/7 support for compliance and account issues." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Rely on Enterprise E3",
+    "items": [
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Networks" },
+      { "icon": "fas fa-university", "text": "Financial Services" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-truck", "text": "Logistics & Supply Chain" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" },
+      { "icon": "fas fa-building", "text": "Multi-Location Enterprises" },
+      { "icon": "fas fa-shopping-bag", "text": "Retail Chains" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Enterprise E3 Rollouts",
+    "items": [
+      { "quote": "Moving 600 mailboxes off our old on-premise Exchange server sounded terrifying until TechBliss laid out the phased plan. We never had a single day of mail downtime.", "name": "Vikram Chadha", "role": "IT Director, Delhi NCR" },
+      { "quote": "The DLP policies actually reflect how our finance team works, not a boilerplate template. We caught a data leak attempt in the first quarter after rollout.", "name": "Anjali Suri", "role": "Compliance Manager, Noida" },
+      { "quote": "Unlimited archiving alone solved a headache we'd had for years with mailbox size limits. The E3 upgrade paid for itself in reduced support tickets.", "name": "Rakesh Malhotra", "role": "Operations Head, Ghaziabad" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Microsoft 365 Enterprise E3",
+    "items": [
+      { "question": "What's the difference between Business Premium and Enterprise E3?", "answer": "Business Premium is capped at 300 users; E3 has no user cap. E3 also adds unlimited mailbox archiving and Data Loss Prevention, which Business Premium only partially supports." },
+      { "question": "What's the difference between E3 and E5?", "answer": "E5 adds advanced threat protection (Defender for Office 365 P2, Defender for Endpoint P2), Insider Risk Management, Communication Compliance, and eDiscovery Premium — none of which are included in E3." },
+      { "question": "Does E3 include Data Loss Prevention?", "answer": "Yes, E3 includes full Data Loss Prevention policies, compared to Business Premium's partial DLP support." },
+      { "question": "Is there a user limit on Enterprise E3?", "answer": "No, E3 has no user cap and scales to organizations of any size." },
+      { "question": "How much does Microsoft 365 Enterprise E3 cost?", "answer": "E3 is licensed per user per month with annual billing commitment. Contact us for current pricing since enterprise agreement terms and volume affect the effective rate." },
+      { "question": "Can you migrate a large mailbox count without downtime?", "answer": "Yes, we plan phased migrations in batches for large user counts, keeping mail flow live and maintaining a rollback plan at each stage." },
+      { "question": "Does E3 include Microsoft Intune?", "answer": "Yes, Intune device and app management is included in E3, the same as it is in Business Premium." },
+      { "question": "Can we upgrade from E3 to E5 later?", "answer": "Yes, we handle the upgrade directly, adding the advanced security and compliance features without requiring a full re-migration." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to License and Migrate to Enterprise E3?",
+    "text": "Get a free assessment of your organization's E3 licensing, migration plan, and compliance configuration — no obligation, just a clear plan.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Our Other Microsoft 365 Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "M365 Full Plan Comparison", "href": "m365-comparison.html" },
+      { "icon": "fab fa-microsoft", "text": "Microsoft 365 Overview", "href": "microsoft-365.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Premium Deep Dive", "href": "microsoft-365-business-premium.html" },
+      { "icon": "fas fa-user-secret", "text": "Enterprise E5 Deep Dive", "href": "microsoft-365-enterprise-e5.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-cogs", "text": "Cloud & Business Automation", "href": "cloud-business-automation.html" }
+    ]
+  }
+}

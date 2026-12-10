@@ -1,0 +1,357 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Zero-Downtime Migration",
+    "titleHtml": "Switch to Google Workspace <span class=\"landing-accent-text\">Without Losing a Single Email</span>",
+    "subheading": "A poorly planned migration is the single biggest reason businesses delay moving to Google Workspace. TechBliss migrates historical mail, calendars, and contacts with a validated rollback plan kept in place until mail flow is fully confirmed — so your team doesn’t lose a day of productivity, let alone a single email.",
+    "trustBadges": [
+      {
+        "icon": "fas fa-check-circle",
+        "text": "Zero-Downtime Guarantee"
+      },
+      {
+        "icon": "fas fa-headset",
+        "text": "Rollback Plan Included"
+      },
+      {
+        "icon": "fas fa-gift",
+        "text": "500+ Mailboxes Migrated"
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "text": "24/7 Support"
+      }
+    ],
+    "primaryCta": {
+      "text": "Book Your Migration Slot",
+      "href": "#contact",
+      "icon": "fas fa-comments"
+    },
+    "secondaryCta": {
+      "text": "Call +91 9716813099",
+      "href": "tel:+919716813099",
+      "icon": "fas fa-phone"
+    },
+    "stats": [
+      {
+        "value": "500+",
+        "label": "Mailboxes Migrated"
+      },
+      {
+        "value": "100%",
+        "label": "Domains Kept Live During Cutover"
+      },
+      {
+        "value": "24hr",
+        "label": "Avg. Migration Turnaround"
+      },
+      {
+        "value": "13+",
+        "label": "Years of Migration Experience"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Zero-Downtime Migration",
+    "title": "Switch to Google Workspace Without Losing a Single Email",
+    "text": "Migrations are the part of a Google Workspace switch businesses worry about most — and rightly so, since a bad one means lost email and a week of help-desk tickets. Every migration we run keeps a rollback plan active until mail flow is fully validated, which is the difference between a smooth switch and a support nightmare.",
+    "cards": [
+      {
+        "icon": "fas fa-envelope",
+        "title": "Mail, Calendar & Contacts Migration",
+        "text": "Historical mail, calendars, and contacts migrated from Outlook, Zoho, or on-premise Exchange without disrupting daily operations."
+      },
+      {
+        "icon": "fas fa-server",
+        "title": "DNS & Domain Verification",
+        "text": "MX, SPF, DKIM, and DMARC records configured and verified before any mailbox goes live, so mail lands in inboxes from day one."
+      },
+      {
+        "icon": "fas fa-undo",
+        "title": "Rollback Plan Included",
+        "text": "A validated rollback plan kept in place until mail flow is fully confirmed, so a mid-migration issue never becomes a business-critical outage."
+      },
+      {
+        "icon": "fas fa-check-double",
+        "title": "Post-Migration Validation",
+        "text": "Mail flow, calendar sync, and shared drive access tested before we consider the migration complete, not just a DNS switch and hope."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "What’s Included",
+    "items": [
+      {
+        "icon": "fas fa-envelope",
+        "title": "Mail, Calendar & Contacts Migration",
+        "text": "Historical mail, calendars, and contacts migrated from Outlook, Zoho, or on-premise Exchange without disrupting daily operations."
+      },
+      {
+        "icon": "fas fa-server",
+        "title": "DNS & Domain Verification",
+        "text": "MX, SPF, DKIM, and DMARC records configured and verified before any mailbox goes live, so mail lands in inboxes from day one."
+      },
+      {
+        "icon": "fas fa-undo",
+        "title": "Rollback Plan Included",
+        "text": "A validated rollback plan kept in place until mail flow is fully confirmed, so a mid-migration issue never becomes a business-critical outage."
+      },
+      {
+        "icon": "fas fa-check-double",
+        "title": "Post-Migration Validation",
+        "text": "Mail flow, calendar sync, and shared drive access tested before we consider the migration complete, not just a DNS switch and hope."
+      },
+      {
+        "icon": "fas fa-chalkboard-teacher",
+        "title": "Staff Training",
+        "text": "Training sessions delivered right after cutover, so your team is productive on Gmail, Drive, and Meet from week one."
+      },
+      {
+        "icon": "fas fa-headset",
+        "title": "24/7 Post-Launch Support",
+        "text": "Support continues after go-live for admin console issues, account lockouts, or mail delivery problems."
+      }
+    ]
+  },
+  "pricing": null,
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Google Workspace Clients Have Achieved",
+    "items": [
+      {
+        "value": "500+",
+        "label": "Mailboxes Migrated"
+      },
+      {
+        "value": "24hr",
+        "label": "Average Migration Turnaround"
+      },
+      {
+        "value": "40%",
+        "label": "Fewer Support Tickets Post-Onboarding"
+      },
+      {
+        "value": "100%",
+        "label": "Domains Kept Live During Cutover"
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What’s Included",
+    "title": "Google Workspace Apps You Get",
+    "items": [
+      {
+        "icon": "fas fa-envelope",
+        "text": "Gmail"
+      },
+      {
+        "icon": "fas fa-hdd",
+        "text": "Drive"
+      },
+      {
+        "icon": "fas fa-file-alt",
+        "text": "Docs"
+      },
+      {
+        "icon": "fas fa-table",
+        "text": "Sheets"
+      },
+      {
+        "icon": "fas fa-video",
+        "text": "Meet"
+      },
+      {
+        "icon": "fas fa-calendar-alt",
+        "text": "Calendar"
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "text": "Vault"
+      },
+      {
+        "icon": "fas fa-users-cog",
+        "text": "Admin Console"
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss",
+    "text": "Migrations are the part of a Google Workspace switch businesses worry about most — and rightly so, since a bad one means lost email and a week of help-desk tickets. Every migration we run keeps a rollback plan active until mail flow is fully validated, which is the difference between a smooth switch and a support nightmare.",
+    "cta": {
+      "text": "Book Your Migration Slot",
+      "href": "#contact"
+    },
+    "items": [
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Rollback Plan on Every Migration",
+        "text": "Nothing is considered final until mail flow is validated post-cutover."
+      },
+      {
+        "icon": "fas fa-clock",
+        "title": "24-Hour Average Turnaround",
+        "text": "Most small to mid-sized migrations complete within a day to a week depending on mailbox count."
+      },
+      {
+        "icon": "fas fa-certificate",
+        "title": "Authorized Reseller Status",
+        "text": "Migrations run by a Google-authorized partner, not a generalist vendor learning on your data."
+      },
+      {
+        "icon": "fas fa-users",
+        "title": "500+ Mailboxes Migrated",
+        "text": "Track record across small teams and multi-hundred-mailbox enterprise cutovers alike."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Process",
+    "steps": [
+      {
+        "title": "Assessment",
+        "text": "We review your team size, current setup, and requirements to recommend the right approach."
+      },
+      {
+        "title": "Setup & Verification",
+        "text": "Domain, DNS, and admin console configured and verified before anything goes live."
+      },
+      {
+        "title": "Migration & Go-Live",
+        "text": "Data migrated with a rollback plan in place, validated before we call it complete."
+      },
+      {
+        "title": "Training & Ongoing Support",
+        "text": "Staff training delivered, followed by 24/7 support for admin console and account issues."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries We Support",
+    "items": [
+      {
+        "icon": "fas fa-chart-line",
+        "text": "Financial Services"
+      },
+      {
+        "icon": "fas fa-laptop-code",
+        "text": "IT & Product Companies"
+      },
+      {
+        "icon": "fas fa-shopping-cart",
+        "text": "E-commerce & D2C"
+      },
+      {
+        "icon": "fas fa-industry",
+        "text": "Manufacturing"
+      },
+      {
+        "icon": "fas fa-hospital",
+        "text": "Healthcare"
+      },
+      {
+        "icon": "fas fa-hotel",
+        "text": "Hospitality"
+      },
+      {
+        "icon": "fas fa-graduation-cap",
+        "text": "Education"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "Corporate Offices"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Our Clients Say",
+    "items": [
+      {
+        "quote": "The pricing was exactly what was quoted, no surprise add-ons when the invoice came. That alone made this an easy decision.",
+        "name": "Aditi Rao",
+        "role": "Operations Head, Financial Services Firm"
+      },
+      {
+        "quote": "Our migration happened over a weekend and nobody on Monday morning even noticed anything had changed.",
+        "name": "Farhan Sheikh",
+        "role": "IT Manager, Media Company"
+      },
+      {
+        "quote": "Support actually picks up the phone. That shouldn’t be a selling point but after our last vendor, it is.",
+        "name": "Neha Kulkarni",
+        "role": "Founder, Product Startup"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Will we lose any emails during migration?",
+        "answer": "No — historical mail, calendars, and contacts are migrated and validated before we consider the cutover complete, with a rollback plan kept active until mail flow is confirmed."
+      },
+      {
+        "question": "How long does the migration take?",
+        "answer": "Most small to mid-sized migrations complete within a few days to a week, depending on mailbox count and data volume."
+      },
+      {
+        "question": "What happens if something goes wrong mid-migration?",
+        "answer": "A rollback plan stays in place throughout the process, so we can revert without data loss if an issue comes up before final cutover."
+      },
+      {
+        "question": "Do you migrate from any email provider?",
+        "answer": "Yes, we regularly migrate from Outlook, Zoho, on-premise Exchange, and other Google Workspace resellers."
+      },
+      {
+        "question": "Is training included after migration?",
+        "answer": "Yes, structured training across 60+ modules is included so your team is productive on Gmail, Drive, and Meet immediately after cutover."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Migrate Without the Risk?",
+    "text": "Book a migration slot and get a validated cutover plan before anything changes.",
+    "primaryCta": {
+      "text": "Book Your Migration Slot",
+      "href": "#contact",
+      "icon": "fas fa-calendar-check"
+    },
+    "secondaryCta": {
+      "text": "Call +91 9716813099",
+      "href": "tel:+919716813099",
+      "icon": "fas fa-phone"
+    }
+  },
+  "comparisonTable": {
+    "eyebrow": "Compare",
+    "title": "Risky DIY Migration vs. Managed Migration",
+    "headers": [
+      "What Can Go Wrong",
+      "How We Prevent It"
+    ],
+    "rows": [
+      [
+        "Mail lost mid-migration",
+        "Validated rollback plan kept active"
+      ],
+      [
+        "DNS misconfigured, mail bounces",
+        "MX/SPF/DKIM/DMARC verified before go-live"
+      ],
+      [
+        "Staff can’t find anything after cutover",
+        "Training delivered right after migration"
+      ],
+      [
+        "No one to call if something breaks",
+        "24/7 post-launch support included"
+      ]
+    ]
+  },
+  "related": null
+}

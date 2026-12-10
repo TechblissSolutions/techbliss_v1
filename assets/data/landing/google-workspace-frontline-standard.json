@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Google Workspace Frontline Standard",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Frontline Standard</span> — Frontline Productivity Plus Enterprise Security",
+    "subheading": "Everything in Frontline Starter, plus enterprise DLP, Context-Aware Access, Vault for eDiscovery, enterprise endpoint management, and Cloud Identity Premium — for organizations with deskless staff that also carry compliance requirements, provisioned by TechBliss Solutions.",
+    "trustBadges": [
+      { "icon": "fas fa-envelope", "text": "Gmail Included" },
+      { "icon": "fas fa-shield-alt", "text": "DLP & Context-Aware Access" },
+      { "icon": "fas fa-archive", "text": "Vault for eDiscovery" },
+      { "icon": "fas fa-id-badge", "text": "Cloud Identity Premium" }
+    ],
+    "primaryCta": { "text": "Get Frontline Standard Pricing", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "5GB", "label": "Storage Per User" },
+      { "value": "100", "label": "Meet Participants" },
+      { "value": "Custom", "label": "Pricing" },
+      { "value": "24/7", "label": "Admin Support" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who Frontline Standard Is For",
+    "title": "Google Workspace Frontline Standard: Frontline Staff, Enterprise-Grade Controls",
+    "text": "Some organizations with deskless or shift-based staff — retail chains handling payment data, healthcare support teams, logistics companies under audit — need more than Frontline Starter's basic device management. Frontline Standard builds on Frontline Starter's Gmail, Meet, and core apps by adding enterprise-grade data loss prevention (DLP), Context-Aware Access, Vault for eDiscovery and legal hold, enterprise endpoint management, and Cloud Identity Premium for centralized identity governance. As your Google Workspace reseller, TechBliss provisions Frontline Standard for organizations that need frontline productivity and compliance-grade security in the same license, and configures the DLP and access policies around your specific regulatory requirements.",
+    "cards": [
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Enterprise DLP",
+        "text": "Data loss prevention rules across Gmail and Drive to stop sensitive data from leaving the domain through frontline accounts."
+      },
+      {
+        "icon": "fas fa-user-lock",
+        "title": "Context-Aware Access",
+        "text": "Access to apps and data can depend on device security posture and location — important when frontline staff use varied hardware."
+      },
+      {
+        "icon": "fas fa-archive",
+        "title": "Vault for eDiscovery",
+        "text": "Retention policies and legal hold across mail and chat, so frontline communications can be preserved and searched when required."
+      },
+      {
+        "icon": "fas fa-id-badge",
+        "title": "Enterprise Endpoint Mgmt & Cloud Identity Premium",
+        "text": "Stronger device policies than Frontline Starter, plus centralized identity governance across every frontline account."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What's Included",
+    "title": "Everything Provisioned With Your Frontline Standard License",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "Frontline Standard License Setup", "text": "Licenses provisioned for deskless staff with the compliance controls your organization actually needs, not generic defaults." },
+      { "icon": "fas fa-shield-alt", "title": "DLP Policy Configuration", "text": "Data loss prevention rules configured around your organization's sensitive-data categories across frontline mailboxes." },
+      { "icon": "fas fa-user-lock", "title": "Context-Aware Access Setup", "text": "Access policies configured by device posture and location for frontline accounts using shared or field hardware." },
+      { "icon": "fas fa-archive", "title": "Vault & Retention Configuration", "text": "Retention rules and legal hold configured across mail and chat so frontline communications can be preserved when required." },
+      { "icon": "fas fa-mobile-alt", "title": "Enterprise Endpoint Management", "text": "Stronger device policies than Frontline Starter, covering shared, field, and BYOD hardware used by frontline teams." },
+      { "icon": "fas fa-headset", "title": "24/7 Enhanced Support", "text": "Security incidents, device issues, or console errors handled around the clock, across every shift." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Frontline Standard Pricing",
+    "title": "Google Workspace Frontline Standard Pricing Through TechBliss",
+    "text": "Google does not publish flat public per-seat pricing for Frontline Standard — as your Google Workspace reseller, TechBliss provides a custom quote based on your frontline headcount and compliance requirements, with DLP configuration, Vault setup, and support included rather than billed separately.",
+    "plans": [
+      {
+        "name": "Frontline Starter",
+        "price": "Custom",
+        "period": "",
+        "desc": "For deskless staff needing Gmail and core apps only",
+        "features": ["Gmail included", "5 GB storage per user", "Meet for up to 100 participants", "Advanced endpoint management"],
+        "cta": { "text": "See Frontline Starter", "href": "google-workspace-frontline-starter.html" }
+      },
+      {
+        "name": "Frontline Standard",
+        "price": "Custom",
+        "period": "",
+        "desc": "This plan — for frontline teams that also need DLP and Vault",
+        "features": ["Everything in Starter", "DLP & Context-Aware Access", "Vault for eDiscovery", "Cloud Identity Premium"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Get a Custom Quote", "href": "#contact" }
+      },
+      {
+        "name": "Business Plus",
+        "price": "₹1,380",
+        "period": "user/month",
+        "desc": "For office-based teams needing Vault and 5 TB storage",
+        "features": ["5 TB storage per user", "Attendance tracking in Meet", "Vault for eDiscovery", "Advanced endpoint management"],
+        "cta": { "text": "See Business Plus", "href": "google-workspace-business-plus.html" }
+      },
+      {
+        "name": "Enterprise Standard",
+        "price": "Custom",
+        "period": "",
+        "desc": "For office-based mid-size orgs needing enterprise security",
+        "features": ["Unlimited users", "5 TB storage per user", "Enterprise DLP & Context-Aware Access", "Meet for up to 1,000 participants"],
+        "cta": { "text": "See Enterprise Standard", "href": "google-workspace-enterprise-standard.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Frontline Standard Clients Have Achieved With TechBliss",
+    "items": [
+      { "value": "5GB", "label": "Storage Per User Delivered" },
+      { "value": "0", "label": "DLP Policy Gaps at Audit" },
+      { "value": "100%", "label": "Devices Under Enterprise Mgmt" },
+      { "value": "24hr", "label": "Average Rollout Turnaround" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Features Bundled Into Frontline Standard",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Gmail" },
+      { "icon": "fas fa-hdd", "text": "Drive (5GB/user)" },
+      { "icon": "fas fa-shield-alt", "text": "Enterprise DLP" },
+      { "icon": "fas fa-user-lock", "text": "Context-Aware Access" },
+      { "icon": "fas fa-archive", "text": "Vault (eDiscovery & Legal Hold)" },
+      { "icon": "fas fa-mobile-alt", "text": "Enterprise Endpoint Management" },
+      { "icon": "fas fa-id-badge", "text": "Cloud Identity Premium" },
+      { "icon": "fas fa-video", "text": "Meet (100 participants)" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Compliance-Conscious Frontline Teams Choose TechBliss",
+    "text": "Frontline Standard is bought by organizations that can't treat frontline accounts as low-risk just because staff aren't at a desk — retail chains handling card data, healthcare support teams, logistics firms under audit. As your Google Workspace reseller, we configure DLP, Vault retention, and Context-Aware Access around your actual regulatory exposure, not a generic template, and we back it with enterprise-tier endpoint management for devices that live in the field.",
+    "cta": { "text": "Start a Compliance Assessment", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-certificate", "title": "Authorized Reseller Status", "text": "Frontline Standard licenses provisioned directly through Google's partner program, not a third-party markup layer." },
+      { "icon": "fas fa-shield-alt", "title": "DLP Tuned to Your Compliance Needs", "text": "Data loss prevention rules configured around your organization's actual regulatory exposure, not generic defaults." },
+      { "icon": "fas fa-archive", "title": "Vault & Legal Hold Configured", "text": "Retention policies and legal hold set up across frontline mail and chat, ready before you ever need them for an audit." },
+      { "icon": "fas fa-clock", "title": "24/7 Enhanced Support", "text": "Security incidents and device issues get a faster response, across every shift, not just business hours." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person walkthroughs across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-comments", "title": "Dedicated Account Contact", "text": "A single point of contact who understands both your frontline operations and compliance requirements." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Frontline Standard Onboarding Process",
+    "steps": [
+      { "title": "Compliance & Headcount Assessment", "text": "We confirm Frontline Standard fits your frontline headcount and regulatory requirements before quoting." },
+      { "title": "Mailbox & Cloud Identity Setup", "text": "Gmail mailboxes and Cloud Identity Premium configured for centralized governance across every frontline account." },
+      { "title": "DLP, Vault & Context-Aware Access Configuration", "text": "Security and retention policies configured around your actual data categories and compliance needs." },
+      { "title": "Enterprise Endpoint Rollout & Support", "text": "Device policies deployed across shared and field hardware, followed by 24/7 enhanced support." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Fit Frontline Standard",
+    "items": [
+      { "icon": "fas fa-store", "text": "Retail Chains (Card Data)" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Support Teams" },
+      { "icon": "fas fa-truck", "text": "Logistics Under Audit" },
+      { "icon": "fas fa-university", "text": "Financial Services Field Staff" },
+      { "icon": "fas fa-warehouse", "text": "Regulated Warehousing" },
+      { "icon": "fas fa-hard-hat", "text": "Construction & Field Services" },
+      { "icon": "fas fa-landmark", "text": "Public Sector Field Teams" },
+      { "icon": "fas fa-industry", "text": "Regulated Manufacturing" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Frontline Standard, Set Up by TechBliss",
+    "items": [
+      { "quote": "Our retail staff handle customer payment references over chat, so we needed real DLP on frontline accounts, not just device management. TechBliss configured Frontline Standard around exactly that risk.", "name": "Kunal Seth", "role": "Compliance Manager, Noida" },
+      { "quote": "Vault and legal hold across our field team's mail was a requirement from our auditors. TechBliss set it up before the audit even started, and we passed without a single gap.", "name": "Neeraj Bhatt", "role": "IT Head, Ghaziabad" },
+      { "quote": "Cloud Identity Premium gave us one place to govern access across all our frontline accounts. TechBliss set the whole thing up and trained our supervisors on it directly.", "name": "Anjali Verma", "role": "HR Operations Lead, East Delhi" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Frontline Standard",
+    "items": [
+      { "question": "What does Frontline Standard add on top of Frontline Starter?", "answer": "Frontline Standard includes everything in Frontline Starter — Gmail, Meet, core apps, and advanced endpoint management — plus enterprise DLP, Context-Aware Access, Vault for eDiscovery, enterprise-grade endpoint management, and Cloud Identity Premium." },
+      { "question": "Does Frontline Standard include Gmail?", "answer": "Yes, Frontline Standard includes Gmail for every frontline employee, the same as Frontline Starter, with added security and compliance controls layered on top." },
+      { "question": "What is included in Frontline Standard's DLP?", "answer": "Frontline Standard includes enterprise-grade data loss prevention across Gmail and Drive, letting you stop sensitive data such as customer or payment information from leaving the domain through frontline accounts." },
+      { "question": "What does Vault add for frontline teams?", "answer": "Vault provides retention policies and legal hold across mail and chat, so frontline communications can be preserved and searched during audits, legal disputes, or compliance reviews." },
+      { "question": "What is Cloud Identity Premium?", "answer": "Cloud Identity Premium provides centralized identity governance and enhanced security policy management across all frontline accounts, beyond what's available in Frontline Starter." },
+      { "question": "How much does Google Workspace Frontline Standard cost?", "answer": "Google does not publish flat public per-seat pricing for Frontline Standard. As your reseller, TechBliss provides a custom quote based on your frontline headcount and compliance requirements after a short assessment call." },
+      { "question": "How many participants can join a Google Meet call on Frontline Standard?", "answer": "Frontline Standard supports Google Meet calls with up to 100 participants, the same limit as Frontline Starter." },
+      { "question": "Is Frontline Standard suitable for regulated industries with frontline staff?", "answer": "Yes, it's specifically built for organizations with deskless or shift-based staff that also carry compliance requirements, such as retail chains handling payment data or healthcare support teams." },
+      { "question": "Do you support Frontline Standard clients outside Delhi NCR?", "answer": "Yes, while we're based in East Delhi and work closely with clients across Delhi NCR, Noida, and Ghaziabad, our Frontline Standard support is remote-first and available to organizations anywhere in India." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Add Enterprise Security to Your Frontline Team?",
+    "text": "Get a free compliance and rollout assessment for Frontline Standard from a Google Workspace reseller that answers the phone — no obligation, just a clear plan and a custom quote.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare Workspace Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Other Google Workspace Plans & Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "Compare All Workspace Plans", "href": "google-workspace-comparison.html" },
+      { "icon": "fas fa-rupee-sign", "text": "Google Workspace Pricing", "href": "google-workspace-pricing.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-user-hard-hat", "text": "Frontline Starter (Lighter Tier)", "href": "google-workspace-frontline-starter.html" },
+      { "icon": "fas fa-rocket", "text": "Business Starter (30GB)", "href": "google-workspace-business-starter.html" },
+      { "icon": "fas fa-hdd", "text": "Business Standard (2TB & eSignature)", "href": "google-workspace-business-standard.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Plus (5TB & Vault)", "href": "google-workspace-business-plus.html" },
+      { "icon": "fas fa-building", "text": "Enterprise Plus (Custom)", "href": "google-workspace-enterprise-plus.html" },
+      { "icon": "fas fa-server", "text": "Enterprise Standard (Custom)", "href": "google-workspace-enterprise-standard.html" },
+      { "icon": "fas fa-users", "text": "Essentials (No Gmail)", "href": "google-workspace-essentials.html" }
+    ]
+  }
+}

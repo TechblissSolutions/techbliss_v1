@@ -1,0 +1,62 @@
+# robots.txt for https://techbliss.in/
+# TechBliss Solutions — Google Workspace & Microsoft 365 Reseller
+#
+# Policy: open to all crawlers. Standard search engines are indexed for SEO;
+# AI/answer-engine and generative-engine bots are permitted for AEO/GEO
+# visibility (citation and summarization in AI search and assistants).
+
+# --- Standard search engines ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# --- AI answer-engine / assistant crawlers ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: CloudflareBrowserRenderingCrawler
+Allow: /
+
+# --- All other crawlers ---
+User-agent: *
+Content-Signal: search=yes,ai-train=yes
+Allow: /
+Disallow: /cgi-bin/
+Crawl-Delay: 10
+
+Sitemap: https://techbliss.in/sitemap.xml

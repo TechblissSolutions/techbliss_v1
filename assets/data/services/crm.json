@@ -1,0 +1,55 @@
+{
+  "name": "Customer Relationship Management (CRM)",
+  "containerId": "crm-container",
+  "image": "assets/img/products/crm.jpeg",
+  "overview": "Most CRM rollouts fail for the same reason: the system gets configured around how software vendors think sales should work, not how your team actually sells. We start by mapping your real sales process — how a lead first comes in, what disqualifies one, who owns follow-up — and configure the CRM (Zoho, Microsoft, or another platform) to match that, instead of forcing your team to adapt to a generic pipeline. Existing contact and deal data gets migrated over cleanly rather than left behind in spreadsheets nobody updates anymore.",
+  "additionalInfo": "A CRM only stays useful if people actually log activity in it, which is a habit problem as much as a software one. Training focuses on making data entry fast enough that it doesn't feel like a tax on selling time, and we stay involved after launch to adjust the pipeline stages once the team has used it long enough to know what's actually missing. We're based in East Delhi and set up CRM systems for businesses across Delhi NCR, Ghaziabad, and Noida.",
+  "comparisonTable": {
+    "headers": ["Platform", "Strongest for", "Notes"],
+    "rows": [
+      ["Zoho CRM", "Businesses already using Zoho Mail or Zoho Workplace", "Deep native integration across the Zoho suite"],
+      ["Microsoft Dynamics", "Businesses standardized on Microsoft 365", "Integrates directly with Outlook, Teams, and SharePoint"],
+      ["GoHighLevel", "Marketing-led teams running funnels and lead campaigns", "Combines CRM with built-in marketing automation"]
+    ]
+  },
+  "lastUpdated": "16 July 2026",
+  "keyBenefits": [
+    "Streamlined Sales Process – Automate lead management and sales tracking",
+    "Improved Customer Engagement – Centralized customer data for personalized interactions",
+    "Enhanced Productivity – Task automation and workflow optimization",
+    "Data-Driven Insights – Advanced analytics and reporting for better decision-making"
+  ],
+  "keyFeatures": [
+    "CRM Setup & Customization",
+    "Lead & Contact Management",
+    "Sales Pipeline & Workflow Automation",
+    "Integration with Google Workspace & Microsoft 365",
+    "24/7 CRM Support & Training"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Automated Sales & Marketing",
+      "text": "Boost efficiency with AI-powered automation and smart workflows."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 CRM Support",
+      "text": "Expert assistance for seamless CRM operations and customizations."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can a CRM benefit my business?",
+      "answer": "The real benefit shows up when a deal doesn't fall through the cracks because someone forgot to follow up — a properly configured CRM makes pipeline visibility something the whole team relies on, not just the sales manager."
+    },
+    {
+      "question": "Can you integrate CRM with Google Workspace or Microsoft 365?",
+      "answer": "Yes — email and calendar sync with Google Workspace or Microsoft 365 so activity logs automatically without sales staff manually re-entering what's already in their inbox."
+    },
+    {
+      "question": "Do you offer CRM training and support?",
+      "answer": "Yes, and we specifically focus training on making the CRM fast to use day-to-day, since a system that feels slow is the main reason teams stop using one within a few months."
+    }
+  ]
+}

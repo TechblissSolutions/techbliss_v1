@@ -1,0 +1,47 @@
+{
+  "name": "Print Media Marketing",
+  "containerId": "print-media-marketing-container",
+  "image": "assets/img/products/print-media-marketing.jpeg",
+  "overview": "A physical brochure or a well-placed local newspaper ad still carries a kind of trust digital ads don't quite replicate — it can't be scrolled past in half a second, and for certain audiences (local, older demographics, or industries where a printed catalog signals established credibility) it outperforms an equivalent digital spend. We design and produce brochures, flyers, and print ads specifically for the businesses and audiences where this channel still earns its cost, rather than pushing it as a default for every client.",
+  "additionalInfo": "Print works best paired with a digital presence, not instead of one — a flyer with a QR code linking to a landing page bridges both, letting print do what it does well (physical, local reach) while still capturing measurable engagement online.",
+  "keyBenefits": [
+    "High Brand Credibility – Print media builds trust and lasting brand recognition.",
+    "Targeted Marketing – Reach specific demographics through strategic placements.",
+    "Tangible & Engaging – Physical marketing materials leave a stronger impression.",
+    "Custom Designs – Professionally designed brochures, flyers, and catalogs.",
+    "Seamless Integration – Combine print campaigns with digital marketing for higher ROI."
+  ],
+  "keyFeatures": [
+    "Newspaper & Magazine Advertisements",
+    "Brochures, Flyers & Business Cards Design",
+    "Product Catalogs & Corporate Branding Materials",
+    "Direct Mail Marketing & Bulk Printing",
+    "Billboards, Posters & Outdoor Advertising"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Premium Quality Print Solutions",
+      "text": "High-resolution printing with professional designs for maximum impact."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Wide Audience Reach",
+      "text": "Strategically placed ads ensure engagement with the right target market."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What industries benefit from Print Media Marketing?",
+      "answer": "Retail, real estate, healthcare, and hospitality tend to see the strongest returns, especially for local or older audiences that respond well to physical materials."
+    },
+    {
+      "question": "Can you handle both design and printing?",
+      "answer": "Yes — design and print production are handled together, so the final printed piece matches the design intent rather than losing quality in production."
+    },
+    {
+      "question": "How does Print Media complement digital marketing?",
+      "answer": "A QR code or a specific landing page URL on a printed piece bridges the two, letting print reach a physical, local audience while still generating a measurable digital response."
+    }
+  ]
+}

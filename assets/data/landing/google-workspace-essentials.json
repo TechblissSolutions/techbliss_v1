@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Google Workspace Essentials",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Essentials</span> — Collaboration Tools Without Gmail",
+    "subheading": "Drive, Docs, Sheets, Slides, Meet, Chat and Sites with around 1 TB of pooled storage per user — no Gmail, no email hosting. Built for organizations, including Microsoft 365 shops, that already have email and simply want Google's collaboration and meeting tools, provisioned by TechBliss Solutions.",
+    "trustBadges": [
+      { "icon": "fas fa-times-circle", "text": "No Gmail Included" },
+      { "icon": "fas fa-hdd", "text": "~1 TB Pooled Storage" },
+      { "icon": "fas fa-video", "text": "Meet & Chat Included" },
+      { "icon": "fas fa-file-alt", "text": "Docs, Sheets & Slides" }
+    ],
+    "primaryCta": { "text": "Get Essentials Pricing", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "0", "label": "Gmail Mailboxes (Not Included)" },
+      { "value": "~1TB", "label": "Pooled Storage" },
+      { "value": "150", "label": "Meet Participants" },
+      { "value": "Custom", "label": "Pricing" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who Essentials Is For",
+    "title": "Google Workspace Essentials: Google's Collaboration Suite, No Email Included",
+    "text": "Important upfront: Google Workspace Essentials does not include Gmail or email hosting of any kind. It is a collaboration-only plan — Drive, Docs, Sheets, Slides, Meet, Chat, and Sites — aimed squarely at organizations that already have an email system elsewhere, most commonly Microsoft 365 or Outlook shops, and simply want Google's document collaboration and video meeting tools running alongside their existing mailboxes. If your team needs Gmail, Essentials is the wrong plan — look at Business Starter, Business Standard, or Frontline Starter instead, all of which include Gmail. As your Google Workspace reseller, TechBliss provisions Essentials specifically for teams that want real-time Docs and Sheets collaboration and reliable Meet video calls without migrating email off their current provider.",
+    "cards": [
+      {
+        "icon": "fas fa-times-circle",
+        "title": "No Gmail or Email Hosting",
+        "text": "Essentials does not provision mailboxes. Your organization keeps its existing email system (Microsoft 365, Outlook, or otherwise) untouched."
+      },
+      {
+        "icon": "fas fa-hdd",
+        "title": "~1 TB Pooled Storage",
+        "text": "Roughly 1 TB of pooled storage per user for Drive files, shared documents, and collaborative content."
+      },
+      {
+        "icon": "fas fa-video",
+        "title": "Meet & Chat for Real-Time Collaboration",
+        "text": "Video meetings for up to 150 participants and team messaging through Chat, running independently of your email provider."
+      },
+      {
+        "icon": "fas fa-file-alt",
+        "title": "Docs, Sheets, Slides & Sites",
+        "text": "Real-time collaborative editing on documents, spreadsheets, and presentations, plus lightweight internal sites — all without an email migration."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What's Included",
+    "title": "Everything Provisioned With Your Essentials License",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "Essentials License Setup", "text": "Licenses provisioned for the collaboration tools your team needs, without touching or migrating your existing email system." },
+      { "icon": "fas fa-hdd", "title": "Drive & Shared Storage Setup", "text": "Shared drives and folder structures configured for document collaboration, sized to your team's actual usage." },
+      { "icon": "fas fa-video", "title": "Meet & Chat Rollout", "text": "Video meeting and team messaging tools configured and rolled out alongside your existing email provider." },
+      { "icon": "fas fa-plug", "title": "Coexistence With Microsoft 365 / Outlook", "text": "Essentials configured to run cleanly alongside an existing Microsoft 365 or Outlook environment, with no email conflicts." },
+      { "icon": "fas fa-users-cog", "title": "Identity & Access Setup", "text": "User accounts and access permissions configured through the Google admin console, mapped to your existing directory where possible." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Access issues, sync questions, or admin console errors handled around the clock, not just during business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Essentials Pricing",
+    "title": "Google Workspace Essentials Pricing Through TechBliss",
+    "text": "Google does not publish flat public per-seat pricing for Essentials — as your Google Workspace reseller, TechBliss provides a custom quote based on your headcount and storage needs, with setup, coexistence configuration alongside your existing email, and support included rather than billed separately.",
+    "plans": [
+      {
+        "name": "Essentials",
+        "price": "Custom",
+        "period": "",
+        "desc": "This plan — collaboration tools only, no Gmail, for orgs with email elsewhere",
+        "features": ["No Gmail included", "~1 TB pooled storage", "Meet for up to 150 participants", "Docs, Sheets, Slides & Sites"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Get a Custom Quote", "href": "#contact" }
+      },
+      {
+        "name": "Business Starter",
+        "price": "₹144",
+        "period": "user/month",
+        "desc": "For teams that want Gmail included with core apps",
+        "features": ["Gmail with custom domain", "30 GB storage per user", "Meet for up to 100 participants", "Standard admin console"],
+        "cta": { "text": "See Business Starter", "href": "google-workspace-business-starter.html" }
+      },
+      {
+        "name": "Frontline Starter",
+        "price": "Custom",
+        "period": "",
+        "desc": "For deskless teams that want Gmail plus core apps",
+        "features": ["Gmail included", "5 GB storage per user", "Meet for up to 100 participants", "Advanced endpoint management"],
+        "cta": { "text": "See Frontline Starter", "href": "google-workspace-frontline-starter.html" }
+      },
+      {
+        "name": "Business Standard",
+        "price": "₹738",
+        "period": "user/month",
+        "desc": "For teams that want Gmail, 2 TB storage and eSignature",
+        "features": ["2 TB storage per user", "Meet recording included", "Up to 150 participants", "eSignature & Gemini included"],
+        "cta": { "text": "See Business Standard", "href": "google-workspace-business-standard.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Essentials Clients Have Achieved With TechBliss",
+    "items": [
+      { "value": "0", "label": "Email Migrations Required" },
+      { "value": "~1TB", "label": "Pooled Storage Delivered" },
+      { "value": "150", "label": "Max Meet Participants" },
+      { "value": "100%", "label": "Clean Coexistence With Existing Email" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Features Bundled Into Essentials (No Gmail)",
+    "items": [
+      { "icon": "fas fa-hdd", "text": "Drive (~1TB pooled)" },
+      { "icon": "fas fa-file-alt", "text": "Docs" },
+      { "icon": "fas fa-table", "text": "Sheets" },
+      { "icon": "fas fa-desktop", "text": "Slides" },
+      { "icon": "fas fa-video", "text": "Meet (150 participants)" },
+      { "icon": "fas fa-comments", "text": "Chat" },
+      { "icon": "fas fa-sitemap", "text": "Sites" },
+      { "icon": "fas fa-users-cog", "text": "Admin Console" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Microsoft 365 Shops Choose TechBliss for Essentials Rollouts",
+    "text": "The organizations that ask us for Essentials almost always have one specific question: will this touch our existing email? The answer is no, and getting that coexistence right is the entire job. As your Google Workspace reseller, we configure Essentials to run cleanly alongside your current Microsoft 365 or Outlook environment, so your team gets Google's Docs, Sheets, and Meet tools without any risk to the mailboxes you already depend on.",
+    "cta": { "text": "Ask About Coexistence Setup", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-certificate", "title": "Authorized Reseller Status", "text": "Essentials licenses provisioned directly through Google's partner program, not a third-party markup layer." },
+      { "icon": "fas fa-times-circle", "title": "No Email Migration Risk", "text": "We are explicit and upfront that Essentials does not include Gmail — your existing email system is never touched." },
+      { "icon": "fas fa-plug", "title": "Clean Microsoft 365 Coexistence", "text": "Configured so Google's collaboration tools run alongside Microsoft 365 or Outlook without account or sync conflicts." },
+      { "icon": "fas fa-clock", "title": "24/7 Unlimited Support", "text": "Access issues, sync questions, or console errors get a response around the clock." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person walkthroughs across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated account contact who understands both your Google and existing email environment." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Essentials Onboarding Process",
+    "steps": [
+      { "title": "Existing Email & Needs Assessment", "text": "We confirm your current email system stays untouched and that Essentials' collaboration tools fit your actual needs." },
+      { "title": "Coexistence & Identity Setup", "text": "Accounts and access configured to run cleanly alongside your existing Microsoft 365 or Outlook environment." },
+      { "title": "Drive, Docs & Meet Rollout", "text": "Shared drives, folder structures, and Meet configured for real-time collaboration across the team." },
+      { "title": "Team Training & Ongoing Support", "text": "Staff trained on Docs, Sheets, Meet, and Chat, followed by 24/7 support." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Fit Essentials",
+    "items": [
+      { "icon": "fas fa-building", "text": "Microsoft 365 / Outlook Organizations" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Organizations" },
+      { "icon": "fas fa-landmark", "text": "Government & Public Sector" },
+      { "icon": "fas fa-truck", "text": "Logistics" },
+      { "icon": "fas fa-home", "text": "Real Estate" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Essentials, Set Up by TechBliss",
+    "items": [
+      { "quote": "We're a Microsoft 365 shop and had no interest in migrating email. TechBliss was upfront that Essentials doesn't include Gmail, which is exactly what we wanted, and set up Docs and Meet without touching our Outlook setup.", "name": "Vikram Oberoi", "role": "IT Manager, Noida" },
+      { "quote": "Our team just needed better real-time collaboration on documents and reliable video calls. Essentials plus TechBliss's setup gave us that without a painful email migration project.", "name": "Simran Kaur", "role": "Project Head, East Delhi" },
+      { "quote": "TechBliss double-checked with us more than once that we understood Essentials has no email before we signed up, which honestly gave us confidence they weren't just trying to upsell a bigger plan.", "name": "Anil Kohli", "role": "Operations Director, Ghaziabad" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Essentials",
+    "items": [
+      { "question": "Does Google Workspace Essentials include Gmail?", "answer": "No. Essentials does not include Gmail or any email hosting. It is a collaboration-only plan covering Drive, Docs, Sheets, Slides, Meet, Chat, and Sites. Organizations keep using their existing email provider, such as Microsoft 365 or Outlook." },
+      { "question": "How much storage does Essentials include?", "answer": "Essentials includes approximately 1 TB of pooled storage per user for Drive files and collaborative documents." },
+      { "question": "Who is Google Workspace Essentials designed for?", "answer": "Essentials is designed for organizations that already have an email system in place, often Microsoft 365 or Outlook, and want Google's real-time document collaboration and Meet video conferencing tools without migrating email." },
+      { "question": "How many participants can join a Google Meet call on Essentials?", "answer": "Essentials supports Google Meet calls with up to 150 participants." },
+      { "question": "Can Essentials run alongside our existing Microsoft 365 setup?", "answer": "Yes, Essentials is specifically configured to coexist with your current email provider. We set up accounts and access so there is no conflict with your existing Microsoft 365 or Outlook mailboxes." },
+      { "question": "How much does Google Workspace Essentials cost?", "answer": "Google does not publish flat public per-seat pricing for Essentials. As your reseller, TechBliss provides a custom quote based on your headcount and storage needs after a short assessment call." },
+      { "question": "If we later want Gmail too, can we upgrade from Essentials?", "answer": "Yes, if your needs change and you want Gmail included, we can move you to Business Starter, Business Standard, or Frontline Starter, all of which include Gmail." },
+      { "question": "What apps are included in Essentials?", "answer": "Essentials includes Drive, Docs, Sheets, Slides, Meet, Chat, and Sites — real-time collaboration and meeting tools, with no Gmail or email hosting component." },
+      { "question": "Do you support Essentials clients outside Delhi NCR?", "answer": "Yes, while we're based in East Delhi and work closely with clients across Delhi NCR, Noida, and Ghaziabad, our Essentials support is remote-first and available to organizations anywhere in India." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Add Google's Collaboration Tools Without Migrating Email?",
+    "text": "Get a free needs assessment for Essentials from a Google Workspace reseller that answers the phone — no obligation, and no pressure to migrate your existing email system.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare Workspace Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Other Google Workspace Plans & Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "Compare All Workspace Plans", "href": "google-workspace-comparison.html" },
+      { "icon": "fas fa-rupee-sign", "text": "Google Workspace Pricing", "href": "google-workspace-pricing.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-rocket", "text": "Business Starter (Includes Gmail)", "href": "google-workspace-business-starter.html" },
+      { "icon": "fas fa-hdd", "text": "Business Standard (2TB & eSignature)", "href": "google-workspace-business-standard.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Plus (5TB & Vault)", "href": "google-workspace-business-plus.html" },
+      { "icon": "fas fa-building", "text": "Enterprise Plus (Custom)", "href": "google-workspace-enterprise-plus.html" },
+      { "icon": "fas fa-server", "text": "Enterprise Standard (Custom)", "href": "google-workspace-enterprise-standard.html" },
+      { "icon": "fas fa-user-hard-hat", "text": "Frontline Starter (Includes Gmail)", "href": "google-workspace-frontline-starter.html" },
+      { "icon": "fas fa-user-shield", "text": "Frontline Standard", "href": "google-workspace-frontline-standard.html" }
+    ]
+  }
+}

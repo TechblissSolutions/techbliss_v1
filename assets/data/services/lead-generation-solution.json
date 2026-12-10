@@ -1,0 +1,47 @@
+{
+  "name": "Lead Generation",
+  "containerId": "lead-generation-container",
+  "image": "assets/img/products/lead-generation.jpeg",
+  "overview": "Generating leads is easy if quality doesn't matter — the harder problem is building a pipeline of people who actually fit your business and are worth a salesperson's time to follow up with. We build the full path: landing pages designed to qualify visitors as they convert, lead scoring so sales knows which contacts to prioritize, and automated follow-up sequences that keep a lead warm until they're ready to talk to a person, rather than treating volume alone as the goal.",
+  "additionalInfo": "The handoff between marketing and sales is where a lot of lead generation effort gets wasted — a qualified lead sitting in a CRM for a week before anyone follows up. We connect the lead flow directly into your CRM with scoring and alerts, so a hot lead gets attention while they're still actively interested.",
+  "keyBenefits": [
+    "AI-Driven Lead Targeting – Identify and engage potential customers with precision.",
+    "Multi-Channel Lead Generation – Capture leads through SEO, PPC, social media, and email marketing.",
+    "Automated Lead Nurturing – Convert prospects into customers with AI-powered workflows.",
+    "High-Quality Lead Acquisition – Focus on highly engaged leads that boost conversion rates.",
+    "Data-Backed Strategies – Optimize campaigns with real-time analytics and performance tracking."
+  ],
+  "keyFeatures": [
+    "AI-Powered Lead Scoring & Segmentation",
+    "Google Ads & Social Media Lead Campaigns",
+    "Landing Page Optimization for Higher Conversions",
+    "Email & WhatsApp Marketing for Personalized Outreach",
+    "CRM Integration & Automated Follow-Ups"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Scalable Growth",
+      "text": "Generate consistent, high-quality leads to fuel your business expansion."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Optimized Conversion",
+      "text": "Leverage AI-driven insights to improve lead conversion rates and maximize ROI."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does TechBliss generate leads for businesses?",
+      "answer": "Through landing pages, targeted campaigns, and lead scoring that qualifies contacts as they come in — the emphasis is on lead quality reaching sales, not just raw volume hitting a spreadsheet."
+    },
+    {
+      "question": "Can you help with B2B and B2C lead generation?",
+      "answer": "Yes, though the approach differs significantly — B2B lead generation is usually slower and more qualification-heavy, while B2C leans more on volume and speed to follow-up."
+    },
+    {
+      "question": "Do you provide CRM integration for lead management?",
+      "answer": "Yes — leads flow directly into Zoho, HubSpot, Salesforce, or whichever CRM you already use, scored and routed so sales knows which contacts to prioritize first."
+    }
+  ]
+}

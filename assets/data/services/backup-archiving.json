@@ -1,0 +1,46 @@
+{
+  "name": "Backup & Archiving",
+  "containerId": "backup-archiving-container",
+  "image": "assets/img/products/backup-archiving.jpeg",
+  "overview": "Most businesses find out their backup wasn't actually working the day they need it — a job that silently stopped running months ago, or a restore that only covers half the data anyone expected. We set up automated backup for Google Workspace, Microsoft 365, or Zoho mail and files, and just as importantly, we test the restore process rather than assuming a backup job completing successfully means the data is actually recoverable. Deleted-item recovery, accidental overwrite, ransomware — each of those needs a slightly different retention approach, and we set retention windows based on which risks matter most for a given business rather than one default across the board.",
+  "additionalInfo": "Archiving is a different problem from backup, even though people often use the words interchangeably — backup is for restoring after loss, archiving is for retaining records long-term for compliance or reference. We set up both distinctly, with retention periods that match whatever regulatory requirement actually applies rather than guessing at a safe-sounding number.",
+  "keyBenefits": [
+    "Automated Cloud Backup – Ensure real-time, scheduled, and encrypted backups",
+    "Secure Data Archiving – Long-term storage solutions with easy retrieval options",
+    "Disaster Recovery Planning – Minimize downtime with quick data restoration",
+    "Regulatory Compliance – Meet industry standards for data retention & security"
+  ],
+  "keyFeatures": [
+    "Automated Backup for Google Workspace, Microsoft 365 & Zoho",
+    "Secure Cloud & On-Premise Archiving",
+    "Data Encryption & Ransomware Protection",
+    "Disaster Recovery & Business Continuity Planning",
+    "24/7 Monitoring & Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Reliable Data Protection",
+      "text": "Prevent data loss with automated backups and secure archiving solutions."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Backup Support",
+      "text": "Ensure data availability with round-the-clock support and recovery assistance."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is Backup & Archiving important for businesses?",
+      "answer": "Cloud platforms like Google Workspace and Microsoft 365 don't guarantee indefinite recovery of deleted items on their own — a proper backup covers the gap between what the platform retains by default and what a business actually needs to recover."
+    },
+    {
+      "question": "Can you back up emails and files from Google Workspace and Microsoft 365?",
+      "answer": "Yes — we set up automated backup for both platforms (and Zoho), and periodically verify that a restore actually works rather than only checking that the backup job ran."
+    },
+    {
+      "question": "Do you offer disaster recovery solutions?",
+      "answer": "Yes, disaster recovery planning is scoped around how much downtime a given business can actually tolerate, since that answer is different for a two-person team than for a company running its own order system."
+    }
+  ]
+}

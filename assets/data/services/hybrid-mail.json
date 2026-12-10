@@ -1,0 +1,46 @@
+{
+  "name": "Hybrid Mail",
+  "containerId": "hybrid-container",
+  "image": "assets/img/products/hybrid-mail.jpeg",
+  "overview": "Some businesses can't move every mailbox to the cloud outright — a finance team bound by data-residency rules, or an ops department that needs mail routed through an on-premise server for compliance reasons. Hybrid Mail is built for exactly that split: certain mailboxes stay on local infrastructure while the rest of the company runs on Google Workspace, Microsoft 365, or Zoho Mail, with routing rules configured so mail moves correctly between the two without anyone needing to know which environment a given inbox lives in.",
+  "additionalInfo": "Getting the split wrong is the usual failure mode — routing rules that misfire, or security policies that apply to the cloud side but not the on-premise one. We configure both environments to the same standard and test mail flow in both directions before calling the setup finished, then stay available if a routing rule needs adjusting as the business changes.",
+  "keyBenefits": [
+    "Flexible Email Infrastructure – Combine on-premise and cloud email for optimized performance",
+    "Enhanced Security – Keep sensitive data on local servers while benefiting from cloud features",
+    "Scalable & Cost-Effective – Adjust resources as per business needs",
+    "Seamless Integration – Connect with Google Workspace, Microsoft 365, or Zoho Mail"
+  ],
+  "keyFeatures": [
+    "Hybrid Email Setup & Configuration",
+    "Seamless Cloud & On-Premise Email Integration",
+    "Advanced Security & Compliance Management",
+    "Custom Email Routing & Load Balancing",
+    "24/7 Support & Hybrid Mail Training"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Secure & Compliant",
+      "text": "Maintain control over sensitive data while utilizing cloud benefits."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Technical Support",
+      "text": "Expert assistance for hybrid email setup, migration, and troubleshooting."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is Hybrid Mail, and how does it work?",
+      "answer": "It splits mail hosting across two environments — certain mailboxes stay on an on-premise server for compliance or data-residency reasons, while the rest of the business runs on a cloud provider, with routing rules connecting the two."
+    },
+    {
+      "question": "Can you integrate Hybrid Mail with our existing email setup?",
+      "answer": "Yes — we connect Hybrid Mail routing to Google Workspace, Microsoft 365, or Zoho Mail, whichever your business already runs, and confirm mail flows correctly in both directions before go-live."
+    },
+    {
+      "question": "Do you provide security configurations for Hybrid Mail?",
+      "answer": "Yes, we apply consistent encryption and access-control standards across both the on-premise and cloud sides, since a hybrid setup is only as secure as its weaker half."
+    }
+  ]
+}

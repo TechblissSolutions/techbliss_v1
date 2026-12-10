@@ -1,0 +1,158 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fas fa-search",
+    "eyebrow": "SEO and AEO Agency for the AI Search Era",
+    "titleHtml": "The SEO and <span class=\"landing-accent-text\">AEO</span> Agency Built for Google and AI Search",
+    "subheading": "TechBliss Solutions is an SEO and AEO agency optimizing for both classic Google rankings and the answer engines — Google AI Overviews, ChatGPT, Perplexity, and Gemini — that are increasingly where your customers actually search.",
+    "trustBadges": [
+      { "icon": "fas fa-search", "text": "Technical SEO" },
+      { "icon": "fas fa-robot", "text": "AEO for AI Search" },
+      { "icon": "fas fa-chart-line", "text": "Ranking Reports" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" }
+    ],
+    "primaryCta": { "text": "Get a Free SEO Audit", "href": "#contact", "icon": "fas fa-magnifying-glass-chart" },
+    "secondaryCta": { "text": "See Our Process", "href": "#contact", "icon": "fas fa-route" },
+    "stats": [
+      { "value": "13+", "label": "Years in SEO & Content" },
+      { "value": "40%", "label": "Average Organic Traffic Growth" },
+      { "value": "24/7", "label": "Ranking Monitoring" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why SEO Alone Isn't Enough",
+    "title": "Why You Need an SEO and AEO Agency, Not Just an SEO Agency",
+    "text": "Classic SEO optimized for ten blue links on a results page — but a growing share of searches now get answered directly inside Google's AI Overviews, ChatGPT, or Perplexity without a click ever happening. An SEO and AEO agency like TechBliss Solutions structures your content to rank in traditional search and to get cited as the answer inside AI-generated responses, so you're not invisible to the search behavior that's already here.",
+    "cards": [
+      { "icon": "fas fa-search", "title": "Technical SEO Foundation", "text": "Site speed, crawlability, and on-page optimization that ranking still depends on." },
+      { "icon": "fas fa-robot", "title": "Content Structured for AI Answers", "text": "Clear definitions, FAQs, and structured data that AI Overviews and answer engines can cite directly." },
+      { "icon": "fas fa-code", "title": "Schema Markup Done Right", "text": "FAQ, Service, and Organization schema implemented so search engines and AI crawlers understand your content correctly." },
+      { "icon": "fas fa-chart-bar", "title": "Reporting on Rankings and Citations", "text": "Tracking both traditional keyword rankings and appearances in AI-generated answers." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Offer",
+    "title": "Our SEO and AEO Agency Services",
+    "items": [
+      { "icon": "fas fa-search", "title": "Technical SEO Audits", "text": "Site speed, crawlability, and indexing issues identified and fixed." },
+      { "icon": "fas fa-pen-nib", "title": "SEO Content Strategy", "text": "Keyword-targeted content built around real search intent, not keyword stuffing." },
+      { "icon": "fas fa-robot", "title": "Answer Engine Optimization", "text": "Content structured to be cited by Google AI Overviews, ChatGPT, and Perplexity." },
+      { "icon": "fas fa-code", "title": "Schema Markup Implementation", "text": "FAQ, Service, Breadcrumb, and Organization schema implemented across your site." },
+      { "icon": "fas fa-link", "title": "Link Building & Authority", "text": "Building domain authority through relevant, quality backlinks, not spammy link farms." },
+      { "icon": "fas fa-chart-bar", "title": "Rank & Citation Tracking", "text": "Monthly reporting on keyword rankings and AI answer citations." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "How We Price",
+    "title": "SEO and AEO Agency Packages",
+    "text": "As your SEO and AEO agency, we scope engagements to your site size and competition — here's the general shape of our packages.",
+    "plans": [
+      { "name": "Starter", "price": "₹20,000", "period": "month", "desc": "For businesses starting their first structured SEO effort", "features": ["Technical SEO audit", "Basic schema markup", "4 content pieces/month", "Monthly reporting"], "cta": { "text": "Start Here", "href": "#contact" } },
+      { "name": "Growth", "price": "₹45,000", "period": "month", "desc": "For businesses ready to compete on rankings and AI visibility", "features": ["Full technical SEO", "AEO content structuring", "8+ content pieces/month", "Bi-weekly reporting"], "featured": true, "featuredLabel": "Most Popular", "cta": { "text": "Choose Growth", "href": "#contact" } },
+      { "name": "Enterprise", "price": "Custom", "period": "", "desc": "For larger sites needing dedicated SEO resources", "features": ["Dedicated SEO team", "Advanced link building", "Full schema architecture", "Weekly reporting"], "cta": { "text": "Talk to Sales", "href": "#contact" } },
+      { "name": "One-Time Audit", "price": "₹15,000", "period": "one-time", "desc": "For businesses wanting a single deep-dive SEO review", "features": ["Full technical audit", "Content gap analysis", "Prioritized action plan", "No ongoing commitment"], "cta": { "text": "Get My Audit", "href": "#contact" } }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our SEO and AEO Agency Clients Have Achieved",
+    "items": [
+      { "value": "40%", "label": "Average Organic Traffic Growth" },
+      { "value": "3x", "label": "Average Keyword Ranking Improvement" },
+      { "value": "100+", "label": "Sites Optimized" },
+      { "value": "24/7", "label": "Ranking Monitoring" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "Our Stack",
+    "title": "Tools Our SEO and AEO Agency Uses",
+    "items": [
+      { "icon": "fas fa-chart-line", "text": "Google Search Console" },
+      { "icon": "fas fa-chart-bar", "text": "Google Analytics" },
+      { "icon": "fas fa-search", "text": "Keyword Research Tools" },
+      { "icon": "fas fa-code", "text": "Schema Generators" },
+      { "icon": "fas fa-tachometer-alt", "text": "Site Speed Tools" },
+      { "icon": "fas fa-link", "text": "Backlink Analysis" },
+      { "icon": "fas fa-robot", "text": "AI Search Tracking" },
+      { "icon": "fas fa-file-alt", "text": "Content Optimization Tools" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss as Their SEO and AEO Agency",
+    "text": "We've run SEO for startups needing their first page-one ranking and for established businesses defending market share against AI-search disruption. What stays consistent is optimizing for how people actually search today, not just five years ago.",
+    "cta": { "text": "Get a Free Audit", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-search", "title": "Technical SEO Done Right", "text": "Site speed, crawlability, and indexing fixed at the foundation." },
+      { "icon": "fas fa-robot", "title": "Built for AI Search Too", "text": "Content structured to be cited by AI Overviews and answer engines." },
+      { "icon": "fas fa-code", "title": "Proper Schema Implementation", "text": "Structured data that search engines and AI crawlers can actually parse." },
+      { "icon": "fas fa-chart-bar", "title": "Dual Reporting", "text": "Tracking both keyword rankings and AI citation appearances." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person strategy sessions across Delhi NCR, Noida, and Ghaziabad." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated SEO lead who knows your site's history." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our SEO and AEO Agency Process",
+    "steps": [
+      { "title": "Technical & Content Audit", "text": "We review your site's technical health and existing content against competitors." },
+      { "title": "Strategy & Schema Build", "text": "Your SEO and AEO agency team builds a content and schema plan around real search intent and AI-answer structuring." },
+      { "title": "Content & Optimization", "text": "Content is published and existing pages optimized on an ongoing schedule." },
+      { "title": "Track & Refine", "text": "Rankings and AI citations are tracked monthly to refine the ongoing strategy." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries Our SEO and AEO Agency Supports",
+    "items": [
+      { "icon": "fas fa-building", "text": "Startups & SMBs" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-truck", "text": "Logistics" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our SEO and AEO Agency",
+    "items": [
+      { "quote": "We were ranking fine on Google but invisible in AI Overviews until TechBliss restructured our content around actual questions people ask.", "name": "Rohan Mehta", "role": "Marketing Director, Noida" },
+      { "quote": "Our organic traffic grew steadily once the technical SEO issues got fixed — turns out our site speed was quietly killing our rankings.", "name": "Priya Nair", "role": "Founder, Ghaziabad" },
+      { "quote": "The schema markup work alone got us featured snippets we'd never had before.", "name": "Amit Verma", "role": "CEO, AV Logistics, Delhi NCR" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — SEO and AEO Agency",
+    "items": [
+      { "question": "What is AEO and how is it different from SEO?", "answer": "AEO, or Answer Engine Optimization, structures content to be cited directly by AI-generated answers like Google AI Overviews, ChatGPT, and Perplexity, while traditional SEO focuses on ranking in classic search result links." },
+      { "question": "Do I need both SEO and AEO, or just one?", "answer": "Both matter today — traditional search still drives significant traffic, while AI-generated answers are capturing a growing share of searches, so an SEO and AEO agency should optimize for both simultaneously." },
+      { "question": "How much does an SEO and AEO agency cost?", "answer": "Packages typically start around ₹20,000 per month for a starter engagement, scaling to custom enterprise pricing for larger sites needing dedicated resources." },
+      { "question": "How long does SEO take to show results?", "answer": "Technical fixes can show quick wins within weeks, while meaningful ranking and traffic growth from content and authority building typically takes 3-6 months." },
+      { "question": "What is schema markup and why does it matter?", "answer": "Schema markup is structured data added to your site's code that helps search engines and AI crawlers understand your content, often unlocking rich results like featured snippets and FAQ displays." },
+      { "question": "Can AEO actually be measured?", "answer": "Yes, we track whether your content appears as a cited source in AI Overviews and answer engine responses, in addition to traditional keyword ranking reports." },
+      { "question": "Does content need to be rewritten for AEO?", "answer": "Often content needs restructuring — clearer headings, direct answers, and FAQ formatting — rather than a full rewrite, to make it easier for AI systems to extract and cite." },
+      { "question": "Is AEO only relevant for certain industries?", "answer": "No, any business whose customers ask questions in search engines or AI chat tools benefits from AEO, regardless of industry." }
+    ]
+  },
+  "cta": {
+    "title": "Ready for an SEO and AEO Agency Built for How People Search Now?",
+    "text": "Get a free audit from an SEO and AEO agency that covers both your search rankings and AI-answer visibility.",
+    "primaryCta": { "text": "Get My Free Audit", "href": "#contact", "icon": "fas fa-magnifying-glass-chart" },
+    "secondaryCta": { "text": "Talk to Our Team", "href": "#contact", "icon": "fas fa-comments" }
+  },
+  "related": {
+    "title": "Explore Our Other TechBliss Services",
+    "items": [
+      { "icon": "fas fa-bullhorn", "text": "Digital Marketing Agency", "href": "digital-marketing-agency.html" },
+      { "icon": "fas fa-funnel-dollar", "text": "Lead Generation Company", "href": "lead-generation-company.html" },
+      { "icon": "fas fa-chart-line", "text": "Performance Marketing Agency", "href": "performance-marketing-agency.html" },
+      { "icon": "fab fa-instagram", "text": "Social Media Management", "href": "social-media-management.html" },
+      { "icon": "fab fa-linkedin", "text": "LinkedIn Automation Agency", "href": "linkedin-automation-agency.html" },
+      { "icon": "fas fa-robot", "text": "AI Automation Agency", "href": "ai-automation-agency.html" }
+    ]
+  }
+}

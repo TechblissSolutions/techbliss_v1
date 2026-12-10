@@ -1,0 +1,56 @@
+{
+  "name": "AI Solution",
+  "containerId": "ai-container",
+  "image": "assets/img/products/ai-solution.jpeg",
+  "overview": "The useful AI projects are rarely the flashy ones — they're a support inbox that auto-drafts replies to the ten questions that come up every week, or a report that used to take someone half a day to compile now generated in minutes. We start by identifying which repetitive tasks in your business are actually worth automating (not every process is), then build that specific automation, chatbot, or predictive model rather than deploying generic AI tooling and hoping it finds a use.",
+  "additionalInfo": "AI implementations that stall usually do so because the underlying data was never structured for it — a chatbot trained on inconsistent or outdated information isn't going to perform well no matter how good the model is. We address data quality as part of the project, not as someone else's problem discovered after launch. We're based in East Delhi and build AI automation for businesses across Delhi NCR, Ghaziabad, and Noida.",
+  "comparisonTable": {
+    "headers": ["Automation type", "What it replaces", "Best for"],
+    "rows": [
+      ["AI Chatbot", "Repeating the same answers to common customer questions manually", "Support teams fielding high volumes of similar queries"],
+      ["Predictive Analytics", "Manual spreadsheet analysis and gut-feel forecasting", "Businesses that want data-driven demand or churn forecasting"],
+      ["Workflow Automation", "Repetitive manual data entry between systems", "Teams re-typing the same information into multiple tools"],
+      ["AI Agents", "Multi-step manual tasks like lookups and follow-ups", "Businesses with a recurring task that spans several systems"]
+    ]
+  },
+  "lastUpdated": "16 July 2026",
+  "keyBenefits": [
+    "Intelligent Automation – Automate repetitive tasks and streamline workflows",
+    "Predictive Analytics – Gain business insights through AI-powered data analysis",
+    "Enhanced Customer Experience – Implement AI chatbots and virtual assistants",
+    "Scalable AI Models – Tailored AI solutions that grow with your business"
+  ],
+  "keyFeatures": [
+    "AI-Powered Chatbots & Virtual Assistants",
+    "Machine Learning & Predictive Analytics",
+    "Natural Language Processing (NLP) & Speech Recognition",
+    "AI Integration with CRM, ERP & SaaS Solutions",
+    "24/7 AI Monitoring & Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Smart Business Automation",
+      "text": "Optimize workflows with AI-powered automation for enhanced productivity."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 AI Support",
+      "text": "Expert assistance to manage and optimize AI-driven business solutions."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can AI benefit my business?",
+      "answer": "The clearest wins are on repetitive, high-volume tasks — answering the same customer questions, compiling recurring reports — where automation frees up staff time rather than replacing judgment calls that still need a person."
+    },
+    {
+      "question": "Can AI be integrated with our existing IT infrastructure?",
+      "answer": "Yes — automation is built to plug into whatever CRM, ERP, or SaaS tools you already use, rather than requiring a parallel system nobody else touches."
+    },
+    {
+      "question": "Do you offer AI development and customization?",
+      "answer": "Yes, and we start by checking whether the underlying data is actually clean enough to train on — a chatbot or model built on inconsistent data won't perform well regardless of how it's built."
+    }
+  ]
+}

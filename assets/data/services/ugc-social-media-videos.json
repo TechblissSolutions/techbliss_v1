@@ -1,0 +1,47 @@
+{
+  "name": "UGC & Social Media Videos",
+  "containerId": "ugc-social-media-videos-container",
+  "image": "assets/img/products/ugc-social-media-videos.jpeg",
+  "overview": "This is deliberately not the polished, cinematic style of our Commercial Video or High-Production work — UGC-style content is meant to look like it came from a real customer or an authentic behind-the-scenes moment, because that rawness is exactly what makes it perform on Instagram Reels and TikTok. Overly polished ads tend to get scrolled past on these platforms; content that feels native to the feed gets watched. We produce testimonials, behind-the-scenes clips, and short-form videos with that specific aesthetic in mind.",
+  "additionalInfo": "The goal on these platforms is watch time and shares, not production value — a video shot on a phone with an authentic, relatable moment routinely outperforms an expensively produced ad in the same feed. We plan content around what actually holds attention in a fast-scrolling format, not what looks most impressive in a portfolio.",
+  "keyBenefits": [
+    "Boost Engagement – Authentic UGC increases trust and audience interaction.",
+    "Viral Potential – Create shareable content that expands brand visibility.",
+    "Optimized for Social Platforms – Videos designed for Instagram, TikTok, YouTube, and more.",
+    "Cost-Effective Content Strategy – Leverage user-generated content to reduce production costs.",
+    "Seamless Branding – Custom videos aligned with your brand identity and marketing goals."
+  ],
+  "keyFeatures": [
+    "UGC Video Editing & Enhancement",
+    "Influencer-Driven Social Media Videos",
+    "Short-Form Video Production (Reels, Shorts, TikToks)",
+    "Testimonial & Review-Based Video Creation",
+    "AI-Powered Video Optimization for Engagement"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Authentic & Engaging Content",
+      "text": "UGC-based videos build trust and drive higher audience engagement."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Platform-Specific Video Strategy",
+      "text": "Optimized videos tailored for each social media platform to maximize impact."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is UGC important for social media marketing?",
+      "answer": "It reads as more trustworthy than polished advertising, because it looks like it came from a real customer rather than a marketing department — that authenticity is exactly what performs on short-form platforms."
+    },
+    {
+      "question": "What types of social media videos do you create?",
+      "answer": "Reels, shorts, testimonials, and behind-the-scenes clips — all deliberately styled to feel native to the platform rather than like a traditional ad."
+    },
+    {
+      "question": "How can social media videos improve brand engagement?",
+      "answer": "Content that feels authentic gets watched longer and shared more than content that feels like advertising, which is the specific dynamic short-form platforms reward."
+    }
+  ]
+}

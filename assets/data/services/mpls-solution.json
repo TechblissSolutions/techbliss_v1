@@ -1,0 +1,47 @@
+{
+  "name": "MPLS (Multiprotocol Label Switching)",
+  "containerId": "mpls-container",
+  "image": "assets/img/products/mpls.jpeg",
+  "overview": "Where a leased line gives one location dedicated bandwidth, MPLS is for businesses that need multiple branch offices connected to each other privately — a retail chain, a bank with several branches, any business where locations need to share internal systems as if they were on the same network. Traffic gets prioritized by type (QoS), so a video call doesn't stutter because someone in another branch is transferring a large file at the same time.",
+  "additionalInfo": "MPLS makes the most sense once a business has enough branch locations that a mesh of individual VPN connections between them becomes unwieldy to manage — at that point, a single private network architecture is both more reliable and less operationally complex.",
+  "keyBenefits": [
+    "High-Speed & Low Latency – Ensure fast and uninterrupted connectivity.",
+    "Enhanced Security – Private network architecture for secure data transfer.",
+    "Seamless Multi-Site Connectivity – Connect branch offices with a reliable WAN.",
+    "Optimized Traffic Routing – Prioritize critical applications like VoIP and cloud services.",
+    "Scalability – Expand network infrastructure as your business grows."
+  ],
+  "keyFeatures": [
+    "Private & Secure MPLS Network Architecture",
+    "Quality of Service (QoS) for Traffic Prioritization",
+    "Seamless Multi-Branch Office Connectivity",
+    "Low-Latency & High-Speed Data Transfer",
+    "24/7 Network Monitoring & Technical Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Enterprise-Grade Networking",
+      "text": "Ensure reliable, secure, and high-speed data transfer for your business operations."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Optimized Performance",
+      "text": "Prioritize critical applications with intelligent traffic routing and QoS."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is MPLS, and how does it improve network performance?",
+      "answer": "It's a private network architecture connecting multiple business locations with traffic prioritization built in, so critical applications like VoIP get priority over less time-sensitive data transfers."
+    },
+    {
+      "question": "Is MPLS suitable for cloud and VoIP applications?",
+      "answer": "Yes — the low, consistent latency and QoS prioritization are exactly what real-time applications like VoIP and video conferencing benefit from most."
+    },
+    {
+      "question": "Can MPLS support multiple branch offices?",
+      "answer": "Yes, that's the core use case — connecting several locations into one private network is where MPLS makes more sense than managing individual point-to-point connections."
+    }
+  ]
+}

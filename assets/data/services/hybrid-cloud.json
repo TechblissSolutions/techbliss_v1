@@ -1,0 +1,46 @@
+{
+  "name": "Hybrid Cloud",
+  "containerId": "hybrid-cloud-container",
+  "image": "assets/img/products/hybrid-cloud.jpeg",
+  "overview": "Not every workload belongs in the public cloud — a legacy application that's expensive to re-platform, or a database subject to data-residency rules, often makes more sense staying on private infrastructure while newer, more elastic workloads run on GCP, Azure, or AWS. Hybrid cloud is about deciding that split deliberately: which applications actually benefit from public-cloud elasticity, which need to stay put, and how the two sides stay connected without creating a security gap between them.",
+  "additionalInfo": "The technical challenge isn't usually the connection itself — it's keeping data synchronized correctly between environments and making sure security policy doesn't quietly weaken at the boundary between private and public infrastructure. We design the split and the sync process together, rather than treating them as separate problems.",
+  "keyBenefits": [
+    "Scalability & Flexibility – Balance workloads between public and private clouds",
+    "Enhanced Security – Keep sensitive data in private clouds while leveraging public cloud capabilities",
+    "Cost Optimization – Optimize infrastructure costs with a tailored hybrid strategy",
+    "Seamless Integration – Connect on-premise systems with cloud environments"
+  ],
+  "keyFeatures": [
+    "Hybrid Cloud Infrastructure Setup & Integration",
+    "Workload Management & Cloud Optimization",
+    "Secure Data Synchronization & Compliance",
+    "Multi-Cloud Strategy & Vendor Management",
+    "24/7 Monitoring & Cloud Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Flexible Cloud Deployment",
+      "text": "Combine the best of private and public cloud environments for optimal performance."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Hybrid Cloud Support",
+      "text": "Ensure smooth operations with continuous monitoring and expert assistance."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is Hybrid Cloud, and how does it benefit businesses?",
+      "answer": "It means keeping certain workloads on private infrastructure — for compliance, cost, or technical reasons — while running others in the public cloud, so a business isn't forced into an all-or-nothing migration."
+    },
+    {
+      "question": "Can you integrate our existing infrastructure into a Hybrid Cloud model?",
+      "answer": "Yes — we assess which of your current workloads should move to public cloud versus stay on-premise, then build the connection and data synchronization between the two."
+    },
+    {
+      "question": "Do you offer ongoing support for Hybrid Cloud solutions?",
+      "answer": "Yes, with particular attention to security consistency across both environments, since a hybrid setup is only as secure as its weaker half."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Commercial & Corporate Videos",
+  "containerId": "commercial-corporate-container",
+  "image": "assets/img/products/commercial-corporate-videos.jpeg",
+  "overview": "Not every video needs to be a viral social clip or a cinematic brand film — a company profile for a sales deck, an internal training video, or client testimonial footage all serve a specific business purpose that just needs to look professional and communicate clearly. We produce that category of video with the audience and goal in mind: an investor pitch video and an onboarding training video have different pacing and tone needs, even though both fall under corporate video.",
+  "additionalInfo": "Scriptwriting and structure matter more than visual flourish for this kind of video — a training video that's disorganized wastes the viewer's time regardless of how well it's shot. We plan the content structure before filming, not as an edit-stage afterthought.",
+  "keyBenefits": [
+    "Professional Brand Image – Elevate your brand with high-quality corporate storytelling.",
+    "Engaging & Impactful – Capture audience attention with dynamic video content.",
+    "Versatile Use – Perfect for marketing, training, recruitment, and corporate presentations.",
+    "Multi-Platform Optimization – Tailored videos for websites, social media, and business presentations.",
+    "High Conversion Rates – Videos drive higher engagement and customer trust."
+  ],
+  "keyFeatures": [
+    "Corporate Branding & Promotional Videos",
+    "Product Launch & Explainer Videos",
+    "Training & Internal Communication Videos",
+    "Testimonial & Case Study Videos",
+    "Cinematic Video Production & Editing"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "High-Quality Production",
+      "text": "We deliver professionally shot and edited videos with cinematic storytelling techniques."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Custom Video Strategies",
+      "text": "Tailored video content designed to meet your specific business goals and target audience."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What types of corporate videos do you produce?",
+      "answer": "Company profiles, training and onboarding videos, testimonials, and event coverage — the structure and tone are built around who's actually watching each one."
+    },
+    {
+      "question": "Can you help with video scriptwriting and concept development?",
+      "answer": "Yes — script and structure come before filming, since a well-organized script does more for a corporate video's effectiveness than production polish alone."
+    },
+    {
+      "question": "How can commercial videos benefit my business?",
+      "answer": "A clear, well-produced video communicates faster than a written document for things like company profiles or training material, which is where this format earns its cost."
+    }
+  ]
+}

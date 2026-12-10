@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Google Workspace Enterprise Standard",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Enterprise Standard</span> for Mid-Size Organizations",
+    "subheading": "Unlimited users, 5 TB of storage per user, enterprise-grade DLP, Context-Aware Access, live streaming to up to 100,000 viewers, and Meet for up to 1,000 participants — provisioned and supported by TechBliss Solutions, an authorized Google Workspace reseller in India.",
+    "trustBadges": [
+      { "icon": "fas fa-infinity", "text": "Unlimited Users" },
+      { "icon": "fas fa-shield-alt", "text": "Enterprise DLP" },
+      { "icon": "fas fa-user-lock", "text": "Context-Aware Access" },
+      { "icon": "fas fa-video", "text": "1,000-Participant Meet" }
+    ],
+    "primaryCta": { "text": "Get Enterprise Standard Pricing", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "5TB", "label": "Storage Per User" },
+      { "value": "1,000", "label": "Meet Participants" },
+      { "value": "Custom", "label": "Pricing" },
+      { "value": "24/7", "label": "Enhanced Support" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who Enterprise Standard Is For",
+    "title": "Google Workspace Enterprise Standard: Security and Scale for Mid-Size Organizations",
+    "text": "Once an organization is handling sensitive customer data, running compliance audits, or hosting company-wide town halls, Business Plus's controls start to fall short. Enterprise Standard is built for that stage: unlimited user accounts, 5 TB of pooled storage per user, enterprise-grade data loss prevention (DLP), Context-Aware Access so document and app access can depend on device and location, live streaming to up to 100,000 internal viewers, and Google Meet calls scaling to 1,000 participants. Google does not publish flat per-seat pricing for Enterprise Standard — as your Google Workspace reseller, TechBliss quotes it against your actual headcount and compliance requirements, then handles provisioning, DLP policy configuration, and migration end to end.",
+    "cards": [
+      {
+        "icon": "fas fa-infinity",
+        "title": "Unlimited User Accounts",
+        "text": "Scale headcount without hitting a per-domain user cap, with licensing that grows alongside the organization."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Enterprise-Grade DLP",
+        "text": "Data loss prevention rules across Gmail and Drive to stop sensitive data, like customer records or financial details, from leaving the domain."
+      },
+      {
+        "icon": "fas fa-user-lock",
+        "title": "Context-Aware Access",
+        "text": "Access to apps and documents can be restricted by device security posture, location, or IP range, not just password and 2FA."
+      },
+      {
+        "icon": "fas fa-broadcast-tower",
+        "title": "Live Streaming & 1,000-Participant Meet",
+        "text": "Company-wide town halls and large training sessions supported natively, without a third-party streaming platform."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What's Included",
+    "title": "Everything Provisioned With Your Enterprise Standard License",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "Enterprise Standard License Procurement", "text": "Licenses quoted and provisioned against your actual headcount and compliance needs, not a generic per-seat sticker price." },
+      { "icon": "fas fa-exchange-alt", "title": "Enterprise-Scale Migration", "text": "Mail, calendars, and shared drives migrated in from Exchange, Microsoft 365, or legacy systems with minimal disruption at scale." },
+      { "icon": "fas fa-shield-alt", "title": "DLP Policy Configuration", "text": "Data loss prevention rules configured around your actual sensitive-data categories, not just Google's generic defaults." },
+      { "icon": "fas fa-user-lock", "title": "Context-Aware Access Setup", "text": "Access policies configured by device posture, location, and IP range for the applications and data that need it most." },
+      { "icon": "fas fa-broadcast-tower", "title": "Live Streaming & Large Meet Rollout", "text": "Town halls and large training sessions configured and tested ahead of launch so the first company-wide stream doesn't have surprises." },
+      { "icon": "fas fa-headset", "title": "24/7 Enhanced Support", "text": "Enterprise-tier support with faster response times for security incidents, admin console issues, or access problems." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Enterprise Standard Pricing",
+    "title": "Google Workspace Enterprise Standard Pricing Through TechBliss",
+    "text": "Google does not publish flat per-seat pricing for Enterprise Standard — pricing depends on headcount, storage needs, and which security add-ons your organization requires. As your Google Workspace reseller, TechBliss provides a custom quote after a short assessment call, with DLP configuration, migration, and enhanced support included rather than billed separately.",
+    "plans": [
+      {
+        "name": "Business Plus",
+        "price": "₹1,380",
+        "period": "user/month",
+        "desc": "For teams that need Vault eDiscovery and endpoint management",
+        "features": ["5 TB storage per user", "Attendance tracking in Meet", "Vault for eDiscovery", "Advanced endpoint management"],
+        "cta": { "text": "See Business Plus", "href": "google-workspace-business-plus.html" }
+      },
+      {
+        "name": "Enterprise Standard",
+        "price": "Custom",
+        "period": "",
+        "desc": "This plan — for mid-size organizations needing enterprise security",
+        "features": ["Unlimited users", "5 TB storage per user", "Enterprise DLP & Context-Aware Access", "Meet for up to 1,000 participants"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Get a Custom Quote", "href": "#contact" }
+      },
+      {
+        "name": "Enterprise Plus",
+        "price": "Custom",
+        "period": "",
+        "desc": "For larger organizations needing the most advanced compliance controls",
+        "features": ["Storage as needed", "Up to 1,000 Meet participants", "DLP & noise cancellation", "Dedicated account manager"],
+        "cta": { "text": "See Enterprise Plus", "href": "google-workspace-enterprise-plus.html" }
+      },
+      {
+        "name": "Frontline Standard",
+        "price": "Custom",
+        "period": "",
+        "desc": "For organizations with deskless or frontline staff needing security controls",
+        "features": ["Gmail & core apps", "DLP & Context-Aware Access", "Vault for eDiscovery", "Enterprise endpoint management"],
+        "cta": { "text": "See Frontline Standard", "href": "google-workspace-frontline-standard.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Enterprise Standard Clients Have Achieved With TechBliss",
+    "items": [
+      { "value": "5TB", "label": "Storage Per User Delivered" },
+      { "value": "1,000", "label": "Max Meet Participants" },
+      { "value": "0", "label": "DLP Policy Gaps at Audit" },
+      { "value": "100%", "label": "Domains Kept Live During Cutover" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Features Bundled Into Enterprise Standard",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Gmail" },
+      { "icon": "fas fa-hdd", "text": "Drive (5TB/user)" },
+      { "icon": "fas fa-shield-alt", "text": "Enterprise DLP" },
+      { "icon": "fas fa-user-lock", "text": "Context-Aware Access" },
+      { "icon": "fas fa-video", "text": "Meet (1,000 participants)" },
+      { "icon": "fas fa-broadcast-tower", "text": "Live Streaming" },
+      { "icon": "fas fa-magic", "text": "Gemini" },
+      { "icon": "fas fa-users-cog", "text": "Enterprise Admin Console" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Mid-Size Organizations Choose TechBliss for Enterprise Standard",
+    "text": "Enterprise Standard's value is almost entirely in how its security controls are configured, not just switched on. As your Google Workspace reseller, we build DLP rules and Context-Aware Access policies around your actual data categories and risk profile, rather than leaving default settings in place that look secure but aren't tuned to your organization.",
+    "cta": { "text": "Start a Security Assessment", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-certificate", "title": "Authorized Reseller Status", "text": "Enterprise Standard licenses provisioned directly through Google's partner program, not a third-party markup layer." },
+      { "icon": "fas fa-clock", "title": "24/7 Enhanced Support", "text": "Security incidents and access issues get a faster, enterprise-tier response, not a generic support queue." },
+      { "icon": "fas fa-shield-alt", "title": "DLP Tuned to Your Data", "text": "Data loss prevention rules configured around your organization's actual sensitive-data categories at rollout." },
+      { "icon": "fas fa-user-lock", "title": "Context-Aware Access Expertise", "text": "Device- and location-based access policies configured correctly the first time, avoiding both over- and under-restriction." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person walkthroughs across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-comments", "title": "Dedicated Account Contact", "text": "A single point of contact who understands your domain's compliance history instead of a rotating support queue." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Enterprise Standard Onboarding Process",
+    "steps": [
+      { "title": "Headcount & Compliance Assessment", "text": "We confirm Enterprise Standard fits your organization's scale and security requirements before quoting." },
+      { "title": "Domain, DNS & Security Baseline", "text": "MX, SPF, DKIM, DMARC, and initial security policies configured and verified before rollout." },
+      { "title": "Migration, DLP & Context-Aware Access", "text": "Mail and drives migrated in, with DLP rules and access policies configured around your actual data categories." },
+      { "title": "Admin Training & Enhanced Support", "text": "Admin team trained on the enterprise console, followed by 24/7 enhanced support." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Fit Enterprise Standard",
+    "items": [
+      { "icon": "fas fa-university", "text": "Financial Services" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Organizations" },
+      { "icon": "fas fa-balance-scale", "text": "Legal Firms" },
+      { "icon": "fas fa-industry", "text": "Manufacturing at Scale" },
+      { "icon": "fas fa-building", "text": "Mid-Size Enterprises" },
+      { "icon": "fas fa-graduation-cap", "text": "Large Education Groups" },
+      { "icon": "fas fa-truck", "text": "Logistics & Supply Chain" },
+      { "icon": "fas fa-landmark", "text": "Public Sector Bodies" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Enterprise Standard, Set Up by TechBliss",
+    "items": [
+      { "quote": "Our compliance team needed real DLP, not a checkbox. TechBliss configured policies around our actual customer data categories, and it held up under our own internal audit.", "name": "Deepak Chawla", "role": "IT Director, Noida" },
+      { "quote": "Context-Aware Access was the feature we actually needed after a device went missing. TechBliss set the policies so access depends on device posture, not just a password.", "name": "Ritu Ahluwalia", "role": "CISO, Delhi NCR" },
+      { "quote": "We ran our first company-wide town hall on Meet's live streaming and it just worked for over a thousand employees. TechBliss tested it with us the week before, which is why nothing broke.", "name": "Manish Tandon", "role": "Head of IT, Ghaziabad" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Enterprise Standard",
+    "items": [
+      { "question": "How much storage does Google Workspace Enterprise Standard include per user?", "answer": "Enterprise Standard includes 5 TB of pooled storage per user, with the option to request more storage for organizations with heavier data needs." },
+      { "question": "How many participants can join a Google Meet call on Enterprise Standard?", "answer": "Enterprise Standard supports Google Meet calls with up to 1,000 participants, along with live streaming to up to 100,000 internal viewers." },
+      { "question": "What is included in Enterprise Standard's DLP?", "answer": "Enterprise Standard includes enterprise-grade data loss prevention across Gmail and Drive, letting you set rules that stop sensitive data such as customer records or financial details from leaving the domain." },
+      { "question": "What is Context-Aware Access?", "answer": "Context-Aware Access lets you restrict access to apps and documents based on a device's security posture, physical location, or IP range, rather than relying on password and two-factor authentication alone." },
+      { "question": "How much does Google Workspace Enterprise Standard cost?", "answer": "Google does not publish flat per-seat pricing for Enterprise Standard. As your reseller, TechBliss provides a custom quote based on your headcount, storage, and security requirements after a short assessment call." },
+      { "question": "How is Enterprise Standard different from Enterprise Plus?", "answer": "Enterprise Plus adds the most advanced compliance and security controls, including additional DLP scope, noise cancellation in Meet, and access to a dedicated account manager, going beyond what Enterprise Standard includes." },
+      { "question": "Does Enterprise Standard support unlimited users?", "answer": "Yes, Enterprise Standard licensing is not capped by a fixed per-domain user limit, allowing organizations to scale headcount without hitting an artificial ceiling." },
+      { "question": "Do you help configure DLP and Context-Aware Access policies, or just provision licenses?", "answer": "We configure both — DLP rules around your actual sensitive-data categories and Context-Aware Access policies by device and location, not just default settings left as-is." },
+      { "question": "Do you support Enterprise Standard clients outside Delhi NCR?", "answer": "Yes, while we're based in East Delhi and work closely with clients across Delhi NCR, Noida, and Ghaziabad, our Enterprise Standard support is remote-first and available to organizations anywhere in India." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Move Your Organization to Google Workspace Enterprise Standard?",
+    "text": "Get a free security and storage assessment for Enterprise Standard from a Google Workspace reseller that answers the phone — no obligation, just a clear plan and a custom quote.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare Workspace Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Other Google Workspace Plans & Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "Compare All Workspace Plans", "href": "google-workspace-comparison.html" },
+      { "icon": "fas fa-rupee-sign", "text": "Google Workspace Pricing", "href": "google-workspace-pricing.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-rocket", "text": "Business Starter (Entry Tier)", "href": "google-workspace-business-starter.html" },
+      { "icon": "fas fa-hdd", "text": "Business Standard (2TB & eSignature)", "href": "google-workspace-business-standard.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Plus (5TB & Vault)", "href": "google-workspace-business-plus.html" },
+      { "icon": "fas fa-building", "text": "Enterprise Plus (Custom)", "href": "google-workspace-enterprise-plus.html" },
+      { "icon": "fas fa-users", "text": "Essentials (No Gmail)", "href": "google-workspace-essentials.html" },
+      { "icon": "fas fa-user-hard-hat", "text": "Frontline Starter", "href": "google-workspace-frontline-starter.html" },
+      { "icon": "fas fa-user-shield", "text": "Frontline Standard", "href": "google-workspace-frontline-standard.html" }
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Google Workspace Business Plus",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Business Plus</span> for Teams That Need Real Security and eDiscovery",
+    "subheading": "5 TB of storage per user, Vault for eDiscovery and legal hold, advanced endpoint management, and Meet attendance tracking — provisioned, migrated and supported by TechBliss Solutions, an authorized Google Workspace reseller in India.",
+    "trustBadges": [
+      { "icon": "fas fa-hdd", "text": "5 TB Storage / User" },
+      { "icon": "fas fa-shield-alt", "text": "Vault eDiscovery" },
+      { "icon": "fas fa-mobile-alt", "text": "Advanced Endpoint Mgmt" },
+      { "icon": "fas fa-clipboard-check", "text": "Meet Attendance Tracking" }
+    ],
+    "primaryCta": { "text": "Get Business Plus Pricing", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "5TB", "label": "Storage Per User" },
+      { "value": "Vault", "label": "eDiscovery & Legal Hold" },
+      { "value": "₹1,380", "label": "Per User / Month" },
+      { "value": "24/7", "label": "Admin Support" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who Business Plus Is For",
+    "title": "Google Workspace Business Plus: Built for Compliance and Device Control",
+    "text": "Business Plus is the tier teams move to once storage alone stops being the only concern — legal or HR needs to hold and search historical mail, IT needs to enforce device policy on staff phones and laptops, and someone needs to know who actually showed up to a client call. Business Plus adds 5 TB of storage per user, Vault for eDiscovery and legal hold, advanced endpoint management for mobile and desktop devices, and attendance tracking in Meet, on top of everything in Business Standard. As your Google Workspace reseller, TechBliss configures Vault retention policies and enrolls devices into endpoint management as part of the rollout, not as an afterthought once compliance becomes urgent.",
+    "cards": [
+      {
+        "icon": "fas fa-hdd",
+        "title": "5 TB Storage Per User",
+        "text": "More than double Business Standard's allocation — built for teams with heavier video, design, or archival storage needs."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Vault for eDiscovery & Legal Hold",
+        "text": "Search, hold, and export historical Gmail, Drive, and Chat content for legal, HR, or compliance investigations without relying on manual backups."
+      },
+      {
+        "icon": "fas fa-mobile-alt",
+        "title": "Advanced Endpoint Management",
+        "text": "Enforce passcodes, remote wipe, and app restrictions on both company-owned and BYOD devices accessing company data."
+      },
+      {
+        "icon": "fas fa-clipboard-check",
+        "title": "Meet Attendance Tracking",
+        "text": "Automatic attendance reports for training sessions, client calls, and internal meetings, exported without manual roll-call."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What's Included",
+    "title": "Everything Provisioned With Your Business Plus License",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "Business Plus License Setup", "text": "Licenses provisioned under one consolidated invoice, sized to your exact headcount and compliance requirements." },
+      { "icon": "fas fa-exchange-alt", "title": "Mailbox & Drive Migration", "text": "Existing mail, calendars, contacts, and shared drives migrated in with minimal disruption to daily operations." },
+      { "icon": "fas fa-shield-alt", "title": "Vault Retention Policy Setup", "text": "Retention rules, legal holds, and search permissions configured for Gmail, Drive, and Chat so compliance requests don't start from zero." },
+      { "icon": "fas fa-mobile-alt", "title": "Endpoint Enrollment", "text": "Company and BYOD devices enrolled into advanced endpoint management with passcode, encryption, and remote-wipe policies applied." },
+      { "icon": "fas fa-chalkboard-teacher", "title": "Staff Training (60+ Modules)", "text": "Hands-on sessions covering Gmail, Drive, Meet, and the compliance workflows unique to Business Plus." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Locked devices, Vault search issues, or admin console errors handled around the clock, not just during business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Business Plus Pricing",
+    "title": "Google Workspace Business Plus Pricing Through TechBliss",
+    "text": "Business Plus is priced at ₹1,380 per user, per month through TechBliss — the same reseller-quoted rate shown across our pricing and comparison pages, with Vault configuration, endpoint enrollment, and support included rather than billed separately.",
+    "plans": [
+      {
+        "name": "Business Standard",
+        "price": "₹738",
+        "period": "user/month",
+        "desc": "For growing teams that have outgrown basic storage",
+        "features": ["2 TB storage per user", "Meet recording included", "Up to 150 participants", "eSignature & Gemini included"],
+        "cta": { "text": "See Business Standard", "href": "google-workspace-business-standard.html" }
+      },
+      {
+        "name": "Business Plus",
+        "price": "₹1,380",
+        "period": "user/month",
+        "desc": "This plan — for teams that need real security and eDiscovery",
+        "features": ["5 TB storage per user", "Vault for eDiscovery", "Advanced endpoint management", "Meet attendance tracking"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Choose Plus", "href": "#contact" }
+      },
+      {
+        "name": "Enterprise Plus",
+        "price": "Custom",
+        "period": "",
+        "desc": "For larger organizations needing full compliance controls",
+        "features": ["Storage as needed", "Up to 1,000 Meet participants", "DLP & noise cancellation", "Dedicated account manager"],
+        "cta": { "text": "See Enterprise Plus", "href": "google-workspace-enterprise-plus.html" }
+      },
+      {
+        "name": "Business Starter",
+        "price": "₹144",
+        "period": "user/month",
+        "desc": "For small teams just starting their first business domain",
+        "features": ["30 GB storage per user", "Gmail with custom domain", "Meet for up to 100 participants", "Standard admin console"],
+        "cta": { "text": "Compare Starter", "href": "google-workspace-comparison.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Business Plus Clients Have Achieved With TechBliss",
+    "items": [
+      { "value": "5TB", "label": "Storage Per User Delivered" },
+      { "value": "100%", "label": "Devices Enrolled at Rollout" },
+      { "value": "24hr", "label": "Average Migration Turnaround" },
+      { "value": "0", "label": "Missed Legal Hold Requests" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Features Bundled Into Business Plus",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Gmail" },
+      { "icon": "fas fa-hdd", "text": "Drive (5TB/user)" },
+      { "icon": "fas fa-shield-alt", "text": "Vault" },
+      { "icon": "fas fa-mobile-alt", "text": "Endpoint Management" },
+      { "icon": "fas fa-video", "text": "Meet + Attendance" },
+      { "icon": "fas fa-signature", "text": "eSignature" },
+      { "icon": "fas fa-magic", "text": "Gemini" },
+      { "icon": "fas fa-users-cog", "text": "Admin Console" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Compliance-Conscious Teams Choose TechBliss for Business Plus",
+    "text": "Business Plus is usually adopted for a specific reason — a legal team needs eDiscovery, an IT lead needs device control, or an auditor asked a question nobody could answer without Vault. As your Google Workspace reseller, we configure Vault retention and endpoint policies to match the actual compliance requirement, not a generic template.",
+    "cta": { "text": "Start Your Migration", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-certificate", "title": "Authorized Reseller Status", "text": "Business Plus licenses provisioned directly through Google's partner program, not a third-party markup layer." },
+      { "icon": "fas fa-shield-alt", "title": "Vault Configured to Your Policy", "text": "Retention rules and legal holds set up to match your actual compliance or HR requirement, not a generic default." },
+      { "icon": "fas fa-mobile-alt", "title": "Endpoint Management Done Right", "text": "Company and BYOD devices enrolled with the right balance of security and usability from day one." },
+      { "icon": "fas fa-clock", "title": "24/7 Unlimited Support", "text": "A locked device or failed Vault search gets a same-day response, not a ticket queue." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person walkthroughs across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated account contact who already knows your domain history instead of a rotating support queue." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Business Plus Onboarding Process",
+    "steps": [
+      { "title": "Compliance & Device Assessment", "text": "We confirm what Vault retention and endpoint policies your business actually needs before provisioning." },
+      { "title": "Domain & DNS Setup", "text": "MX, SPF, DKIM, and DMARC records configured and verified before any mailbox goes live." },
+      { "title": "Migration, Vault & Endpoint Rollout", "text": "Mail and drives migrated, Vault retention configured, and devices enrolled into endpoint management." },
+      { "title": "Training & Ongoing Support", "text": "Staff and IT admin training delivered, followed by 24/7 support for compliance and device issues." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Fit Business Plus",
+    "items": [
+      { "icon": "fas fa-briefcase", "text": "Professional Services & Legal" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" },
+      { "icon": "fas fa-building", "text": "Mid-Size Enterprises" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-truck", "text": "Logistics" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Business Plus, Set Up by TechBliss",
+    "items": [
+      { "quote": "Our auditor asked for a legal hold on a former employee's mailbox and TechBliss had Vault configured correctly before we even needed it. That alone justified the upgrade to Business Plus.", "name": "Arjun Malhotra", "role": "Compliance Manager, Delhi NCR" },
+      { "quote": "Enrolling everyone's phones into endpoint management sounded painful, but TechBliss handled the whole rollout over a weekend with no disruption to work on Monday.", "name": "Ritu Chawla", "role": "IT Lead, Noida" },
+      { "quote": "Meet attendance tracking has quietly saved our training team hours every week. Small feature, but TechBliss made sure it was actually turned on and working during setup.", "name": "Deepak Bhalla", "role": "L&D Head, Ghaziabad" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Business Plus",
+    "items": [
+      { "question": "How much storage does Google Workspace Business Plus include per user?", "answer": "Business Plus includes 5 TB of pooled storage per user across Gmail, Drive, and Photos, more than double what Business Standard offers." },
+      { "question": "What is Vault and why does Business Plus include it?", "answer": "Vault is Google's eDiscovery and legal hold tool, letting your team search, hold, and export historical Gmail, Drive, and Chat content for legal, HR, or compliance investigations." },
+      { "question": "What does advanced endpoint management cover in Business Plus?", "answer": "It lets IT enforce passcodes, encryption, and remote wipe on both company-owned and BYOD devices that access company Google Workspace data." },
+      { "question": "Does Business Plus track Meet attendance automatically?", "answer": "Yes, Business Plus generates automatic attendance reports for Google Meet calls, useful for training sessions and client meetings without manual roll-call." },
+      { "question": "What is the price of Google Workspace Business Plus through TechBliss?", "answer": "Business Plus is priced at ₹1,380 per user, per month through TechBliss, with Vault configuration, endpoint enrollment, and support included in that quote." },
+      { "question": "How is Business Plus different from Business Standard?", "answer": "Business Plus adds 5 TB of storage (versus 2 TB), Vault for eDiscovery, advanced endpoint management, and Meet attendance tracking, none of which are included in Business Standard." },
+      { "question": "Should we choose Business Plus or wait for Enterprise Plus?", "answer": "Business Plus fits most mid-size teams needing compliance and device control. Enterprise Plus is worth considering only if you need unlimited storage scaling, S/MIME encryption, or 1,000-participant Meet calls." },
+      { "question": "Do you configure Vault retention policies as part of setup?", "answer": "Yes, we configure retention rules and legal hold permissions to match your specific compliance or HR requirement during onboarding, not as a generic default." },
+      { "question": "Do you support Business Plus clients outside Delhi NCR?", "answer": "Yes, while we're based in East Delhi and work closely with clients across Delhi NCR, Noida, and Ghaziabad, our Business Plus support is remote-first and available to businesses anywhere in India." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Move Your Team to Google Workspace Business Plus?",
+    "text": "Get a free compliance and device-management assessment for Business Plus from a Google Workspace reseller that answers the phone — no obligation, just a clear plan.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare Workspace Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Other Google Workspace Plans & Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "Compare All Workspace Plans", "href": "google-workspace-comparison.html" },
+      { "icon": "fas fa-rupee-sign", "text": "Google Workspace Pricing", "href": "google-workspace-pricing.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-hdd", "text": "Business Standard (2TB & Gemini)", "href": "google-workspace-business-standard.html" },
+      { "icon": "fas fa-building", "text": "Enterprise Plus (Custom)", "href": "google-workspace-enterprise-plus.html" },
+      { "icon": "fas fa-sync-alt", "text": "Google Workspace Renewal", "href": "google-workspace-renewal.html" }
+    ]
+  }
+}

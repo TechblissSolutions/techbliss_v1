@@ -1,0 +1,46 @@
+{
+  "name": "e-Commerce Solution",
+  "containerId": "ecommerce-container",
+  "image": "assets/img/products/ecommerce-solution.jpeg",
+  "overview": "Most lost sales in e-commerce don't happen because of the product — they happen at checkout, when a shopper hits an extra form field, a payment method they don't use, or a shipping cost that only appears at the last step. We build stores (on Shopify, WooCommerce, or a custom platform, depending on what actually fits the catalog size and budget) with checkout friction treated as the priority it is, alongside clean product pages and inventory that stays accurate instead of overselling out-of-stock items.",
+  "additionalInfo": "Platform choice matters more than most businesses realize upfront — Shopify suits a straightforward catalog that needs to launch fast, while a custom build makes sense once the business has requirements a template genuinely can't accommodate. We recommend based on the actual catalog and growth plans, not a one-size answer.",
+  "keyBenefits": [
+    "Custom e-Commerce Platforms – Tailored solutions for B2B & B2C businesses",
+    "Secure Payment Integration – Multiple gateways with encryption & fraud protection",
+    "SEO & Marketing Optimization – Improve online visibility and sales",
+    "Mobile-Responsive Design – Seamless shopping experience across devices"
+  ],
+  "keyFeatures": [
+    "Custom e-Commerce Website & App Development",
+    "Shopping Cart & Checkout Optimization",
+    "Payment Gateway & Logistics Integration",
+    "Inventory & Order Management System",
+    "24/7 e-Commerce Support & Maintenance"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Scalable & Secure Platforms",
+      "text": "Build a fast, reliable, and scalable e-Commerce store with advanced security."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Technical Assistance",
+      "text": "Ensure uninterrupted business operations with round-the-clock support."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What platforms do you use for e-Commerce development?",
+      "answer": "Shopify, WooCommerce, or a custom build — the choice depends on catalog size, budget, and whether your requirements fit a standard platform or need something built specifically."
+    },
+    {
+      "question": "Can you integrate multiple payment gateways?",
+      "answer": "Yes — PayPal, Stripe, Razorpay, UPI, and others, chosen based on which payment methods your actual customers prefer to use."
+    },
+    {
+      "question": "Do you provide SEO and digital marketing for e-Commerce sites?",
+      "answer": "Yes, product page SEO and structured data are handled as part of the build, since search traffic tends to convert better for e-commerce than most paid channels."
+    }
+  ]
+}

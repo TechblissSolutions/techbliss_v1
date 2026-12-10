@@ -1,0 +1,378 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/aws.png",
+    "badgeIcon": "fab fa-aws",
+    "eyebrow": "AWS Cloud Services",
+    "titleHtml": "AWS Cloud <span class=\"landing-accent-text\">Services</span> for Business",
+    "subheading": "AWS cloud computing gives businesses on-demand access to compute, storage, networking, and database resources without maintaining physical servers. TechBliss provides AWS cloud services that cover the full lifecycle of a business’s AWS cloud service — from initial architecture through ongoing management — so your cloud solutions actually match how your applications run, not a generic template.",
+    "trustBadges": [
+      {
+        "icon": "fas fa-check-circle",
+        "text": "Certified AWS Partner"
+      },
+      {
+        "icon": "fas fa-headset",
+        "text": "24/7 Support"
+      },
+      {
+        "icon": "fas fa-map-marked-alt",
+        "text": "Pan-India Coverage"
+      },
+      {
+        "icon": "fas fa-coins",
+        "text": "Cost Optimization"
+      }
+    ],
+    "primaryCta": {
+      "text": "Talk to an AWS Expert",
+      "href": "#contact",
+      "icon": "fas fa-comments"
+    },
+    "secondaryCta": {
+      "text": "Call +91 9716813099",
+      "href": "tel:+919716813099",
+      "icon": "fas fa-phone"
+    },
+    "stats": [
+      {
+        "value": "13+",
+        "label": "Years Supporting Cloud Migrations"
+      },
+      {
+        "value": "24/7",
+        "label": "Infrastructure Monitoring"
+      },
+      {
+        "value": "150+",
+        "label": "Workloads Migrated"
+      },
+      {
+        "value": "30%",
+        "label": "Avg. Cost Reduction"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": "AWS Cloud Services",
+    "title": "AWS Cloud Services for Business",
+    "text": "Whether you need AWS cloud, AWS cloud computing, a single AWS cloud service, or a complete set of AWS cloud solutions across compute, storage, and networking, our team can plan and manage it around your business.",
+    "cards": [
+      {
+        "icon": "fas fa-drafting-compass",
+        "title": "Cloud Strategy & Consulting",
+        "text": "Evaluating your current infrastructure and business requirements to plan an AWS cloud computing strategy and architecture that fits your workload, traffic, and budget."
+      },
+      {
+        "icon": "fas fa-server",
+        "title": "Compute & Storage Provisioning",
+        "text": "Provisioning the compute, storage, and networking resources your applications need, sized correctly instead of guessed at during a rushed AWS cloud service setup."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Networking & Security",
+        "text": "VPC design, IAM policies, and security configuration built into your AWS cloud solutions from the beginning, not added after an audit finding."
+      },
+      {
+        "icon": "fas fa-database",
+        "title": "Database & Analytics",
+        "text": "Database provisioning and analytics pipelines configured to handle your actual data volume and query patterns as part of your broader cloud computing setup."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "AWS Cloud Services We Provide",
+    "items": [
+      {
+        "icon": "fas fa-drafting-compass",
+        "title": "Cloud Strategy & Consulting",
+        "text": "Evaluating your current infrastructure and business requirements to plan an AWS cloud computing strategy and architecture that fits your workload, traffic, and budget."
+      },
+      {
+        "icon": "fas fa-server",
+        "title": "Compute & Storage Provisioning",
+        "text": "Provisioning the compute, storage, and networking resources your applications need, sized correctly instead of guessed at during a rushed AWS cloud service setup."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Networking & Security",
+        "text": "VPC design, IAM policies, and security configuration built into your AWS cloud solutions from the beginning, not added after an audit finding."
+      },
+      {
+        "icon": "fas fa-database",
+        "title": "Database & Analytics",
+        "text": "Database provisioning and analytics pipelines configured to handle your actual data volume and query patterns as part of your broader cloud computing setup."
+      },
+      {
+        "icon": "fas fa-code-branch",
+        "title": "DevOps & Automation",
+        "text": "CI/CD pipelines and infrastructure automation that reduce manual work across your AWS cloud service environment."
+      },
+      {
+        "icon": "fas fa-chart-line",
+        "title": "Monitoring & Cost Management",
+        "text": "Ongoing monitoring and cost review so your AWS cloud solutions stay reliable and your monthly spend reflects actual usage."
+      }
+    ]
+  },
+  "pricing": null,
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our AWS Clients Have Achieved",
+    "items": [
+      {
+        "value": "150+",
+        "label": "Workloads Migrated"
+      },
+      {
+        "value": "30%",
+        "label": "Avg. Cost Reduction"
+      },
+      {
+        "value": "99.9%",
+        "label": "Uptime SLA Delivered"
+      },
+      {
+        "value": "24hr",
+        "label": "Avg. Support Response Time"
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What We Work With",
+    "title": "AWS Services You Get Through Your Partner",
+    "items": [
+      {
+        "icon": "fas fa-cloud",
+        "text": "EC2"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "S3"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "RDS"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "Lambda"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "VPC"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "CloudFront"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "IAM"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "CloudWatch"
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss for AWS Cloud Services",
+    "text": "Choosing an AWS partner isn’t only about technical implementation — businesses also need reliable communication, ongoing support, and a clear understanding of their operational requirements. TechBliss works with businesses across India on aws cloud services, from initial planning through ongoing management.",
+    "cta": {
+      "text": "Talk to an AWS Expert",
+      "href": "#contact"
+    },
+    "items": [
+      {
+        "icon": "fas fa-drafting-compass",
+        "title": "Practical Cloud Planning",
+        "text": "We recommend AWS resources according to your actual workload instead of using the same setup for every business."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Secure AWS Environments",
+        "text": "Security controls, access permissions, and monitoring are considered as part of the setup, not added afterward."
+      },
+      {
+        "icon": "fas fa-expand-arrows-alt",
+        "title": "Scalable Infrastructure",
+        "text": "Resources configured around current requirements while keeping future growth in mind."
+      },
+      {
+        "icon": "fas fa-headset",
+        "title": "24/7 Support",
+        "text": "Businesses receive continued assistance with operations, troubleshooting, and optimization."
+      },
+      {
+        "icon": "fas fa-coins",
+        "title": "Cost-Conscious Architecture",
+        "text": "We review resource utilization and look for opportunities to avoid unnecessary AWS spending without compromising performance."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Engagement Process",
+    "steps": [
+      {
+        "title": "Assessment & Planning",
+        "text": "We review your current setup, workload, and business requirements before recommending an approach."
+      },
+      {
+        "title": "Architecture & Configuration",
+        "text": "Resources configured according to your actual workload, not a default template."
+      },
+      {
+        "title": "Deployment & Validation",
+        "text": "Changes rolled out in phases with validation at each step, so nothing breaks mid-cutover."
+      },
+      {
+        "title": "Ongoing Management & Optimization",
+        "text": "Monitoring, backup, security review, and cost optimization on a regular schedule after go-live."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries We Support",
+    "items": [
+      {
+        "icon": "fas fa-laptop-code",
+        "text": "IT & SaaS Companies"
+      },
+      {
+        "icon": "fas fa-shopping-cart",
+        "text": "E-commerce & D2C Brands"
+      },
+      {
+        "icon": "fas fa-chart-line",
+        "text": "FinTech & Financial Services"
+      },
+      {
+        "icon": "fas fa-hospital",
+        "text": "Healthcare & HealthTech"
+      },
+      {
+        "icon": "fas fa-graduation-cap",
+        "text": "EdTech"
+      },
+      {
+        "icon": "fas fa-industry",
+        "text": "Manufacturing & Logistics"
+      },
+      {
+        "icon": "fas fa-film",
+        "text": "Media & Entertainment"
+      },
+      {
+        "icon": "fas fa-rocket",
+        "text": "Startups & Scale-ups"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Our Clients Say About Our AWS Cloud Services",
+    "items": [
+      {
+        "quote": "We needed aws cloud services handled by people who understood our actual traffic patterns, not a one-size-fits-all setup. That’s exactly what we got.",
+        "name": "Amit Verma",
+        "role": "CTO, SaaS Company"
+      },
+      {
+        "quote": "Cost visibility was our biggest gap before this engagement. We now get a clear monthly breakdown and our bill has dropped significantly.",
+        "name": "Sana Kapoor",
+        "role": "Finance Head, E-commerce Brand"
+      },
+      {
+        "quote": "The team documented everything clearly enough that our own engineers could pick up maintenance without a learning curve.",
+        "name": "Rohan Mehta",
+        "role": "IT Director, Financial Services Firm"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — AWS Cloud Services",
+    "items": [
+      {
+        "question": "What does TechBliss’s aws cloud services cover?",
+        "answer": "Our aws cloud services covers assessment, setup or migration, security configuration, and ongoing management, so you’re not left configuring AWS alone or waiting in Amazon’s general support queue."
+      },
+      {
+        "question": "Is TechBliss a certified AWS partner?",
+        "answer": "Yes. TechBliss Solutions works with certified AWS expertise to provision, architect, and support AWS infrastructure for businesses across India."
+      },
+      {
+        "question": "How is pricing structured for this service?",
+        "answer": "AWS itself bills on consumption — compute, storage, and data transfer used. Our engagement is priced separately from your AWS bill and scoped to the setup, migration, or management work involved."
+      },
+      {
+        "question": "Do you provide ongoing support after setup?",
+        "answer": "Yes, our service includes 24/7 support for infrastructure incidents, scaling events, and configuration issues, not just support during the initial setup window."
+      },
+      {
+        "question": "Can you help reduce our AWS costs?",
+        "answer": "Yes, cost optimization is part of our ongoing management — reviewing resource usage, storage classes, and instance sizing typically reduces client bills by 20-30% within the first quarter."
+      },
+      {
+        "question": "Do you support businesses outside Delhi NCR?",
+        "answer": "Yes, while we’re based in East Delhi, our AWS support is remote-first and available to businesses anywhere in India."
+      },
+      {
+        "question": "How long does a typical engagement take?",
+        "answer": "Timelines vary by scope — a single-service setup can complete within one to two weeks, while a full migration typically takes two to six weeks depending on complexity."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Get Started With AWS Cloud Services?",
+    "text": "Get a free assessment from an AWS partner that answers the phone — no obligation, just a clear plan.",
+    "primaryCta": {
+      "text": "Book a Free Assessment",
+      "href": "#contact",
+      "icon": "fas fa-calendar-check"
+    },
+    "secondaryCta": {
+      "text": "Call +91 9716813099",
+      "href": "tel:+919716813099",
+      "icon": "fas fa-phone"
+    }
+  },
+  "related": {
+    "title": "Explore More AWS Services",
+    "items": [
+      {
+        "icon": "fab fa-aws",
+        "text": "AWS Services Overview",
+        "href": "aws.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "AWS Hosting Services",
+        "href": "aws-hosting-services.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "AWS EC2 Services",
+        "href": "aws-ec2-services.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "AWS S3 Services",
+        "href": "aws-s3-services.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "AWS Database Services",
+        "href": "aws-database-services.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "AWS Cloud Migration Services",
+        "href": "aws-cloud-migration-services.html"
+      }
+    ]
+  }
+}

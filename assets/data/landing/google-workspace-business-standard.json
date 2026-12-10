@@ -1,0 +1,205 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Google Workspace Business Standard",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Business Standard</span> for Teams That Outgrew Basic Storage",
+    "subheading": "2 TB of storage per user, recorded Google Meet calls for up to 150 participants, built-in eSignature, and Gemini in Gmail, Docs, Meet, Sheets and Slides — provisioned, migrated and supported by TechBliss Solutions, an authorized Google Workspace reseller in India.",
+    "trustBadges": [
+      { "icon": "fas fa-hdd", "text": "2 TB Storage / User" },
+      { "icon": "fas fa-video", "text": "150-Participant Meet" },
+      { "icon": "fas fa-signature", "text": "eSignature Included" },
+      { "icon": "fas fa-magic", "text": "Gemini Built In" }
+    ],
+    "primaryCta": { "text": "Get Business Standard Pricing", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "2TB", "label": "Storage Per User" },
+      { "value": "150", "label": "Meet Participants" },
+      { "value": "₹738", "label": "Per User / Month" },
+      { "value": "24/7", "label": "Admin Support" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who Business Standard Is For",
+    "title": "Google Workspace Business Standard: The Plan Most Growing Teams Land On",
+    "text": "Business Starter's 30 GB per user runs out fast once a team is sharing design files, recorded client calls, and a growing shared drive. Business Standard is Google's answer to that — 2 TB of storage per user, Meet recording so nobody has to take notes during a call, meetings that scale to 150 participants, and Gemini built directly into Gmail, Docs, Sheets, Slides and Meet rather than sold as a separate add-on. As your Google Workspace reseller, TechBliss provisions Business Standard licenses, migrates your existing mailboxes and shared drives into it, and configures shared drive governance so file sprawl doesn't creep back in within six months.",
+    "cards": [
+      {
+        "icon": "fas fa-hdd",
+        "title": "2 TB Storage Per User",
+        "text": "Enough headroom for recorded meetings, design assets, and shared drives without the storage-limit warnings Business Starter teams eventually hit."
+      },
+      {
+        "icon": "fas fa-video",
+        "title": "Meet Recording & 150 Participants",
+        "text": "Record client calls and internal training sessions directly to Drive, and host meetings up to 150 participants without upgrading further."
+      },
+      {
+        "icon": "fas fa-signature",
+        "title": "Built-In eSignature",
+        "text": "Send and sign contracts, NDAs, and vendor agreements directly from Docs and Drive — no separate DocuSign subscription required."
+      },
+      {
+        "icon": "fas fa-magic",
+        "title": "Gemini Across Core Apps",
+        "text": "AI drafting in Gmail, summarization in Docs, meeting notes in Meet, and formula help in Sheets and Slides, bundled into the license."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What's Included",
+    "title": "Everything Provisioned With Your Business Standard License",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "Business Standard License Setup", "text": "Licenses provisioned under one consolidated invoice, sized to your exact headcount, with no over-provisioning of unused seats." },
+      { "icon": "fas fa-exchange-alt", "title": "Mailbox & Shared Drive Migration", "text": "Existing mail, calendars, contacts, and shared drives migrated in from Outlook, Zoho, or on-premise Exchange with minimal disruption." },
+      { "icon": "fas fa-folder-tree", "title": "Shared Drive Governance", "text": "Folder structures, access permissions, and sharing policies configured so 2 TB of headroom doesn't turn into unmanaged file sprawl." },
+      { "icon": "fas fa-signature", "title": "eSignature Rollout", "text": "Templates and approval workflows set up in Docs and Drive so contracts and NDAs get signed without a separate e-signature tool." },
+      { "icon": "fas fa-magic", "title": "Gemini Onboarding", "text": "Staff trained on using Gemini inside Gmail, Docs, Sheets, Slides and Meet so the AI features get adopted, not ignored." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Locked accounts, storage alerts, or admin console errors handled around the clock, not just during business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Business Standard Pricing",
+    "title": "Google Workspace Business Standard Pricing Through TechBliss",
+    "text": "Business Standard is priced at ₹738 per user, per month through TechBliss — the same reseller-quoted rate shown across our pricing and comparison pages, with migration, shared drive setup, and support included rather than billed separately.",
+    "plans": [
+      {
+        "name": "Business Starter",
+        "price": "₹144",
+        "period": "user/month",
+        "desc": "For small teams just starting their first business domain",
+        "features": ["30 GB storage per user", "Gmail with custom domain", "Meet for up to 100 participants", "Standard admin console"],
+        "cta": { "text": "Compare Starter", "href": "google-workspace-comparison.html" }
+      },
+      {
+        "name": "Business Standard",
+        "price": "₹738",
+        "period": "user/month",
+        "desc": "This plan — for growing teams that have outgrown basic storage",
+        "features": ["2 TB storage per user", "Meet recording included", "Up to 150 participants", "eSignature & Gemini included"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Choose Standard", "href": "#contact" }
+      },
+      {
+        "name": "Business Plus",
+        "price": "₹1,380",
+        "period": "user/month",
+        "desc": "For teams that need Vault eDiscovery and endpoint management",
+        "features": ["5 TB storage per user", "Attendance tracking in Meet", "Vault for eDiscovery", "Advanced endpoint management"],
+        "cta": { "text": "See Business Plus", "href": "google-workspace-business-plus.html" }
+      },
+      {
+        "name": "Enterprise Plus",
+        "price": "Custom",
+        "period": "",
+        "desc": "For larger organizations needing advanced compliance controls",
+        "features": ["Storage as needed", "Up to 1,000 Meet participants", "DLP & noise cancellation", "Dedicated account manager"],
+        "cta": { "text": "See Enterprise Plus", "href": "google-workspace-enterprise-plus.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Business Standard Clients Have Achieved With TechBliss",
+    "items": [
+      { "value": "2TB", "label": "Storage Per User Delivered" },
+      { "value": "150", "label": "Max Meet Participants" },
+      { "value": "24hr", "label": "Average Migration Turnaround" },
+      { "value": "100%", "label": "Domains Kept Live During Cutover" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Features Bundled Into Business Standard",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Gmail" },
+      { "icon": "fas fa-hdd", "text": "Drive (2TB/user)" },
+      { "icon": "fas fa-file-alt", "text": "Docs" },
+      { "icon": "fas fa-table", "text": "Sheets" },
+      { "icon": "fas fa-video", "text": "Meet Recording" },
+      { "icon": "fas fa-signature", "text": "eSignature" },
+      { "icon": "fas fa-magic", "text": "Gemini" },
+      { "icon": "fas fa-users-cog", "text": "Admin Console" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Teams Choose TechBliss for Business Standard Rollouts",
+    "text": "Business Standard is the plan most of our clients settle on once Business Starter's 30 GB limit starts causing storage warnings. As your Google Workspace reseller, we don't just provision the license — we set up shared drive governance and eSignature workflows so the extra capacity gets used deliberately, not left to sprawl.",
+    "cta": { "text": "Start Your Migration", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-certificate", "title": "Authorized Reseller Status", "text": "Business Standard licenses provisioned directly through Google's partner program, not a third-party markup layer." },
+      { "icon": "fas fa-clock", "title": "24/7 Unlimited Support", "text": "Storage alerts, sync errors, or console lockouts get a response around the clock." },
+      { "icon": "fas fa-folder-tree", "title": "Shared Drive Governance Included", "text": "Folder structures and sharing permissions configured at rollout, not left for your team to figure out later." },
+      { "icon": "fas fa-magic", "title": "Gemini Adoption Support", "text": "Structured training on Gemini in Gmail, Docs, Meet, Sheets and Slides so the AI features included in your license actually get used." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person walkthroughs across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated account contact who already knows your domain history instead of a rotating support queue." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Business Standard Onboarding Process",
+    "steps": [
+      { "title": "Storage & Tier Assessment", "text": "We confirm Business Standard's 2 TB per user actually fits your team's current usage before provisioning." },
+      { "title": "Domain & DNS Setup", "text": "MX, SPF, DKIM, and DMARC records configured and verified before any mailbox goes live." },
+      { "title": "Migration, Drives & eSignature Setup", "text": "Mail, shared drives, and eSignature templates migrated and configured with a rollback plan in place." },
+      { "title": "Gemini Training & Ongoing Support", "text": "Staff trained on Gemini features across Gmail, Docs, and Meet, followed by 24/7 support." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Fit Business Standard",
+    "items": [
+      { "icon": "fas fa-building", "text": "Growing Startups & SMBs" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-truck", "text": "Logistics" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Business Standard, Set Up by TechBliss",
+    "items": [
+      { "quote": "We were constantly getting storage warnings on Business Starter. TechBliss moved us to Business Standard and set up shared drive folders properly this time so the 2TB actually stays organized.", "name": "Neha Kapoor", "role": "Admin Head, Noida" },
+      { "quote": "The eSignature setup alone saved us a separate subscription. We're signing vendor contracts straight from Drive now, and TechBliss configured the whole workflow.", "name": "Sandeep Raina", "role": "Founder, Ghaziabad" },
+      { "quote": "Recording Meet calls for our client onboarding sessions has been a small but real time-saver. TechBliss walked our team through it during training and it just works now.", "name": "Kavita Sharma", "role": "Client Success Lead, Delhi NCR" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Business Standard",
+    "items": [
+      { "question": "How much storage does Google Workspace Business Standard include per user?", "answer": "Business Standard includes 2 TB of pooled storage per user across Gmail, Drive, and Photos, a significant step up from Business Starter's 30 GB." },
+      { "question": "How many participants can join a Google Meet call on Business Standard?", "answer": "Business Standard supports Google Meet calls with up to 150 participants, along with the ability to record meetings directly to Drive." },
+      { "question": "Does Business Standard include eSignature?", "answer": "Yes, Business Standard includes built-in eSignature for Docs and Drive, letting your team send and sign contracts without a separate e-signature subscription." },
+      { "question": "Is Gemini included in Business Standard, or is it a separate add-on?", "answer": "Core Gemini features are bundled into Business Standard across Gmail, Docs, Meet, Sheets and Slides. Higher-usage features like AI-generated video are sold separately as an AI Expanded Access add-on." },
+      { "question": "What is the price of Google Workspace Business Standard through TechBliss?", "answer": "Business Standard is priced at ₹738 per user, per month through TechBliss, with migration, shared drive setup, and support included in that quote." },
+      { "question": "How is Business Standard different from Business Plus?", "answer": "Business Plus adds 5 TB of storage per user, Vault for eDiscovery, Meet attendance tracking, and advanced endpoint management — features Business Standard does not include." },
+      { "question": "Can we upgrade from Business Standard to Business Plus later?", "answer": "Yes, as your reseller we handle tier upgrades directly, adjusting billing and storage without requiring you to re-onboard your entire domain." },
+      { "question": "Do you help set up shared drive governance on Business Standard?", "answer": "Yes, we configure folder structures, access permissions, and sharing policies during rollout so the extra 2 TB per user doesn't turn into unmanaged file sprawl." },
+      { "question": "Do you support Business Standard clients outside Delhi NCR?", "answer": "Yes, while we're based in East Delhi and work closely with clients across Delhi NCR, Noida, and Ghaziabad, our Business Standard support is remote-first and available to businesses anywhere in India." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Move Your Team to Google Workspace Business Standard?",
+    "text": "Get a free storage and migration assessment for Business Standard from a Google Workspace reseller that answers the phone — no obligation, just a clear plan.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare Workspace Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Other Google Workspace Plans & Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "Compare All Workspace Plans", "href": "google-workspace-comparison.html" },
+      { "icon": "fas fa-rupee-sign", "text": "Google Workspace Pricing", "href": "google-workspace-pricing.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Plus (5TB & Vault)", "href": "google-workspace-business-plus.html" },
+      { "icon": "fas fa-building", "text": "Enterprise Plus (Custom)", "href": "google-workspace-enterprise-plus.html" },
+      { "icon": "fas fa-sync-alt", "text": "Google Workspace Renewal", "href": "google-workspace-renewal.html" }
+    ]
+  }
+}

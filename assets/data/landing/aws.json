@@ -1,0 +1,190 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/aws.png",
+    "badgeIcon": "fab fa-aws",
+    "eyebrow": "AWS Services & Cloud Solutions for Businesses",
+    "titleHtml": "AWS Cloud <span class=\"landing-accent-text\">Solutions</span> for Businesses in India",
+    "subheading": "Amazon Web Services gives businesses the flexibility to run applications, store data, build digital products, and scale infrastructure without maintaining everything on physical servers. But moving to AWS is not simply about creating an account and launching an EC2 instance — the right architecture, security controls, monitoring, and cost management all have to work together. TechBliss provides AWS services in India to help businesses plan, deploy, migrate, secure, and manage their cloud infrastructure.",
+    "trustBadges": [
+      { "icon": "fas fa-check-circle", "text": "Certified AWS Partner" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" },
+      { "icon": "fas fa-map-marked-alt", "text": "Pan-India Coverage" },
+      { "icon": "fas fa-coins", "text": "Cost Optimization" }
+    ],
+    "primaryCta": { "text": "Talk to an AWS Expert", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Call +91 9716813099", "href": "tel:+919716813099", "icon": "fas fa-phone" },
+    "stats": [
+      { "value": "13+", "label": "Years Supporting Cloud Migrations" },
+      { "value": "24/7", "label": "Infrastructure Monitoring" },
+      { "value": "150+", "label": "Workloads Migrated" },
+      { "value": "8+", "label": "Cities Covered Across India" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why AWS",
+    "title": "Whether you are moving an existing workload to AWS, building a new application, or looking for ongoing cloud management, our team can help you choose the right AWS services for your requirements.",
+    "text": "Our AWS solutions cover AWS consulting, AWS cloud migration, AWS managed services, cloud management, DevOps, security, cost optimization, backup and disaster recovery — chosen according to how your applications actually work, how much traffic they receive, what data they handle, and what level of availability your business requires.",
+    "cards": [
+      { "icon": "fas fa-drafting-compass", "title": "Planning & Architecture", "text": "Cloud assessment, workload evaluation, and architecture planning that fits your budget and traffic patterns, not a generic template." },
+      { "icon": "fas fa-cloud-upload-alt", "title": "Migration & Deployment", "text": "On-premise to AWS migration handled with dependency mapping and a rollback plan, so nothing breaks mid-cutover." },
+      { "icon": "fas fa-user-shield", "title": "Security & Compliance", "text": "IAM, access management, and infrastructure security built into the architecture from day one, not retrofitted after an audit." },
+      { "icon": "fas fa-headset", "title": "Ongoing Management", "text": "Monitoring, backup, cost review, and technical support so your AWS environment stays reliable as your business grows." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Our AWS Service Portfolio",
+    "items": [
+      {
+        "icon": "fas fa-comments",
+        "title": "AWS Consulting Services",
+        "text": "Every AWS environment should start with a clear plan. Our AWS consulting services help businesses evaluate their existing infrastructure, understand their cloud requirements, and choose an architecture that fits their workload and budget — covering cloud assessment and planning, architecture consulting, workload evaluation, deployment planning, security and access planning, performance and scalability planning, cost planning, and cloud modernization guidance. Our consultants focus on practical solutions rather than recommending services simply because they are available on AWS."
+      },
+      {
+        "icon": "fas fa-cloud-upload-alt",
+        "title": "AWS Migration Services",
+        "text": "Moving servers, applications, and databases to the cloud requires careful planning — a poorly planned migration can lead to downtime, compatibility problems, unexpected costs, or performance issues. We assess your existing environment, identify dependencies, and plan the migration according to workload type, covering migration assessment, on-premise to AWS migration, server migration, application migration, database migration, data migration, infrastructure migration, and post-migration optimization. The objective is not simply to move everything to AWS, but to improve scalability, reliability, and operational efficiency along the way."
+      },
+      {
+        "icon": "fas fa-server",
+        "title": "AWS Managed Services",
+        "text": "Running AWS infrastructure requires continuous attention — servers, databases, storage, security settings, backups, monitoring, and resource usage all need to be reviewed as your environment changes. Our AWS managed services provide ongoing infrastructure monitoring, resource management, server and workload monitoring, performance monitoring, security monitoring, backup management, cloud operations support, resource optimization, and technical troubleshooting, instead of leaving your environment unattended after deployment."
+      },
+      {
+        "icon": "fas fa-sitemap",
+        "title": "AWS Cloud Management Services",
+        "text": "AWS infrastructure needs to be managed as your business grows — new applications, changing workloads, increasing users, and additional data can all affect performance and cloud spending. Our cloud management services cover infrastructure management, cloud resource monitoring, EC2 and S3 management, database management, CloudWatch monitoring, CloudTrail logging, resource utilization reviews, and performance optimization, keeping your environment reliable while resources stay aligned with actual business requirements."
+      },
+      {
+        "icon": "fas fa-code-branch",
+        "title": "AWS DevOps Services",
+        "text": "Modern applications often require faster development and deployment cycles. Our AWS DevOps services help automate development and deployment workflows through CI/CD pipeline implementation, deployment and infrastructure automation, AWS environment configuration, container deployment with Docker and Kubernetes, application monitoring, cloud automation, and development-to-production environment management — reducing repetitive manual processes so applications deploy more consistently while keeping better control over infrastructure."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "AWS Security Services",
+        "text": "Cloud security should be part of the architecture from the beginning rather than something added after deployment. We assist with AWS IAM configuration, access and permission management, security policy implementation, CloudTrail logging, security monitoring, infrastructure security, AWS WAF implementation, data protection, security assessment, and compliance-focused configuration, following a least-privilege approach so users and services receive only the permissions they need."
+      },
+      {
+        "icon": "fas fa-coins",
+        "title": "AWS Cost Optimization Services",
+        "text": "AWS follows a usage-based pricing model, which means cloud costs can change as infrastructure and workloads change — unused resources, oversized instances, and inefficient configurations can quietly increase your monthly bill. Our cost optimization work covers usage analysis, resource utilization review, EC2 and storage optimization, instance rightsizing, auto-scaling configuration, reserved capacity planning, unused resource identification, and ongoing billing review, aiming for the right balance between performance, reliability, and cost."
+      },
+      {
+        "icon": "fas fa-database",
+        "title": "AWS Backup & Disaster Recovery Services",
+        "text": "Business data and applications need to remain available even when something goes wrong — hardware failures, accidental deletion, application problems, or other incidents can affect operations without a recovery strategy. We help plan and implement AWS backup planning, data backup configuration, application recovery planning, disaster recovery architecture, recovery testing, data retention planning, business continuity planning, and backup monitoring, built around your actual applications and continuity requirements."
+      }
+    ]
+  },
+  "pricing": null,
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our AWS Clients Have Achieved",
+    "items": [
+      { "value": "150+", "label": "Workloads Migrated" },
+      { "value": "30%", "label": "Avg. Cost Reduction" },
+      { "value": "99.9%", "label": "Uptime SLA Delivered" },
+      { "value": "24hr", "label": "Avg. Support Response Time" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "AWS Cloud Infrastructure Services",
+    "title": "AWS Services We Configure & Manage",
+    "items": [
+      { "icon": "fas fa-server", "text": "EC2" },
+      { "icon": "fas fa-bolt", "text": "Lambda" },
+      { "icon": "fas fa-arrows-alt-v", "text": "Auto Scaling" },
+      { "icon": "fas fa-balance-scale", "text": "Elastic Load Balancing" },
+      { "icon": "fas fa-hdd", "text": "S3" },
+      { "icon": "fas fa-save", "text": "EBS" },
+      { "icon": "fas fa-database", "text": "RDS" },
+      { "icon": "fas fa-table", "text": "DynamoDB" },
+      { "icon": "fas fa-warehouse", "text": "Redshift" },
+      { "icon": "fas fa-network-wired", "text": "VPC" },
+      { "icon": "fas fa-route", "text": "Route 53" },
+      { "icon": "fas fa-chart-area", "text": "CloudWatch" },
+      { "icon": "fas fa-clipboard-list", "text": "CloudTrail" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss for AWS Services",
+    "text": "Choosing an AWS service provider is not only about technical implementation — businesses also need reliable communication, ongoing support, and a clear understanding of their operational requirements. TechBliss works with businesses on AWS cloud requirements ranging from initial planning and migration to ongoing management and optimization.",
+    "cta": { "text": "Talk to an AWS Expert", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-drafting-compass", "title": "Practical Cloud Planning", "text": "We recommend AWS resources according to actual workloads instead of using the same architecture for every business." },
+      { "icon": "fas fa-shield-alt", "title": "Secure AWS Environments", "text": "Security controls, access permissions, logging, and monitoring are considered as part of the cloud setup, not added afterward." },
+      { "icon": "fas fa-expand-arrows-alt", "title": "Scalable Infrastructure", "text": "AWS resources are configured around current requirements while keeping future growth in mind." },
+      { "icon": "fas fa-headset", "title": "Ongoing AWS Support", "text": "Businesses receive continued assistance with cloud operations, troubleshooting, monitoring, and optimization." },
+      { "icon": "fas fa-coins", "title": "Cost-Conscious Architecture", "text": "We review resource utilization and look for opportunities to avoid unnecessary AWS spending without compromising required performance." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our AWS Engagement Process",
+    "steps": [
+      { "title": "Assessment & Planning", "text": "We review your current infrastructure, workload, and business requirements to plan the right AWS architecture." },
+      { "title": "Architecture & Setup", "text": "Compute, storage, database, networking, and security configured according to your actual workload, not a default template." },
+      { "title": "Migration & Deployment", "text": "A phased cutover with dependency mapping and a rollback plan, so production traffic keeps flowing throughout." },
+      { "title": "Ongoing Management & Optimization", "text": "Monitoring, backup, security review, and cost optimization on a regular schedule after go-live." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries We Support as Your AWS Partner in India",
+    "items": [
+      { "icon": "fas fa-laptop-code", "text": "IT & SaaS Companies" },
+      { "icon": "fas fa-shopping-cart", "text": "E-commerce & D2C Brands" },
+      { "icon": "fas fa-chart-line", "text": "FinTech & Financial Services" },
+      { "icon": "fas fa-hospital", "text": "Healthcare & HealthTech" },
+      { "icon": "fas fa-graduation-cap", "text": "EdTech" },
+      { "icon": "fas fa-industry", "text": "Manufacturing & Logistics" },
+      { "icon": "fas fa-film", "text": "Media & Entertainment" },
+      { "icon": "fas fa-rocket", "text": "Startups & Scale-ups" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Our AWS Clients Say",
+    "items": [
+      { "quote": "We came to TechBliss with a legacy setup that couldn't scale and left with an architecture that hasn't given us a downtime incident since. The planning phase alone was worth the engagement.", "name": "Amit Verma", "role": "CTO, SaaS Company" },
+      { "quote": "Our AWS bill was growing every month with no clear explanation. The cost optimization review paid for itself within the first billing cycle.", "name": "Sana Kapoor", "role": "Finance Head, E-commerce Brand" },
+      { "quote": "Security compliance was our biggest blocker before working with them. IAM policies and audit logging were configured correctly the first time, and our next external review passed without a single flag.", "name": "Rohan Mehta", "role": "IT Director, Financial Services Firm" }
+    ]
+  },
+  "faqs": {
+    "title": "AWS Services in India",
+    "items": [
+      { "question": "How can AWS benefit my business?", "answer": "AWS can provide scalable computing, storage, database, networking, and application infrastructure without requiring businesses to maintain all of the underlying physical hardware themselves. The right AWS architecture can also make it easier to scale resources as workloads change." },
+      { "question": "Can TechBliss migrate our existing infrastructure to AWS?", "answer": "Yes. Our AWS migration services can cover assessment, migration planning, and the movement of servers, applications, databases, and data to AWS according to your requirements." },
+      { "question": "Do you provide ongoing AWS support?", "answer": "Yes. TechBliss provides AWS managed services and cloud management support for businesses that need ongoing assistance with their AWS environment." },
+      { "question": "Can you help reduce our AWS costs?", "answer": "Yes. Our AWS cost optimization services include resource utilization reviews, rightsizing, storage optimization, scaling strategies, and identification of resources that may no longer be required." },
+      { "question": "Do you provide AWS security services?", "answer": "Yes. Depending on your environment, we can assist with IAM, access management, logging, monitoring, infrastructure security, and other AWS security requirements." },
+      { "question": "Can you help us choose the right AWS services?", "answer": "Yes. Our AWS consulting services can help evaluate your workload and recommend an AWS architecture based on your performance, scalability, security, and budget requirements." },
+      { "question": "Do you provide AWS services in India?", "answer": "Yes. TechBliss provides AWS consulting, migration, managed cloud, security, DevOps, and optimization services for businesses in India." }
+    ]
+  },
+  "cta": {
+    "title": "Talk to an AWS Expert",
+    "text": "Planning an AWS migration, building a new cloud environment, or looking for help managing your existing AWS infrastructure? Whether your business is based in Noida, Delhi NCR, or elsewhere in India, our AWS consulting, migration, managed services, cloud management, DevOps, security, cost optimization, and backup & disaster recovery services can be structured around your infrastructure and business requirements.",
+    "primaryCta": { "text": "Call +91 9716813099", "href": "tel:+919716813099", "icon": "fas fa-phone" },
+    "secondaryCta": { "text": "Email ansh@techbliss.in", "href": "mailto:ansh@techbliss.in", "icon": "fas fa-envelope" }
+  },
+  "related": {
+    "title": "Explore AWS Reseller Cities & Other Cloud Services",
+    "items": [
+      { "icon": "fas fa-map-marker-alt", "text": "AWS Reseller in Mumbai", "href": "aws/aws-reseller-mumbai.html" },
+      { "icon": "fas fa-map-marker-alt", "text": "AWS Reseller in Delhi", "href": "aws/aws-reseller-delhi.html" },
+      { "icon": "fas fa-map-marker-alt", "text": "AWS Reseller in Bangalore", "href": "aws/aws-reseller-bangalore.html" },
+      { "icon": "fas fa-map-marker-alt", "text": "AWS Reseller in Hyderabad", "href": "aws/aws-reseller-hyderabad.html" },
+      { "icon": "fas fa-map-marker-alt", "text": "AWS Reseller in Chennai", "href": "aws/aws-reseller-chennai.html" },
+      { "icon": "fas fa-map-marker-alt", "text": "AWS Reseller in Kolkata", "href": "aws/aws-reseller-kolkata.html" },
+      { "icon": "fas fa-map-marker-alt", "text": "AWS Reseller in Pune", "href": "aws/aws-reseller-pune.html" },
+      { "icon": "fas fa-map-marker-alt", "text": "AWS Reseller in Ahmedabad", "href": "aws/aws-reseller-ahmedabad.html" },
+      { "icon": "fas fa-cloud", "text": "Hybrid Cloud Solutions", "href": "hybrid-cloud.html" },
+      { "icon": "fab fa-google", "text": "Google Cloud Platform", "href": "google-cloud-platform.html" },
+      { "icon": "fab fa-microsoft", "text": "Microsoft Azure", "href": "microsoft-azure.html" }
+    ]
+  }
+}

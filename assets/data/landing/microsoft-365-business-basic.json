@@ -1,0 +1,191 @@
+﻿{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fab fa-microsoft",
+    "eyebrow": "Microsoft 365 Business Basic",
+    "titleHtml": "Microsoft 365 Business Basic <span class=\"landing-accent-text\">Setup & Support</span> for Small Teams on a Budget",
+    "subheading": "Business Basic is the entry tier of Microsoft 365 — custom-domain business email through Exchange Online, Teams chat and meetings, SharePoint and 1TB of OneDrive storage, all delivered through web and mobile apps rather than desktop installs. TechBliss sets it up correctly for small teams that need to look professional without paying for desktop licensing they don't need yet.",
+    "trustBadges": [
+      { "icon": "fas fa-envelope", "text": "Custom Domain Email" },
+      { "icon": "fas fa-cloud", "text": "Web & Mobile Office Apps" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" },
+      { "icon": "fas fa-wallet", "text": "Lowest-Cost M365 Tier" }
+    ],
+    "primaryCta": { "text": "Talk to a Licensing Expert", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "300", "label": "User License Cap on This Tier" },
+      { "value": "1TB", "label": "OneDrive Storage Per User" },
+      { "value": "24/7", "label": "Admin & Support Coverage" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad Coverage" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who This Tier Is For",
+    "title": "Why Small Teams Start With Business Basic",
+    "text": "Business Basic exists for the small business or startup that needs to stop using a free personal email address for client communication and start looking like a real company — a custom domain inbox, shared calendars, Teams for internal chat and video calls, and cloud file storage that survives a laptop dying. It deliberately leaves out desktop-installed Office apps, Intune device management, and Defender for Business, which keeps the per-user cost at the bottom of the Microsoft 365 lineup. We see this tier chosen by teams who already use Google Docs or a free webmail provider and want the credibility of a proper business email domain without committing to a heavier license before they've validated their budget and headcount.",
+    "cards": [
+      { "icon": "fas fa-envelope", "title": "Custom Domain Mailboxes", "text": "Exchange Online mailboxes on your own domain, configured with proper DNS, SPF, and DKIM so mail actually lands in inboxes instead of spam folders." },
+      { "icon": "fas fa-cloud", "title": "Web & Mobile Office Apps", "text": "Word, Excel, PowerPoint, and Outlook accessible from any browser or phone — no per-device install needed for a team that isn't desktop-bound." },
+      { "icon": "fas fa-users", "title": "Teams Chat & Meetings", "text": "Group chat, video meetings, and file sharing set up from day one so the team collaborates in one place instead of scattered tools." },
+      { "icon": "fas fa-life-ring", "title": "Right-Sized Support", "text": "We size this tier honestly — if your team already needs desktop apps, we'll tell you before you buy the wrong license." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Microsoft 365 Business Basic Services We Provide",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "License Procurement", "text": "Business Basic seats provisioned under one invoice, sized to your actual headcount within the 300-user cap for this tier." },
+      { "icon": "fas fa-globe", "title": "Domain & DNS Configuration", "text": "Your existing domain connected to Exchange Online with MX, SPF, DKIM, and DMARC records set correctly the first time." },
+      { "icon": "fas fa-exchange-alt", "title": "Mailbox Migration", "text": "Existing email, contacts, and calendars migrated from Gmail, a hosting provider, or another platform with mail flow validated before go-live." },
+      { "icon": "fas fa-users", "title": "Teams & SharePoint Rollout", "text": "Teams channels, SharePoint document libraries, and OneDrive access configured to match how your team actually works." },
+      { "icon": "fas fa-user-shield", "title": "Baseline Security Setup", "text": "Multi-factor authentication and basic conditional access enabled even at this entry tier, since Basic still supports MFA enforcement." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Locked accounts, mail delivery issues, or Teams problems get a response around the clock, not just during business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Plans & Pricing",
+    "title": "Microsoft 365 Business Basic Pricing",
+    "text": "Business Basic is licensed per user with a 300-user cap on this tier, billed monthly or annually. Below is our current starting price — final invoicing is sized to your exact headcount and any annual commitment terms.",
+    "plans": [
+      {
+        "name": "Business Basic",
+        "price": "₹167",
+        "period": "user/month",
+        "desc": "Web and mobile Office apps with Exchange, Teams, and SharePoint",
+        "features": ["Web & mobile Office apps only", "Exchange Online mailbox on your domain", "Teams chat & meetings", "1TB OneDrive per user", "No desktop Office installs"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Talk to Us", "href": "#contact" }
+      },
+      {
+        "name": "Business Standard",
+        "price": "₹843",
+        "period": "user/month",
+        "desc": "Adds fully installed desktop Office apps for teams that need them",
+        "features": ["Desktop Word, Excel, PowerPoint, Outlook", "Access & Clipchamp (Windows)", "Microsoft Loop", "See our Standard deep-dive page"],
+        "cta": { "text": "See Business Standard", "href": "microsoft-365-business-standard.html" }
+      },
+      {
+        "name": "Business Premium",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "Desktop apps plus Intune, Defender for Business, and Entra ID P1",
+        "features": ["Intune device management", "Defender for Business", "Entra ID P1 conditional access", "See our Premium deep-dive page"],
+        "cta": { "text": "See Business Premium", "href": "microsoft-365-business-premium.html" }
+      },
+      {
+        "name": "Enterprise E3",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "For organizations beyond the 300-user cap needing unlimited scale",
+        "features": ["No user cap", "Unlimited mailbox archiving", "Data Loss Prevention", "See our E3 deep-dive page"],
+        "cta": { "text": "See Enterprise E3", "href": "microsoft-365-enterprise-e3.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Business Basic Clients Have Achieved",
+    "items": [
+      { "value": "48hr", "label": "Average Domain & Mailbox Cutover" },
+      { "value": "0", "label": "Lost Emails During Migration" },
+      { "value": "100%", "label": "SPF/DKIM Records Configured Correctly" },
+      { "value": "24/7", "label": "Support Response Availability" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Tools in Microsoft 365 Business Basic",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Exchange Online" },
+      { "icon": "fas fa-users", "text": "Microsoft Teams" },
+      { "icon": "fas fa-cloud", "text": "SharePoint & OneDrive" },
+      { "icon": "fas fa-file-word", "text": "Word, Excel, PowerPoint (Web)" },
+      { "icon": "fas fa-calendar-alt", "text": "Outlook Calendar" },
+      { "icon": "fas fa-video", "text": "Teams Meetings & Recording" },
+      { "icon": "fas fa-mobile-alt", "text": "Full Mobile App Access" },
+      { "icon": "fas fa-shield-alt", "text": "Basic MFA Support" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Small Teams Choose TechBliss for Business Basic",
+    "text": "The cheapest Microsoft 365 tier is only a good deal if it's set up right — a custom domain that doesn't land in spam, a migration that doesn't lose a single email, and MFA turned on from day one instead of left as an afterthought. We treat Basic rollouts with the same care as our Enterprise projects, just scoped to what an entry tier actually needs.",
+    "cta": { "text": "Start Your Setup", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-globe", "title": "Clean Domain Migration", "text": "DNS, SPF, DKIM, and DMARC configured correctly so your new business email is trusted by receiving mail servers immediately." },
+      { "icon": "fas fa-exchange-alt", "title": "Zero-Loss Mailbox Cutover", "text": "Existing mail, contacts, and calendars migrated with validation before your old provider is switched off." },
+      { "icon": "fas fa-user-shield", "title": "MFA From Day One", "text": "Multi-factor authentication enabled during setup, not left as a task nobody gets around to." },
+      { "icon": "fas fa-clock", "title": "24/7 Support", "text": "Mail delivery issues and lockouts get a response outside business hours too." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "In-person support available across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-arrow-up", "title": "Honest Upgrade Guidance", "text": "If your team actually needs desktop apps or security tooling, we'll say so instead of underselling what you need." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Business Basic Setup Process",
+    "steps": [
+      { "title": "Needs & Cap Assessment", "text": "We confirm Basic actually fits your workflow and headcount before recommending it over Standard or Premium." },
+      { "title": "Domain & DNS Setup", "text": "Your domain connected to Exchange Online with mail routing and authentication records validated." },
+      { "title": "Mailbox & File Migration", "text": "Email, contacts, calendars, and files migrated from your current provider with zero data loss." },
+      { "title": "Rollout & Ongoing Support", "text": "Teams, SharePoint, and MFA configured, followed by 24/7 support for day-to-day issues." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Start With Business Basic",
+    "items": [
+      { "icon": "fas fa-rocket", "text": "Startups" },
+      { "icon": "fas fa-store", "text": "Small Retail" },
+      { "icon": "fas fa-home", "text": "Real Estate Agents" },
+      { "icon": "fas fa-briefcase", "text": "Freelance Consultancies" },
+      { "icon": "fas fa-utensils", "text": "Hospitality & F&B" },
+      { "icon": "fas fa-paint-brush", "text": "Design Studios" },
+      { "icon": "fas fa-hand-holding-usd", "text": "Solo Financial Advisors" },
+      { "icon": "fas fa-tools", "text": "Local Service Businesses" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Business Basic Setups",
+    "items": [
+      { "quote": "We were emailing clients from a personal Gmail account until TechBliss got us on our own domain in under two days. It made an instant difference to how we're perceived.", "name": "Aakash Verma", "role": "Founder, Retail Startup, Ghaziabad" },
+      { "quote": "TechBliss was upfront that Basic was the right fit for our five-person team right now, and didn't push us into a bigger license we didn't need yet.", "name": "Priya Sharma", "role": "Operations Lead, Noida" },
+      { "quote": "The migration from our old host didn't lose a single email. Teams and SharePoint were ready to go the same week.", "name": "Rohit Malhotra", "role": "Managing Partner, Delhi NCR" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Microsoft 365 Business Basic",
+    "items": [
+      { "question": "Does Business Basic include desktop Office apps?", "answer": "No, Business Basic only includes the web and mobile versions of Word, Excel, PowerPoint, and Outlook. Teams that need fully installed desktop apps should look at Business Standard or higher." },
+      { "question": "Is there a user limit on Business Basic?", "answer": "Yes, Business Basic is capped at 300 users per tenant, the same cap that applies across the Business tier. Organizations beyond that should look at Enterprise E3 or E5." },
+      { "question": "Can I use my own domain for email with Business Basic?", "answer": "Yes, Business Basic includes Exchange Online, which supports custom domain email. We configure the DNS records so mail delivery and authentication work correctly from day one." },
+      { "question": "How much does Microsoft 365 Business Basic cost?", "answer": "Business Basic starts at ₹167 per user per month, billed monthly or annually. Final invoicing is sized to your exact headcount, and annual commitment terms can shift your effective rate slightly." },
+      { "question": "Can you migrate our existing email to Business Basic?", "answer": "Yes, we migrate mailboxes, calendars, and files from your current provider and validate mail flow before your team's next working day." },
+      { "question": "Does Business Basic support multi-factor authentication?", "answer": "Yes, MFA is supported at this tier and we enable it as part of setup. Advanced conditional access policies, however, require Entra ID P1, which is only included from Business Premium upward." },
+      { "question": "What happens if our team later needs desktop apps?", "answer": "We handle the upgrade to Business Standard or Premium, carrying over your existing mailboxes and Teams configuration rather than starting from scratch." },
+      { "question": "Is support included after the Business Basic setup?", "answer": "Yes, our service includes 24/7 support for mail delivery issues, account lockouts, and general Teams or SharePoint problems, not just support during initial rollout." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Move Off Personal Email and Onto Business Basic?",
+    "text": "Get a free assessment of your domain, mailbox migration, and Business Basic licensing needs — no obligation, just a clear plan.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Our Other Microsoft 365 Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "M365 Full Plan Comparison", "href": "m365-comparison.html" },
+      { "icon": "fab fa-microsoft", "text": "Microsoft 365 Overview", "href": "microsoft-365.html" },
+      { "icon": "fas fa-desktop", "text": "Business Standard Deep Dive", "href": "microsoft-365-business-standard.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Premium Deep Dive", "href": "microsoft-365-business-premium.html" },
+      { "icon": "fas fa-building", "text": "Enterprise E3 Deep Dive", "href": "microsoft-365-enterprise-e3.html" },
+      { "icon": "fas fa-shield-virus", "text": "Enterprise E5 Deep Dive", "href": "microsoft-365-enterprise-e5.html" },
+      { "icon": "fas fa-user-clock", "text": "Frontline F1 Deep Dive", "href": "microsoft-365-frontline-f1.html" },
+      { "icon": "fas fa-user-shield", "text": "Frontline F3 Deep Dive", "href": "microsoft-365-frontline-f3.html" },
+      { "icon": "fas fa-layer-group", "text": "Enterprise E1 Deep Dive", "href": "microsoft-365-enterprise-e1.html" }
+    ]
+  }
+}

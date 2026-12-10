@@ -1,0 +1,46 @@
+{
+  "name": "Website Solution",
+  "containerId": "website-container",
+  "image": "assets/img/products/website-solution.jpeg",
+  "overview": "A website that looks good but takes six seconds to load on mobile is losing visitors before they read a single word — design and performance aren't separate concerns, they're the same project. We build sites around both: a layout that represents the business properly, and the technical groundwork underneath it (image optimization, clean code, sensible hosting) so it actually loads fast and holds up under real traffic, not just in a demo.",
+  "additionalInfo": "Ownership matters more than businesses often realize until they try to switch providers later and find their site is locked into someone else's proprietary platform. We build on standard, portable foundations, so the business owns its own site outright — domain, hosting, and code all under your control, not ours.",
+  "keyBenefits": [
+    "Custom Website Design – Tailored websites that reflect your brand identity",
+    "SEO & Performance Optimization – Enhanced visibility and faster loading times",
+    "Mobile Responsiveness – Fully optimized for all devices",
+    "E-Commerce Integration – Secure online shopping solutions for businesses"
+  ],
+  "keyFeatures": [
+    "Custom Website & E-Commerce Development",
+    "SEO & Digital Marketing Integration",
+    "Domain Registration & Hosting Services",
+    "Website Security & SSL Implementation",
+    "24/7 Website Maintenance & Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Custom & Scalable Websites",
+      "text": "Get a professionally designed website that grows with your business."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Website Support",
+      "text": "Ensure your website is always running smoothly with expert support."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What types of websites do you develop?",
+      "answer": "Business and marketing sites, e-commerce stores, portfolios, and custom web applications — the technical approach differs depending on which of these you actually need."
+    },
+    {
+      "question": "Can you optimize our website for SEO?",
+      "answer": "Yes — page speed, semantic HTML structure, and metadata are handled as part of the build itself, since SEO added on afterward to a poorly-structured site only goes so far."
+    },
+    {
+      "question": "Do you provide ongoing website maintenance?",
+      "answer": "Yes, including security patches and updates — an unmaintained site is one of the more common ways small businesses end up compromised."
+    }
+  ]
+}

@@ -1,0 +1,1677 @@
+[
+  {
+    "key": "googleWorkspaceReseller",
+    "containerId": "landing-google-workspace-reseller",
+    "file": "assets/data/landing/google-workspace-reseller.json"
+  },
+  {
+    "key": "googleWorkspaceResellerIndia",
+    "containerId": "landing-google-workspace-reseller-india",
+    "file": "assets/data/landing/google-workspace-reseller-india.json"
+  },
+  {
+    "key": "googleWorkspacePricing",
+    "containerId": "landing-google-workspace-pricing",
+    "file": "assets/data/landing/google-workspace-pricing.json"
+  },
+  {
+    "key": "googleWorkspaceRenewal",
+    "containerId": "landing-google-workspace-renewal",
+    "file": "assets/data/landing/google-workspace-renewal.json"
+  },
+  {
+    "key": "leadGenerationCompany",
+    "containerId": "landing-lead-generation-company",
+    "file": "assets/data/landing/lead-generation-company.json"
+  },
+  {
+    "key": "digitalMarketingAgency",
+    "containerId": "landing-digital-marketing-agency",
+    "file": "assets/data/landing/digital-marketing-agency.json"
+  },
+  {
+    "key": "aiAutomationAgency",
+    "containerId": "landing-ai-automation-agency",
+    "file": "assets/data/landing/ai-automation-agency.json"
+  },
+  {
+    "key": "socialMediaManagement",
+    "containerId": "landing-social-media-management",
+    "file": "assets/data/landing/social-media-management.json"
+  },
+  {
+    "key": "seoAeoAgency",
+    "containerId": "landing-seo-aeo-agency",
+    "file": "assets/data/landing/seo-aeo-agency.json"
+  },
+  {
+    "key": "performanceMarketingAgency",
+    "containerId": "landing-performance-marketing-agency",
+    "file": "assets/data/landing/performance-marketing-agency.json"
+  },
+  {
+    "key": "cloudBusinessAutomation",
+    "containerId": "landing-cloud-business-automation",
+    "file": "assets/data/landing/cloud-business-automation.json"
+  },
+  {
+    "key": "linkedinAutomationAgency",
+    "containerId": "landing-linkedin-automation-agency",
+    "file": "assets/data/landing/linkedin-automation-agency.json"
+  },
+  {
+    "key": "microsoft365BusinessPremium",
+    "containerId": "landing-microsoft-365-business-premium",
+    "file": "assets/data/landing/microsoft-365-business-premium.json"
+  },
+  {
+    "key": "microsoft365EnterpriseE3",
+    "containerId": "landing-microsoft-365-enterprise-e3",
+    "file": "assets/data/landing/microsoft-365-enterprise-e3.json"
+  },
+  {
+    "key": "microsoft365EnterpriseE5",
+    "containerId": "landing-microsoft-365-enterprise-e5",
+    "file": "assets/data/landing/microsoft-365-enterprise-e5.json"
+  },
+  {
+    "key": "googleWorkspaceBusinessStandard",
+    "containerId": "landing-google-workspace-business-standard",
+    "file": "assets/data/landing/google-workspace-business-standard.json"
+  },
+  {
+    "key": "googleWorkspaceBusinessPlus",
+    "containerId": "landing-google-workspace-business-plus",
+    "file": "assets/data/landing/google-workspace-business-plus.json"
+  },
+  {
+    "key": "googleWorkspaceEnterprisePlus",
+    "containerId": "landing-google-workspace-enterprise-plus",
+    "file": "assets/data/landing/google-workspace-enterprise-plus.json"
+  },
+  {
+    "key": "googleWorkspaceBusinessStarter",
+    "containerId": "landing-google-workspace-business-starter",
+    "file": "assets/data/landing/google-workspace-business-starter.json"
+  },
+  {
+    "key": "googleWorkspaceEnterpriseStandard",
+    "containerId": "landing-google-workspace-enterprise-standard",
+    "file": "assets/data/landing/google-workspace-enterprise-standard.json"
+  },
+  {
+    "key": "googleWorkspaceEssentials",
+    "containerId": "landing-google-workspace-essentials",
+    "file": "assets/data/landing/google-workspace-essentials.json"
+  },
+  {
+    "key": "googleWorkspaceFrontlineStarter",
+    "containerId": "landing-google-workspace-frontline-starter",
+    "file": "assets/data/landing/google-workspace-frontline-starter.json"
+  },
+  {
+    "key": "googleWorkspaceFrontlineStandard",
+    "containerId": "landing-google-workspace-frontline-standard",
+    "file": "assets/data/landing/google-workspace-frontline-standard.json"
+  },
+  {
+    "key": "microsoft365BusinessBasic",
+    "containerId": "landing-microsoft-365-business-basic",
+    "file": "assets/data/landing/microsoft-365-business-basic.json"
+  },
+  {
+    "key": "microsoft365BusinessStandard",
+    "containerId": "landing-microsoft-365-business-standard",
+    "file": "assets/data/landing/microsoft-365-business-standard.json"
+  },
+  {
+    "key": "microsoft365FrontlineF1",
+    "containerId": "landing-microsoft-365-frontline-f1",
+    "file": "assets/data/landing/microsoft-365-frontline-f1.json"
+  },
+  {
+    "key": "microsoft365FrontlineF3",
+    "containerId": "landing-microsoft-365-frontline-f3",
+    "file": "assets/data/landing/microsoft-365-frontline-f3.json"
+  },
+  {
+    "key": "microsoft365EnterpriseE1",
+    "containerId": "landing-microsoft-365-enterprise-e1",
+    "file": "assets/data/landing/microsoft-365-enterprise-e1.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNoida",
+    "containerId": "landing-google-workspace-reseller-noida",
+    "file": "assets/data/landing/google-workspace-reseller-noida.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGurgaon",
+    "containerId": "landing-google-workspace-reseller-gurgaon",
+    "file": "assets/data/landing/google-workspace-reseller-gurgaon.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGhaziabad",
+    "containerId": "landing-google-workspace-reseller-ghaziabad",
+    "file": "assets/data/landing/google-workspace-reseller-ghaziabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerEastDelhi",
+    "containerId": "landing-google-workspace-reseller-east-delhi",
+    "file": "assets/data/landing/google-workspace-reseller-east-delhi.json"
+  },
+  {
+    "key": "googleWorkspaceRenewalNoida",
+    "containerId": "landing-google-workspace-renewal-noida",
+    "file": "assets/data/landing/google-workspace-renewal-noida.json"
+  },
+  {
+    "key": "googleWorkspaceRenewalGurgaon",
+    "containerId": "landing-google-workspace-renewal-gurgaon",
+    "file": "assets/data/landing/google-workspace-renewal-gurgaon.json"
+  },
+  {
+    "key": "googleWorkspaceRenewalGhaziabad",
+    "containerId": "landing-google-workspace-renewal-ghaziabad",
+    "file": "assets/data/landing/google-workspace-renewal-ghaziabad.json"
+  },
+  {
+    "key": "googleWorkspaceRenewalEastDelhi",
+    "containerId": "landing-google-workspace-renewal-east-delhi",
+    "file": "assets/data/landing/google-workspace-renewal-east-delhi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDelhi",
+    "containerId": "landing-google-workspace-reseller-delhi",
+    "file": "assets/data/landing/google-workspace-reseller-delhi.json"
+  },
+  {
+    "key": "googleWorkspaceRenewalDelhi",
+    "containerId": "landing-google-workspace-renewal-delhi",
+    "file": "assets/data/landing/google-workspace-renewal-delhi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMumbai",
+    "containerId": "landing-google-workspace-reseller-mumbai",
+    "file": "assets/data/landing/google-workspace-reseller-mumbai.json"
+  },
+  {
+    "key": "googleWorkspaceRenewalMumbai",
+    "containerId": "landing-google-workspace-renewal-mumbai",
+    "file": "assets/data/landing/google-workspace-renewal-mumbai.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBangalore",
+    "containerId": "landing-google-workspace-reseller-bangalore",
+    "file": "assets/data/landing/google-workspace-reseller-bangalore.json"
+  },
+  {
+    "key": "googleWorkspaceRenewalBangalore",
+    "containerId": "landing-google-workspace-renewal-bangalore",
+    "file": "assets/data/landing/google-workspace-renewal-bangalore.json"
+  },
+  {
+    "key": "microsoft365ResellerNoida",
+    "containerId": "landing-microsoft-365-reseller-noida",
+    "file": "assets/data/landing/microsoft-365-reseller-noida.json"
+  },
+  {
+    "key": "microsoft365RenewalNoida",
+    "containerId": "landing-microsoft-365-renewal-noida",
+    "file": "assets/data/landing/microsoft-365-renewal-noida.json"
+  },
+  {
+    "key": "microsoft365ResellerGurgaon",
+    "containerId": "landing-microsoft-365-reseller-gurgaon",
+    "file": "assets/data/landing/microsoft-365-reseller-gurgaon.json"
+  },
+  {
+    "key": "microsoft365RenewalGurgaon",
+    "containerId": "landing-microsoft-365-renewal-gurgaon",
+    "file": "assets/data/landing/microsoft-365-renewal-gurgaon.json"
+  },
+  {
+    "key": "microsoft365ResellerGhaziabad",
+    "containerId": "landing-microsoft-365-reseller-ghaziabad",
+    "file": "assets/data/landing/microsoft-365-reseller-ghaziabad.json"
+  },
+  {
+    "key": "microsoft365RenewalGhaziabad",
+    "containerId": "landing-microsoft-365-renewal-ghaziabad",
+    "file": "assets/data/landing/microsoft-365-renewal-ghaziabad.json"
+  },
+  {
+    "key": "microsoft365ResellerEastDelhi",
+    "containerId": "landing-microsoft-365-reseller-east-delhi",
+    "file": "assets/data/landing/microsoft-365-reseller-east-delhi.json"
+  },
+  {
+    "key": "microsoft365RenewalEastDelhi",
+    "containerId": "landing-microsoft-365-renewal-east-delhi",
+    "file": "assets/data/landing/microsoft-365-renewal-east-delhi.json"
+  },
+  {
+    "key": "microsoft365ResellerDelhi",
+    "containerId": "landing-microsoft-365-reseller-delhi",
+    "file": "assets/data/landing/microsoft-365-reseller-delhi.json"
+  },
+  {
+    "key": "microsoft365RenewalDelhi",
+    "containerId": "landing-microsoft-365-renewal-delhi",
+    "file": "assets/data/landing/microsoft-365-renewal-delhi.json"
+  },
+  {
+    "key": "microsoft365ResellerMumbai",
+    "containerId": "landing-microsoft-365-reseller-mumbai",
+    "file": "assets/data/landing/microsoft-365-reseller-mumbai.json"
+  },
+  {
+    "key": "microsoft365RenewalMumbai",
+    "containerId": "landing-microsoft-365-renewal-mumbai",
+    "file": "assets/data/landing/microsoft-365-renewal-mumbai.json"
+  },
+  {
+    "key": "microsoft365ResellerBangalore",
+    "containerId": "landing-microsoft-365-reseller-bangalore",
+    "file": "assets/data/landing/microsoft-365-reseller-bangalore.json"
+  },
+  {
+    "key": "microsoft365RenewalBangalore",
+    "containerId": "landing-microsoft-365-renewal-bangalore",
+    "file": "assets/data/landing/microsoft-365-renewal-bangalore.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAgra",
+    "containerId": "landing-google-workspace-reseller-agra",
+    "file": "assets/data/landing/google-workspace-reseller-agra.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAligarh",
+    "containerId": "landing-google-workspace-reseller-aligarh",
+    "file": "assets/data/landing/google-workspace-reseller-aligarh.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAllahabad",
+    "containerId": "landing-google-workspace-reseller-allahabad",
+    "file": "assets/data/landing/google-workspace-reseller-allahabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAmroha",
+    "containerId": "landing-google-workspace-reseller-amroha",
+    "file": "assets/data/landing/google-workspace-reseller-amroha.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBareilly",
+    "containerId": "landing-google-workspace-reseller-bareilly",
+    "file": "assets/data/landing/google-workspace-reseller-bareilly.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBulandshahr",
+    "containerId": "landing-google-workspace-reseller-bulandshahr",
+    "file": "assets/data/landing/google-workspace-reseller-bulandshahr.json"
+  },
+  {
+    "key": "googleWorkspaceResellerEtawah",
+    "containerId": "landing-google-workspace-reseller-etawah",
+    "file": "assets/data/landing/google-workspace-reseller-etawah.json"
+  },
+  {
+    "key": "googleWorkspaceResellerFarrukhabad",
+    "containerId": "landing-google-workspace-reseller-farrukhabad",
+    "file": "assets/data/landing/google-workspace-reseller-farrukhabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerFatehpur",
+    "containerId": "landing-google-workspace-reseller-fatehpur",
+    "file": "assets/data/landing/google-workspace-reseller-fatehpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerFirozabad",
+    "containerId": "landing-google-workspace-reseller-firozabad",
+    "file": "assets/data/landing/google-workspace-reseller-firozabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGorakhpur",
+    "containerId": "landing-google-workspace-reseller-gorakhpur",
+    "file": "assets/data/landing/google-workspace-reseller-gorakhpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerHapur",
+    "containerId": "landing-google-workspace-reseller-hapur",
+    "file": "assets/data/landing/google-workspace-reseller-hapur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJaunpur",
+    "containerId": "landing-google-workspace-reseller-jaunpur",
+    "file": "assets/data/landing/google-workspace-reseller-jaunpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJhansi",
+    "containerId": "landing-google-workspace-reseller-jhansi",
+    "file": "assets/data/landing/google-workspace-reseller-jhansi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKanpur",
+    "containerId": "landing-google-workspace-reseller-kanpur",
+    "file": "assets/data/landing/google-workspace-reseller-kanpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKhora",
+    "containerId": "landing-google-workspace-reseller-khora",
+    "file": "assets/data/landing/google-workspace-reseller-khora.json"
+  },
+  {
+    "key": "googleWorkspaceResellerLoni",
+    "containerId": "landing-google-workspace-reseller-loni",
+    "file": "assets/data/landing/google-workspace-reseller-loni.json"
+  },
+  {
+    "key": "googleWorkspaceResellerLucknow",
+    "containerId": "landing-google-workspace-reseller-lucknow",
+    "file": "assets/data/landing/google-workspace-reseller-lucknow.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMau",
+    "containerId": "landing-google-workspace-reseller-mau",
+    "file": "assets/data/landing/google-workspace-reseller-mau.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMeerut",
+    "containerId": "landing-google-workspace-reseller-meerut",
+    "file": "assets/data/landing/google-workspace-reseller-meerut.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMirzapur",
+    "containerId": "landing-google-workspace-reseller-mirzapur",
+    "file": "assets/data/landing/google-workspace-reseller-mirzapur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMuzaffarnagar",
+    "containerId": "landing-google-workspace-reseller-muzaffarnagar",
+    "file": "assets/data/landing/google-workspace-reseller-muzaffarnagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerOrai",
+    "containerId": "landing-google-workspace-reseller-orai",
+    "file": "assets/data/landing/google-workspace-reseller-orai.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRaeBareli",
+    "containerId": "landing-google-workspace-reseller-rae-bareli",
+    "file": "assets/data/landing/google-workspace-reseller-rae-bareli.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRampur",
+    "containerId": "landing-google-workspace-reseller-rampur",
+    "file": "assets/data/landing/google-workspace-reseller-rampur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSaharanpur",
+    "containerId": "landing-google-workspace-reseller-saharanpur",
+    "file": "assets/data/landing/google-workspace-reseller-saharanpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSambhal",
+    "containerId": "landing-google-workspace-reseller-sambhal",
+    "file": "assets/data/landing/google-workspace-reseller-sambhal.json"
+  },
+  {
+    "key": "googleWorkspaceResellerShahjahanpur",
+    "containerId": "landing-google-workspace-reseller-shahjahanpur",
+    "file": "assets/data/landing/google-workspace-reseller-shahjahanpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerUnnao",
+    "containerId": "landing-google-workspace-reseller-unnao",
+    "file": "assets/data/landing/google-workspace-reseller-unnao.json"
+  },
+  {
+    "key": "googleWorkspaceResellerVaranasi",
+    "containerId": "landing-google-workspace-reseller-varanasi",
+    "file": "assets/data/landing/google-workspace-reseller-varanasi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAhmednagar",
+    "containerId": "landing-google-workspace-reseller-ahmednagar",
+    "file": "assets/data/landing/google-workspace-reseller-ahmednagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAkola",
+    "containerId": "landing-google-workspace-reseller-akola",
+    "file": "assets/data/landing/google-workspace-reseller-akola.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAmravati",
+    "containerId": "landing-google-workspace-reseller-amravati",
+    "file": "assets/data/landing/google-workspace-reseller-amravati.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAurangabad",
+    "containerId": "landing-google-workspace-reseller-aurangabad",
+    "file": "assets/data/landing/google-workspace-reseller-aurangabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhiwandi",
+    "containerId": "landing-google-workspace-reseller-bhiwandi",
+    "file": "assets/data/landing/google-workspace-reseller-bhiwandi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhusawal",
+    "containerId": "landing-google-workspace-reseller-bhusawal",
+    "file": "assets/data/landing/google-workspace-reseller-bhusawal.json"
+  },
+  {
+    "key": "googleWorkspaceResellerChandrapur",
+    "containerId": "landing-google-workspace-reseller-chandrapur",
+    "file": "assets/data/landing/google-workspace-reseller-chandrapur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDhule",
+    "containerId": "landing-google-workspace-reseller-dhule",
+    "file": "assets/data/landing/google-workspace-reseller-dhule.json"
+  },
+  {
+    "key": "googleWorkspaceResellerIchalkaranji",
+    "containerId": "landing-google-workspace-reseller-ichalkaranji",
+    "file": "assets/data/landing/google-workspace-reseller-ichalkaranji.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJalgaon",
+    "containerId": "landing-google-workspace-reseller-jalgaon",
+    "file": "assets/data/landing/google-workspace-reseller-jalgaon.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJalna",
+    "containerId": "landing-google-workspace-reseller-jalna",
+    "file": "assets/data/landing/google-workspace-reseller-jalna.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKalyanDombivali",
+    "containerId": "landing-google-workspace-reseller-kalyan-dombivali",
+    "file": "assets/data/landing/google-workspace-reseller-kalyan-dombivali.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKolhapur",
+    "containerId": "landing-google-workspace-reseller-kolhapur",
+    "file": "assets/data/landing/google-workspace-reseller-kolhapur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerLatur",
+    "containerId": "landing-google-workspace-reseller-latur",
+    "file": "assets/data/landing/google-workspace-reseller-latur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMalegaon",
+    "containerId": "landing-google-workspace-reseller-malegaon",
+    "file": "assets/data/landing/google-workspace-reseller-malegaon.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNagpur",
+    "containerId": "landing-google-workspace-reseller-nagpur",
+    "file": "assets/data/landing/google-workspace-reseller-nagpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNanded",
+    "containerId": "landing-google-workspace-reseller-nanded",
+    "file": "assets/data/landing/google-workspace-reseller-nanded.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNashik",
+    "containerId": "landing-google-workspace-reseller-nashik",
+    "file": "assets/data/landing/google-workspace-reseller-nashik.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNaviMumbai",
+    "containerId": "landing-google-workspace-reseller-navi-mumbai",
+    "file": "assets/data/landing/google-workspace-reseller-navi-mumbai.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPanvel",
+    "containerId": "landing-google-workspace-reseller-panvel",
+    "file": "assets/data/landing/google-workspace-reseller-panvel.json"
+  },
+  {
+    "key": "googleWorkspaceResellerParbhani",
+    "containerId": "landing-google-workspace-reseller-parbhani",
+    "file": "assets/data/landing/google-workspace-reseller-parbhani.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPimpriChinchwad",
+    "containerId": "landing-google-workspace-reseller-pimpri-chinchwad",
+    "file": "assets/data/landing/google-workspace-reseller-pimpri-chinchwad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPune",
+    "containerId": "landing-google-workspace-reseller-pune",
+    "file": "assets/data/landing/google-workspace-reseller-pune.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSangliMirajKupwad",
+    "containerId": "landing-google-workspace-reseller-sangli-miraj-kupwad",
+    "file": "assets/data/landing/google-workspace-reseller-sangli-miraj-kupwad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSangli",
+    "containerId": "landing-google-workspace-reseller-sangli",
+    "file": "assets/data/landing/google-workspace-reseller-sangli.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSatara",
+    "containerId": "landing-google-workspace-reseller-satara",
+    "file": "assets/data/landing/google-workspace-reseller-satara.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSolapur",
+    "containerId": "landing-google-workspace-reseller-solapur",
+    "file": "assets/data/landing/google-workspace-reseller-solapur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerUlhasnagar",
+    "containerId": "landing-google-workspace-reseller-ulhasnagar",
+    "file": "assets/data/landing/google-workspace-reseller-ulhasnagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerVasaiVirar",
+    "containerId": "landing-google-workspace-reseller-vasai-virar",
+    "file": "assets/data/landing/google-workspace-reseller-vasai-virar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAhmedabad",
+    "containerId": "landing-google-workspace-reseller-ahmedabad",
+    "file": "assets/data/landing/google-workspace-reseller-ahmedabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAnand",
+    "containerId": "landing-google-workspace-reseller-anand",
+    "file": "assets/data/landing/google-workspace-reseller-anand.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhavnagar",
+    "containerId": "landing-google-workspace-reseller-bhavnagar",
+    "file": "assets/data/landing/google-workspace-reseller-bhavnagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGandhidham",
+    "containerId": "landing-google-workspace-reseller-gandhidham",
+    "file": "assets/data/landing/google-workspace-reseller-gandhidham.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGandhinagar",
+    "containerId": "landing-google-workspace-reseller-gandhinagar",
+    "file": "assets/data/landing/google-workspace-reseller-gandhinagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJamnagar",
+    "containerId": "landing-google-workspace-reseller-jamnagar",
+    "file": "assets/data/landing/google-workspace-reseller-jamnagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJunagadh",
+    "containerId": "landing-google-workspace-reseller-junagadh",
+    "file": "assets/data/landing/google-workspace-reseller-junagadh.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMahesana",
+    "containerId": "landing-google-workspace-reseller-mahesana",
+    "file": "assets/data/landing/google-workspace-reseller-mahesana.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMorvi",
+    "containerId": "landing-google-workspace-reseller-morvi",
+    "file": "assets/data/landing/google-workspace-reseller-morvi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNadiad",
+    "containerId": "landing-google-workspace-reseller-nadiad",
+    "file": "assets/data/landing/google-workspace-reseller-nadiad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRajkot",
+    "containerId": "landing-google-workspace-reseller-rajkot",
+    "file": "assets/data/landing/google-workspace-reseller-rajkot.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSurat",
+    "containerId": "landing-google-workspace-reseller-surat",
+    "file": "assets/data/landing/google-workspace-reseller-surat.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSurendranagarDudhrej",
+    "containerId": "landing-google-workspace-reseller-surendranagar-dudhrej",
+    "file": "assets/data/landing/google-workspace-reseller-surendranagar-dudhrej.json"
+  },
+  {
+    "key": "googleWorkspaceResellerVadodara",
+    "containerId": "landing-google-workspace-reseller-vadodara",
+    "file": "assets/data/landing/google-workspace-reseller-vadodara.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAlwar",
+    "containerId": "landing-google-workspace-reseller-alwar",
+    "file": "assets/data/landing/google-workspace-reseller-alwar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBharatpur",
+    "containerId": "landing-google-workspace-reseller-bharatpur",
+    "file": "assets/data/landing/google-workspace-reseller-bharatpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhilwara",
+    "containerId": "landing-google-workspace-reseller-bhilwara",
+    "file": "assets/data/landing/google-workspace-reseller-bhilwara.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBikaner",
+    "containerId": "landing-google-workspace-reseller-bikaner",
+    "file": "assets/data/landing/google-workspace-reseller-bikaner.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJaipur",
+    "containerId": "landing-google-workspace-reseller-jaipur",
+    "file": "assets/data/landing/google-workspace-reseller-jaipur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJodhpur",
+    "containerId": "landing-google-workspace-reseller-jodhpur",
+    "file": "assets/data/landing/google-workspace-reseller-jodhpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKota",
+    "containerId": "landing-google-workspace-reseller-kota",
+    "file": "assets/data/landing/google-workspace-reseller-kota.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPali",
+    "containerId": "landing-google-workspace-reseller-pali",
+    "file": "assets/data/landing/google-workspace-reseller-pali.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSikar",
+    "containerId": "landing-google-workspace-reseller-sikar",
+    "file": "assets/data/landing/google-workspace-reseller-sikar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSriGanganagar",
+    "containerId": "landing-google-workspace-reseller-sri-ganganagar",
+    "file": "assets/data/landing/google-workspace-reseller-sri-ganganagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerUdaipur",
+    "containerId": "landing-google-workspace-reseller-udaipur",
+    "file": "assets/data/landing/google-workspace-reseller-udaipur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhind",
+    "containerId": "landing-google-workspace-reseller-bhind",
+    "file": "assets/data/landing/google-workspace-reseller-bhind.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhopal",
+    "containerId": "landing-google-workspace-reseller-bhopal",
+    "file": "assets/data/landing/google-workspace-reseller-bhopal.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBurhanpur",
+    "containerId": "landing-google-workspace-reseller-burhanpur",
+    "file": "assets/data/landing/google-workspace-reseller-burhanpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDewas",
+    "containerId": "landing-google-workspace-reseller-dewas",
+    "file": "assets/data/landing/google-workspace-reseller-dewas.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGuna",
+    "containerId": "landing-google-workspace-reseller-guna",
+    "file": "assets/data/landing/google-workspace-reseller-guna.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGwalior",
+    "containerId": "landing-google-workspace-reseller-gwalior",
+    "file": "assets/data/landing/google-workspace-reseller-gwalior.json"
+  },
+  {
+    "key": "googleWorkspaceResellerIndore",
+    "containerId": "landing-google-workspace-reseller-indore",
+    "file": "assets/data/landing/google-workspace-reseller-indore.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKhandwa",
+    "containerId": "landing-google-workspace-reseller-khandwa",
+    "file": "assets/data/landing/google-workspace-reseller-khandwa.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMorena",
+    "containerId": "landing-google-workspace-reseller-morena",
+    "file": "assets/data/landing/google-workspace-reseller-morena.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMurwara",
+    "containerId": "landing-google-workspace-reseller-murwara",
+    "file": "assets/data/landing/google-workspace-reseller-murwara.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRatlam",
+    "containerId": "landing-google-workspace-reseller-ratlam",
+    "file": "assets/data/landing/google-workspace-reseller-ratlam.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRewa",
+    "containerId": "landing-google-workspace-reseller-rewa",
+    "file": "assets/data/landing/google-workspace-reseller-rewa.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSagar",
+    "containerId": "landing-google-workspace-reseller-sagar",
+    "file": "assets/data/landing/google-workspace-reseller-sagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSatna",
+    "containerId": "landing-google-workspace-reseller-satna",
+    "file": "assets/data/landing/google-workspace-reseller-satna.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSingrauli",
+    "containerId": "landing-google-workspace-reseller-singrauli",
+    "file": "assets/data/landing/google-workspace-reseller-singrauli.json"
+  },
+  {
+    "key": "googleWorkspaceResellerUjjain",
+    "containerId": "landing-google-workspace-reseller-ujjain",
+    "file": "assets/data/landing/google-workspace-reseller-ujjain.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAmritsar",
+    "containerId": "landing-google-workspace-reseller-amritsar",
+    "file": "assets/data/landing/google-workspace-reseller-amritsar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBathinda",
+    "containerId": "landing-google-workspace-reseller-bathinda",
+    "file": "assets/data/landing/google-workspace-reseller-bathinda.json"
+  },
+  {
+    "key": "googleWorkspaceResellerLudhiana",
+    "containerId": "landing-google-workspace-reseller-ludhiana",
+    "file": "assets/data/landing/google-workspace-reseller-ludhiana.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPatiala",
+    "containerId": "landing-google-workspace-reseller-patiala",
+    "file": "assets/data/landing/google-workspace-reseller-patiala.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAmbala",
+    "containerId": "landing-google-workspace-reseller-ambala",
+    "file": "assets/data/landing/google-workspace-reseller-ambala.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhiwani",
+    "containerId": "landing-google-workspace-reseller-bhiwani",
+    "file": "assets/data/landing/google-workspace-reseller-bhiwani.json"
+  },
+  {
+    "key": "googleWorkspaceResellerFaridabad",
+    "containerId": "landing-google-workspace-reseller-faridabad",
+    "file": "assets/data/landing/google-workspace-reseller-faridabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKarnal",
+    "containerId": "landing-google-workspace-reseller-karnal",
+    "file": "assets/data/landing/google-workspace-reseller-karnal.json"
+  },
+  {
+    "key": "googleWorkspaceResellerManesar",
+    "containerId": "landing-google-workspace-reseller-manesar",
+    "file": "assets/data/landing/google-workspace-reseller-manesar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPanchkula",
+    "containerId": "landing-google-workspace-reseller-panchkula",
+    "file": "assets/data/landing/google-workspace-reseller-panchkula.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPanipat",
+    "containerId": "landing-google-workspace-reseller-panipat",
+    "file": "assets/data/landing/google-workspace-reseller-panipat.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRohtak",
+    "containerId": "landing-google-workspace-reseller-rohtak",
+    "file": "assets/data/landing/google-workspace-reseller-rohtak.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSirsa",
+    "containerId": "landing-google-workspace-reseller-sirsa",
+    "file": "assets/data/landing/google-workspace-reseller-sirsa.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSonipat",
+    "containerId": "landing-google-workspace-reseller-sonipat",
+    "file": "assets/data/landing/google-workspace-reseller-sonipat.json"
+  },
+  {
+    "key": "googleWorkspaceResellerYamunanagar",
+    "containerId": "landing-google-workspace-reseller-yamunanagar",
+    "file": "assets/data/landing/google-workspace-reseller-yamunanagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBaddi",
+    "containerId": "landing-google-workspace-reseller-baddi",
+    "file": "assets/data/landing/google-workspace-reseller-baddi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerShimla",
+    "containerId": "landing-google-workspace-reseller-shimla",
+    "file": "assets/data/landing/google-workspace-reseller-shimla.json"
+  },
+  {
+    "key": "googleWorkspaceResellerChandigarh",
+    "containerId": "landing-google-workspace-reseller-chandigarh",
+    "file": "assets/data/landing/google-workspace-reseller-chandigarh.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAmbattur",
+    "containerId": "landing-google-workspace-reseller-ambattur",
+    "file": "assets/data/landing/google-workspace-reseller-ambattur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAvadi",
+    "containerId": "landing-google-workspace-reseller-avadi",
+    "file": "assets/data/landing/google-workspace-reseller-avadi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerChennai",
+    "containerId": "landing-google-workspace-reseller-chennai",
+    "file": "assets/data/landing/google-workspace-reseller-chennai.json"
+  },
+  {
+    "key": "googleWorkspaceResellerCoimbatore",
+    "containerId": "landing-google-workspace-reseller-coimbatore",
+    "file": "assets/data/landing/google-workspace-reseller-coimbatore.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDindigul",
+    "containerId": "landing-google-workspace-reseller-dindigul",
+    "file": "assets/data/landing/google-workspace-reseller-dindigul.json"
+  },
+  {
+    "key": "googleWorkspaceResellerErode",
+    "containerId": "landing-google-workspace-reseller-erode",
+    "file": "assets/data/landing/google-workspace-reseller-erode.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKanchipuram",
+    "containerId": "landing-google-workspace-reseller-kanchipuram",
+    "file": "assets/data/landing/google-workspace-reseller-kanchipuram.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKaraikudi",
+    "containerId": "landing-google-workspace-reseller-karaikudi",
+    "file": "assets/data/landing/google-workspace-reseller-karaikudi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMadurai",
+    "containerId": "landing-google-workspace-reseller-madurai",
+    "file": "assets/data/landing/google-workspace-reseller-madurai.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNagarcoil",
+    "containerId": "landing-google-workspace-reseller-nagarcoil",
+    "file": "assets/data/landing/google-workspace-reseller-nagarcoil.json"
+  },
+  {
+    "key": "googleWorkspaceResellerOzhukarai",
+    "containerId": "landing-google-workspace-reseller-ozhukarai",
+    "file": "assets/data/landing/google-workspace-reseller-ozhukarai.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPallavaram",
+    "containerId": "landing-google-workspace-reseller-pallavaram",
+    "file": "assets/data/landing/google-workspace-reseller-pallavaram.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPuducherry",
+    "containerId": "landing-google-workspace-reseller-puducherry",
+    "file": "assets/data/landing/google-workspace-reseller-puducherry.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSalem",
+    "containerId": "landing-google-workspace-reseller-salem",
+    "file": "assets/data/landing/google-workspace-reseller-salem.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSivakasi",
+    "containerId": "landing-google-workspace-reseller-sivakasi",
+    "file": "assets/data/landing/google-workspace-reseller-sivakasi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSriperumbudur",
+    "containerId": "landing-google-workspace-reseller-sriperumbudur",
+    "file": "assets/data/landing/google-workspace-reseller-sriperumbudur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerThanjavur",
+    "containerId": "landing-google-workspace-reseller-thanjavur",
+    "file": "assets/data/landing/google-workspace-reseller-thanjavur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerTiruchirappalli",
+    "containerId": "landing-google-workspace-reseller-tiruchirappalli",
+    "file": "assets/data/landing/google-workspace-reseller-tiruchirappalli.json"
+  },
+  {
+    "key": "googleWorkspaceResellerTirunelveli",
+    "containerId": "landing-google-workspace-reseller-tirunelveli",
+    "file": "assets/data/landing/google-workspace-reseller-tirunelveli.json"
+  },
+  {
+    "key": "googleWorkspaceResellerTiruppur",
+    "containerId": "landing-google-workspace-reseller-tiruppur",
+    "file": "assets/data/landing/google-workspace-reseller-tiruppur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerTiruvottiyur",
+    "containerId": "landing-google-workspace-reseller-tiruvottiyur",
+    "file": "assets/data/landing/google-workspace-reseller-tiruvottiyur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerVellore",
+    "containerId": "landing-google-workspace-reseller-vellore",
+    "file": "assets/data/landing/google-workspace-reseller-vellore.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAlappuzha",
+    "containerId": "landing-google-workspace-reseller-alappuzha",
+    "file": "assets/data/landing/google-workspace-reseller-alappuzha.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKannur",
+    "containerId": "landing-google-workspace-reseller-kannur",
+    "file": "assets/data/landing/google-workspace-reseller-kannur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKochi",
+    "containerId": "landing-google-workspace-reseller-kochi",
+    "file": "assets/data/landing/google-workspace-reseller-kochi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKollam",
+    "containerId": "landing-google-workspace-reseller-kollam",
+    "file": "assets/data/landing/google-workspace-reseller-kollam.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKottayam",
+    "containerId": "landing-google-workspace-reseller-kottayam",
+    "file": "assets/data/landing/google-workspace-reseller-kottayam.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKozhikode",
+    "containerId": "landing-google-workspace-reseller-kozhikode",
+    "file": "assets/data/landing/google-workspace-reseller-kozhikode.json"
+  },
+  {
+    "key": "googleWorkspaceResellerThiruvananthapuram",
+    "containerId": "landing-google-workspace-reseller-thiruvananthapuram",
+    "file": "assets/data/landing/google-workspace-reseller-thiruvananthapuram.json"
+  },
+  {
+    "key": "googleWorkspaceResellerThrissur",
+    "containerId": "landing-google-workspace-reseller-thrissur",
+    "file": "assets/data/landing/google-workspace-reseller-thrissur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBelgaum",
+    "containerId": "landing-google-workspace-reseller-belgaum",
+    "file": "assets/data/landing/google-workspace-reseller-belgaum.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBellary",
+    "containerId": "landing-google-workspace-reseller-bellary",
+    "file": "assets/data/landing/google-workspace-reseller-bellary.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBidar",
+    "containerId": "landing-google-workspace-reseller-bidar",
+    "file": "assets/data/landing/google-workspace-reseller-bidar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBijapur",
+    "containerId": "landing-google-workspace-reseller-bijapur",
+    "file": "assets/data/landing/google-workspace-reseller-bijapur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDavanagere",
+    "containerId": "landing-google-workspace-reseller-davanagere",
+    "file": "assets/data/landing/google-workspace-reseller-davanagere.json"
+  },
+  {
+    "key": "googleWorkspaceResellerHospet",
+    "containerId": "landing-google-workspace-reseller-hospet",
+    "file": "assets/data/landing/google-workspace-reseller-hospet.json"
+  },
+  {
+    "key": "googleWorkspaceResellerHubliDharwad",
+    "containerId": "landing-google-workspace-reseller-hubli-dharwad",
+    "file": "assets/data/landing/google-workspace-reseller-hubli-dharwad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMangalore",
+    "containerId": "landing-google-workspace-reseller-mangalore",
+    "file": "assets/data/landing/google-workspace-reseller-mangalore.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMysore",
+    "containerId": "landing-google-workspace-reseller-mysore",
+    "file": "assets/data/landing/google-workspace-reseller-mysore.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRaichur",
+    "containerId": "landing-google-workspace-reseller-raichur",
+    "file": "assets/data/landing/google-workspace-reseller-raichur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerShivamogga",
+    "containerId": "landing-google-workspace-reseller-shivamogga",
+    "file": "assets/data/landing/google-workspace-reseller-shivamogga.json"
+  },
+  {
+    "key": "googleWorkspaceResellerTumkur",
+    "containerId": "landing-google-workspace-reseller-tumkur",
+    "file": "assets/data/landing/google-workspace-reseller-tumkur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAmaravati",
+    "containerId": "landing-google-workspace-reseller-amaravati",
+    "file": "assets/data/landing/google-workspace-reseller-amaravati.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAnantapur",
+    "containerId": "landing-google-workspace-reseller-anantapur",
+    "file": "assets/data/landing/google-workspace-reseller-anantapur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerChittoor",
+    "containerId": "landing-google-workspace-reseller-chittoor",
+    "file": "assets/data/landing/google-workspace-reseller-chittoor.json"
+  },
+  {
+    "key": "googleWorkspaceResellerEluru",
+    "containerId": "landing-google-workspace-reseller-eluru",
+    "file": "assets/data/landing/google-workspace-reseller-eluru.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGuntur",
+    "containerId": "landing-google-workspace-reseller-guntur",
+    "file": "assets/data/landing/google-workspace-reseller-guntur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKadapa",
+    "containerId": "landing-google-workspace-reseller-kadapa",
+    "file": "assets/data/landing/google-workspace-reseller-kadapa.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKakinada",
+    "containerId": "landing-google-workspace-reseller-kakinada",
+    "file": "assets/data/landing/google-workspace-reseller-kakinada.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNellore",
+    "containerId": "landing-google-workspace-reseller-nellore",
+    "file": "assets/data/landing/google-workspace-reseller-nellore.json"
+  },
+  {
+    "key": "googleWorkspaceResellerOngole",
+    "containerId": "landing-google-workspace-reseller-ongole",
+    "file": "assets/data/landing/google-workspace-reseller-ongole.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRajahmundry",
+    "containerId": "landing-google-workspace-reseller-rajahmundry",
+    "file": "assets/data/landing/google-workspace-reseller-rajahmundry.json"
+  },
+  {
+    "key": "googleWorkspaceResellerTirupati",
+    "containerId": "landing-google-workspace-reseller-tirupati",
+    "file": "assets/data/landing/google-workspace-reseller-tirupati.json"
+  },
+  {
+    "key": "googleWorkspaceResellerVijayanagaram",
+    "containerId": "landing-google-workspace-reseller-vijayanagaram",
+    "file": "assets/data/landing/google-workspace-reseller-vijayanagaram.json"
+  },
+  {
+    "key": "googleWorkspaceResellerVijayawada",
+    "containerId": "landing-google-workspace-reseller-vijayawada",
+    "file": "assets/data/landing/google-workspace-reseller-vijayawada.json"
+  },
+  {
+    "key": "googleWorkspaceResellerVisakhapatnam",
+    "containerId": "landing-google-workspace-reseller-visakhapatnam",
+    "file": "assets/data/landing/google-workspace-reseller-visakhapatnam.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGadwal",
+    "containerId": "landing-google-workspace-reseller-gadwal",
+    "file": "assets/data/landing/google-workspace-reseller-gadwal.json"
+  },
+  {
+    "key": "googleWorkspaceResellerHyderabad",
+    "containerId": "landing-google-workspace-reseller-hyderabad",
+    "file": "assets/data/landing/google-workspace-reseller-hyderabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKarimnagar",
+    "containerId": "landing-google-workspace-reseller-karimnagar",
+    "file": "assets/data/landing/google-workspace-reseller-karimnagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKhammam",
+    "containerId": "landing-google-workspace-reseller-khammam",
+    "file": "assets/data/landing/google-workspace-reseller-khammam.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMiryalaguda",
+    "containerId": "landing-google-workspace-reseller-miryalaguda",
+    "file": "assets/data/landing/google-workspace-reseller-miryalaguda.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNizamabad",
+    "containerId": "landing-google-workspace-reseller-nizamabad",
+    "file": "assets/data/landing/google-workspace-reseller-nizamabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRamagundam",
+    "containerId": "landing-google-workspace-reseller-ramagundam",
+    "file": "assets/data/landing/google-workspace-reseller-ramagundam.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSecunderabad",
+    "containerId": "landing-google-workspace-reseller-secunderabad",
+    "file": "assets/data/landing/google-workspace-reseller-secunderabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSuryapet",
+    "containerId": "landing-google-workspace-reseller-suryapet",
+    "file": "assets/data/landing/google-workspace-reseller-suryapet.json"
+  },
+  {
+    "key": "googleWorkspaceResellerWarangal",
+    "containerId": "landing-google-workspace-reseller-warangal",
+    "file": "assets/data/landing/google-workspace-reseller-warangal.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAdilabad",
+    "containerId": "landing-google-workspace-reseller-adilabad",
+    "file": "assets/data/landing/google-workspace-reseller-adilabad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKurnool",
+    "containerId": "landing-google-workspace-reseller-kurnool",
+    "file": "assets/data/landing/google-workspace-reseller-kurnool.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNandyal",
+    "containerId": "landing-google-workspace-reseller-nandyal",
+    "file": "assets/data/landing/google-workspace-reseller-nandyal.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJabalpur",
+    "containerId": "landing-google-workspace-reseller-jabalpur",
+    "file": "assets/data/landing/google-workspace-reseller-jabalpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNepanagar",
+    "containerId": "landing-google-workspace-reseller-nepanagar",
+    "file": "assets/data/landing/google-workspace-reseller-nepanagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerShivpuri",
+    "containerId": "landing-google-workspace-reseller-shivpuri",
+    "file": "assets/data/landing/google-workspace-reseller-shivpuri.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGreaterNoida",
+    "containerId": "landing-google-workspace-reseller-greater-noida",
+    "file": "assets/data/landing/google-workspace-reseller-greater-noida.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBahraich",
+    "containerId": "landing-google-workspace-reseller-bahraich",
+    "file": "assets/data/landing/google-workspace-reseller-bahraich.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDehradun",
+    "containerId": "landing-google-workspace-reseller-dehradun",
+    "file": "assets/data/landing/google-workspace-reseller-dehradun.json"
+  },
+  {
+    "key": "googleWorkspaceResellerHaridwar",
+    "containerId": "landing-google-workspace-reseller-haridwar",
+    "file": "assets/data/landing/google-workspace-reseller-haridwar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRoorkee",
+    "containerId": "landing-google-workspace-reseller-roorkee",
+    "file": "assets/data/landing/google-workspace-reseller-roorkee.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAmbernath",
+    "containerId": "landing-google-workspace-reseller-ambernath",
+    "file": "assets/data/landing/google-workspace-reseller-ambernath.json"
+  },
+  {
+    "key": "googleWorkspaceResellerArrah",
+    "containerId": "landing-google-workspace-reseller-arrah",
+    "file": "assets/data/landing/google-workspace-reseller-arrah.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBegusarai",
+    "containerId": "landing-google-workspace-reseller-begusarai",
+    "file": "assets/data/landing/google-workspace-reseller-begusarai.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhagalpur",
+    "containerId": "landing-google-workspace-reseller-bhagalpur",
+    "file": "assets/data/landing/google-workspace-reseller-bhagalpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBiharSharif",
+    "containerId": "landing-google-workspace-reseller-bihar-sharif",
+    "file": "assets/data/landing/google-workspace-reseller-bihar-sharif.json"
+  },
+  {
+    "key": "googleWorkspaceResellerChapra",
+    "containerId": "landing-google-workspace-reseller-chapra",
+    "file": "assets/data/landing/google-workspace-reseller-chapra.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDanapur",
+    "containerId": "landing-google-workspace-reseller-danapur",
+    "file": "assets/data/landing/google-workspace-reseller-danapur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDarbhanga",
+    "containerId": "landing-google-workspace-reseller-darbhanga",
+    "file": "assets/data/landing/google-workspace-reseller-darbhanga.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGaya",
+    "containerId": "landing-google-workspace-reseller-gaya",
+    "file": "assets/data/landing/google-workspace-reseller-gaya.json"
+  },
+  {
+    "key": "googleWorkspaceResellerHajipur",
+    "containerId": "landing-google-workspace-reseller-hajipur",
+    "file": "assets/data/landing/google-workspace-reseller-hajipur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKatihar",
+    "containerId": "landing-google-workspace-reseller-katihar",
+    "file": "assets/data/landing/google-workspace-reseller-katihar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMunger",
+    "containerId": "landing-google-workspace-reseller-munger",
+    "file": "assets/data/landing/google-workspace-reseller-munger.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMuzaffarpur",
+    "containerId": "landing-google-workspace-reseller-muzaffarpur",
+    "file": "assets/data/landing/google-workspace-reseller-muzaffarpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPatna",
+    "containerId": "landing-google-workspace-reseller-patna",
+    "file": "assets/data/landing/google-workspace-reseller-patna.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPurnia",
+    "containerId": "landing-google-workspace-reseller-purnia",
+    "file": "assets/data/landing/google-workspace-reseller-purnia.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBokaro",
+    "containerId": "landing-google-workspace-reseller-bokaro",
+    "file": "assets/data/landing/google-workspace-reseller-bokaro.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDeoghar",
+    "containerId": "landing-google-workspace-reseller-deoghar",
+    "file": "assets/data/landing/google-workspace-reseller-deoghar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDhanbad",
+    "containerId": "landing-google-workspace-reseller-dhanbad",
+    "file": "assets/data/landing/google-workspace-reseller-dhanbad.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJamshedpur",
+    "containerId": "landing-google-workspace-reseller-jamshedpur",
+    "file": "assets/data/landing/google-workspace-reseller-jamshedpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMango",
+    "containerId": "landing-google-workspace-reseller-mango",
+    "file": "assets/data/landing/google-workspace-reseller-mango.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRanchi",
+    "containerId": "landing-google-workspace-reseller-ranchi",
+    "file": "assets/data/landing/google-workspace-reseller-ranchi.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAsansol",
+    "containerId": "landing-google-workspace-reseller-asansol",
+    "file": "assets/data/landing/google-workspace-reseller-asansol.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBaharampur",
+    "containerId": "landing-google-workspace-reseller-baharampur",
+    "file": "assets/data/landing/google-workspace-reseller-baharampur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBally",
+    "containerId": "landing-google-workspace-reseller-bally",
+    "file": "assets/data/landing/google-workspace-reseller-bally.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBaranagar",
+    "containerId": "landing-google-workspace-reseller-baranagar",
+    "file": "assets/data/landing/google-workspace-reseller-baranagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBarasat",
+    "containerId": "landing-google-workspace-reseller-barasat",
+    "file": "assets/data/landing/google-workspace-reseller-barasat.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBardhaman",
+    "containerId": "landing-google-workspace-reseller-bardhaman",
+    "file": "assets/data/landing/google-workspace-reseller-bardhaman.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBidhanNagar",
+    "containerId": "landing-google-workspace-reseller-bidhan-nagar",
+    "file": "assets/data/landing/google-workspace-reseller-bidhan-nagar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhatpara",
+    "containerId": "landing-google-workspace-reseller-bhatpara",
+    "file": "assets/data/landing/google-workspace-reseller-bhatpara.json"
+  },
+  {
+    "key": "googleWorkspaceResellerChinsurah",
+    "containerId": "landing-google-workspace-reseller-chinsurah",
+    "file": "assets/data/landing/google-workspace-reseller-chinsurah.json"
+  },
+  {
+    "key": "googleWorkspaceResellerEnglishBazar",
+    "containerId": "landing-google-workspace-reseller-english-bazar",
+    "file": "assets/data/landing/google-workspace-reseller-english-bazar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerHaldia",
+    "containerId": "landing-google-workspace-reseller-haldia",
+    "file": "assets/data/landing/google-workspace-reseller-haldia.json"
+  },
+  {
+    "key": "googleWorkspaceResellerHowrah",
+    "containerId": "landing-google-workspace-reseller-howrah",
+    "file": "assets/data/landing/google-workspace-reseller-howrah.json"
+  },
+  {
+    "key": "googleWorkspaceResellerHugli",
+    "containerId": "landing-google-workspace-reseller-hugli",
+    "file": "assets/data/landing/google-workspace-reseller-hugli.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJalpaiguri",
+    "containerId": "landing-google-workspace-reseller-jalpaiguri",
+    "file": "assets/data/landing/google-workspace-reseller-jalpaiguri.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKamarhati",
+    "containerId": "landing-google-workspace-reseller-kamarhati",
+    "file": "assets/data/landing/google-workspace-reseller-kamarhati.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKharagpur",
+    "containerId": "landing-google-workspace-reseller-kharagpur",
+    "file": "assets/data/landing/google-workspace-reseller-kharagpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKolkata",
+    "containerId": "landing-google-workspace-reseller-kolkata",
+    "file": "assets/data/landing/google-workspace-reseller-kolkata.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKulti",
+    "containerId": "landing-google-workspace-reseller-kulti",
+    "file": "assets/data/landing/google-workspace-reseller-kulti.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMadhyamgram",
+    "containerId": "landing-google-workspace-reseller-madhyamgram",
+    "file": "assets/data/landing/google-workspace-reseller-madhyamgram.json"
+  },
+  {
+    "key": "googleWorkspaceResellerMaheshtala",
+    "containerId": "landing-google-workspace-reseller-maheshtala",
+    "file": "assets/data/landing/google-workspace-reseller-maheshtala.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNaihati",
+    "containerId": "landing-google-workspace-reseller-naihati",
+    "file": "assets/data/landing/google-workspace-reseller-naihati.json"
+  },
+  {
+    "key": "googleWorkspaceResellerNorthDumdum",
+    "containerId": "landing-google-workspace-reseller-north-dumdum",
+    "file": "assets/data/landing/google-workspace-reseller-north-dumdum.json"
+  },
+  {
+    "key": "googleWorkspaceResellerPanihati",
+    "containerId": "landing-google-workspace-reseller-panihati",
+    "file": "assets/data/landing/google-workspace-reseller-panihati.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRaiganj",
+    "containerId": "landing-google-workspace-reseller-raiganj",
+    "file": "assets/data/landing/google-workspace-reseller-raiganj.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRajpurSonarpur",
+    "containerId": "landing-google-workspace-reseller-rajpur-sonarpur",
+    "file": "assets/data/landing/google-workspace-reseller-rajpur-sonarpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSerampore",
+    "containerId": "landing-google-workspace-reseller-serampore",
+    "file": "assets/data/landing/google-workspace-reseller-serampore.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSiliguri",
+    "containerId": "landing-google-workspace-reseller-siliguri",
+    "file": "assets/data/landing/google-workspace-reseller-siliguri.json"
+  },
+  {
+    "key": "googleWorkspaceResellerUluberia",
+    "containerId": "landing-google-workspace-reseller-uluberia",
+    "file": "assets/data/landing/google-workspace-reseller-uluberia.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBerhampur",
+    "containerId": "landing-google-workspace-reseller-berhampur",
+    "file": "assets/data/landing/google-workspace-reseller-berhampur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhubaneswar",
+    "containerId": "landing-google-workspace-reseller-bhubaneswar",
+    "file": "assets/data/landing/google-workspace-reseller-bhubaneswar.json"
+  },
+  {
+    "key": "googleWorkspaceResellerCuttack",
+    "containerId": "landing-google-workspace-reseller-cuttack",
+    "file": "assets/data/landing/google-workspace-reseller-cuttack.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGopalpur",
+    "containerId": "landing-google-workspace-reseller-gopalpur",
+    "file": "assets/data/landing/google-workspace-reseller-gopalpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRourkela",
+    "containerId": "landing-google-workspace-reseller-rourkela",
+    "file": "assets/data/landing/google-workspace-reseller-rourkela.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSambalpur",
+    "containerId": "landing-google-workspace-reseller-sambalpur",
+    "file": "assets/data/landing/google-workspace-reseller-sambalpur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBhilai",
+    "containerId": "landing-google-workspace-reseller-bhilai",
+    "file": "assets/data/landing/google-workspace-reseller-bhilai.json"
+  },
+  {
+    "key": "googleWorkspaceResellerBilaspur",
+    "containerId": "landing-google-workspace-reseller-bilaspur",
+    "file": "assets/data/landing/google-workspace-reseller-bilaspur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerDurg",
+    "containerId": "landing-google-workspace-reseller-durg",
+    "file": "assets/data/landing/google-workspace-reseller-durg.json"
+  },
+  {
+    "key": "googleWorkspaceResellerKorba",
+    "containerId": "landing-google-workspace-reseller-korba",
+    "file": "assets/data/landing/google-workspace-reseller-korba.json"
+  },
+  {
+    "key": "googleWorkspaceResellerRaipur",
+    "containerId": "landing-google-workspace-reseller-raipur",
+    "file": "assets/data/landing/google-workspace-reseller-raipur.json"
+  },
+  {
+    "key": "googleWorkspaceResellerGuwahati",
+    "containerId": "landing-google-workspace-reseller-guwahati",
+    "file": "assets/data/landing/google-workspace-reseller-guwahati.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAgartala",
+    "containerId": "landing-google-workspace-reseller-agartala",
+    "file": "assets/data/landing/google-workspace-reseller-agartala.json"
+  },
+  {
+    "key": "googleWorkspaceResellerAizawl",
+    "containerId": "landing-google-workspace-reseller-aizawl",
+    "file": "assets/data/landing/google-workspace-reseller-aizawl.json"
+  },
+  {
+    "key": "googleWorkspaceResellerImphal",
+    "containerId": "landing-google-workspace-reseller-imphal",
+    "file": "assets/data/landing/google-workspace-reseller-imphal.json"
+  },
+  {
+    "key": "googleWorkspaceResellerJammu",
+    "containerId": "landing-google-workspace-reseller-jammu",
+    "file": "assets/data/landing/google-workspace-reseller-jammu.json"
+  },
+  {
+    "key": "googleWorkspaceResellerSrinagar",
+    "containerId": "landing-google-workspace-reseller-srinagar",
+    "file": "assets/data/landing/google-workspace-reseller-srinagar.json"
+  },
+  {
+    "key": "awsResellerMumbai",
+    "containerId": "landing-aws-reseller-mumbai",
+    "file": "assets/data/landing/aws-reseller-mumbai.json"
+  },
+  {
+    "key": "awsResellerDelhi",
+    "containerId": "landing-aws-reseller-delhi",
+    "file": "assets/data/landing/aws-reseller-delhi.json"
+  },
+  {
+    "key": "awsResellerBangalore",
+    "containerId": "landing-aws-reseller-bangalore",
+    "file": "assets/data/landing/aws-reseller-bangalore.json"
+  },
+  {
+    "key": "awsResellerHyderabad",
+    "containerId": "landing-aws-reseller-hyderabad",
+    "file": "assets/data/landing/aws-reseller-hyderabad.json"
+  },
+  {
+    "key": "awsResellerChennai",
+    "containerId": "landing-aws-reseller-chennai",
+    "file": "assets/data/landing/aws-reseller-chennai.json"
+  },
+  {
+    "key": "awsResellerKolkata",
+    "containerId": "landing-aws-reseller-kolkata",
+    "file": "assets/data/landing/aws-reseller-kolkata.json"
+  },
+  {
+    "key": "awsResellerPune",
+    "containerId": "landing-aws-reseller-pune",
+    "file": "assets/data/landing/aws-reseller-pune.json"
+  },
+  {
+    "key": "awsResellerAhmedabad",
+    "containerId": "landing-aws-reseller-ahmedabad",
+    "file": "assets/data/landing/aws-reseller-ahmedabad.json"
+  },
+  {
+    "key": "awsIndia",
+    "containerId": "landing-aws",
+    "file": "assets/data/landing/aws.json"
+  },
+  {
+    "key": "awsCloudServices",
+    "containerId": "landing-aws-cloud-services",
+    "file": "assets/data/landing/aws-cloud-services.json"
+  },
+  {
+    "key": "awsHostingServices",
+    "containerId": "landing-aws-hosting-services",
+    "file": "assets/data/landing/aws-hosting-services.json"
+  },
+  {
+    "key": "awsEc2Services",
+    "containerId": "landing-aws-ec2-services",
+    "file": "assets/data/landing/aws-ec2-services.json"
+  },
+  {
+    "key": "awsS3Services",
+    "containerId": "landing-aws-s3-services",
+    "file": "assets/data/landing/aws-s3-services.json"
+  },
+  {
+    "key": "awsDatabaseServices",
+    "containerId": "landing-aws-database-services",
+    "file": "assets/data/landing/aws-database-services.json"
+  },
+  {
+    "key": "awsCloudMigrationServices",
+    "containerId": "landing-aws-cloud-migration-services",
+    "file": "assets/data/landing/aws-cloud-migration-services.json"
+  },
+  {
+    "key": "googleWorkspaceCostSavings",
+    "containerId": "landing-google-workspace-cost-savings",
+    "file": "assets/data/landing/google-workspace-cost-savings.json"
+  },
+  {
+    "key": "googleWorkspaceEnterprisePartner",
+    "containerId": "landing-google-workspace-enterprise-partner",
+    "file": "assets/data/landing/google-workspace-enterprise-partner.json"
+  },
+  {
+    "key": "googleWorkspaceZeroDowntimeMigration",
+    "containerId": "landing-google-workspace-zero-downtime-migration",
+    "file": "assets/data/landing/google-workspace-zero-downtime-migration.json"
+  }
+]

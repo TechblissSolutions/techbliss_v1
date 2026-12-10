@@ -1,0 +1,158 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fab fa-linkedin-in",
+    "eyebrow": "LinkedIn Automation Agency for Safe B2B Outreach",
+    "titleHtml": "The LinkedIn Automation <span class=\"landing-accent-text\">Agency</span> That Protects Your Account",
+    "subheading": "TechBliss Solutions is a LinkedIn automation agency helping B2B brands build a consistent pipeline of decision-maker conversations — through safe, personalised outreach and content strategy that stays well within LinkedIn's own limits, never risking your account for the sake of volume.",
+    "trustBadges": [
+      { "icon": "fas fa-shield-alt", "text": "Safe Outreach Limits" },
+      { "icon": "fas fa-bullseye", "text": "Job Title & Industry Targeting" },
+      { "icon": "fas fa-comments", "text": "Personalised Messaging" },
+      { "icon": "fas fa-sync-alt", "text": "CRM-Synced Pipeline" }
+    ],
+    "primaryCta": { "text": "Start LinkedIn Outreach", "href": "#contact", "icon": "fab fa-linkedin-in" },
+    "secondaryCta": { "text": "View Our Approach", "href": "#contact", "icon": "fas fa-file-alt" },
+    "stats": [
+      { "value": "B2B", "label": "Focused Outreach Strategy" },
+      { "value": "Safe", "label": "Human-Like Send Limits" },
+      { "value": "0", "label": "Generic Bulk Spam Messages" },
+      { "value": "Weekly", "label": "Pipeline Reporting" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Doing It Without Getting Restricted",
+    "title": "LinkedIn Automation Agency — Volume Without the Account Risk",
+    "text": "LinkedIn automation has a reputation problem, mostly earned by tools that blast hundreds of generic connection requests a day until the account gets restricted. TechBliss Solutions operates as a LinkedIn automation agency built around the opposite philosophy — realistic, human-like send volumes, genuinely personalised messaging based on the prospect's actual role and company, and a content strategy that makes the profile look credible enough that people actually accept the connection in the first place.",
+    "cards": [
+      { "icon": "fas fa-shield-alt", "title": "Why Aggressive Automation Backfires", "text": "LinkedIn actively monitors for behaviour patterns that look automated — sudden spikes in connection requests, identical message templates sent at scale, and unnatural activity timing all raise flags that can lead to temporary or permanent restrictions. We deliberately keep outreach volume within limits that mirror how an engaged professional would actually use LinkedIn." },
+      { "icon": "fas fa-user-check", "title": "Personalisation That Actually Reads as Personal", "text": "A connection request referencing the prospect's actual role, recent company news, or a genuinely relevant reason for connecting converts far better than a templated message. We build sequences with meaningful personalisation pulled from each prospect's profile." },
+      { "icon": "fas fa-pen-nib", "title": "Why Content Strategy Supports Outreach Success", "text": "A prospect who receives a connection request often checks the sender's profile before accepting. This is why our LinkedIn automation engagements typically pair outreach with a content calendar for the founder or sales team's personal profile." },
+      { "icon": "fas fa-sync-alt", "title": "Connecting Outreach to Your Sales Pipeline", "text": "We set up tracking so every accepted connection, reply, and qualified conversation gets logged into your existing sales pipeline, so LinkedIn outreach becomes a measurable channel." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Offer",
+    "title": "Our LinkedIn Automation Agency Services",
+    "items": [
+      { "icon": "fas fa-bullseye", "title": "Ideal Prospect Targeting", "text": "Job title, industry, seniority, and company size filters built using LinkedIn Sales Navigator to reach the right decision-makers." },
+      { "icon": "fas fa-user-plus", "title": "Safe Connection Automation", "text": "Human-like send volumes and timing patterns that stay well within safe limits to protect your account long-term." },
+      { "icon": "fas fa-comment-dots", "title": "Personalised Message Sequences", "text": "Multi-step follow-up sequences written around each prospect's actual role and context, not generic templates." },
+      { "icon": "fas fa-pen-nib", "title": "Personal Profile Content Strategy", "text": "Founder or sales team LinkedIn content built to make the profile look active and credible to prospects." },
+      { "icon": "fas fa-sync-alt", "title": "CRM & Pipeline Integration", "text": "Accepted connections and replies logged automatically into your existing CRM or sales tracking system." },
+      { "icon": "fas fa-filter", "title": "Reply Qualification & Handoff", "text": "Positive replies filtered and handed to your sales team promptly, so warm conversations don't go cold waiting." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "How We Price",
+    "title": "LinkedIn Automation Agency Engagement Options",
+    "text": "As your LinkedIn automation agency, we scope outreach campaigns to your target audience and volume — here's the general shape of our engagements.",
+    "plans": [
+      { "name": "Starter Outreach", "price": "₹25,000", "period": "month", "desc": "For businesses testing their first structured LinkedIn campaign", "features": ["1 sender profile managed", "Safe daily send limits", "Monthly reporting", "Email support"], "cta": { "text": "Start Here", "href": "#contact" } },
+      { "name": "Growth Outreach", "price": "₹50,000", "period": "month", "desc": "For businesses scaling qualified pipeline", "features": ["2-3 sender profiles managed", "Content calendar included", "CRM-synced reporting", "Bi-weekly reporting calls"], "featured": true, "featuredLabel": "Most Popular", "cta": { "text": "Choose Growth", "href": "#contact" } },
+      { "name": "Account-Based Outreach", "price": "Custom", "period": "", "desc": "For targeted multi-stakeholder campaigns within specific accounts", "features": ["Account-based targeting", "Multiple stakeholder sequences", "Dedicated account manager", "Weekly reporting"], "cta": { "text": "Talk to Sales", "href": "#contact" } },
+      { "name": "Project-Based", "price": "Custom", "period": "", "desc": "For a single campaign or product launch", "features": ["Scoped deliverables", "Fixed timeline", "One-time reporting", "No long-term contract"], "cta": { "text": "Get a Quote", "href": "#contact" } }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our LinkedIn Automation Agency Clients Have Achieved",
+    "items": [
+      { "value": "40%", "label": "Average Connection Acceptance Rate" },
+      { "value": "0", "label": "Account Restrictions Caused" },
+      { "value": "100+", "label": "Campaigns Managed" },
+      { "value": "Weekly", "label": "Pipeline Reporting" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What We Work With",
+    "title": "Platforms Our LinkedIn Automation Agency Integrates",
+    "items": [
+      { "icon": "fab fa-linkedin", "text": "LinkedIn Sales Navigator" },
+      { "icon": "fas fa-users-cog", "text": "CRM Systems" },
+      { "icon": "fas fa-comments", "text": "Outreach Sequencing Tools" },
+      { "icon": "fas fa-chart-bar", "text": "Pipeline Reporting" },
+      { "icon": "fas fa-pen-nib", "text": "Content Calendar Tools" },
+      { "icon": "fas fa-envelope", "text": "Email Follow-Up" },
+      { "icon": "fas fa-filter", "text": "Lead Qualification" },
+      { "icon": "fas fa-shield-alt", "text": "Account Safety Monitoring" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss as Their LinkedIn Automation Agency",
+    "text": "As a LinkedIn automation agency, we treat your account as an asset to protect, not a volume machine to exploit until it gets flagged. That discipline is exactly why our outreach converts better over the long run.",
+    "cta": { "text": "Start Outreach Safely", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-shield-alt", "title": "Account Safety First", "text": "Send volumes and timing kept within limits that protect your profile." },
+      { "icon": "fas fa-user-check", "title": "Genuine Personalisation", "text": "Messages reference real context, not just a first-name mail merge." },
+      { "icon": "fas fa-pen-nib", "title": "Content-Backed Credibility", "text": "Profile activity built to support higher acceptance rates." },
+      { "icon": "fas fa-bullseye", "title": "Precise B2B Targeting", "text": "Outreach focused on decision-makers who actually match your ICP." },
+      { "icon": "fas fa-sync-alt", "title": "CRM-Synced Reporting", "text": "Every reply and connection tracked back to your sales pipeline." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person strategy reviews across Delhi NCR, Noida, and Ghaziabad." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our LinkedIn Automation Agency Process",
+    "steps": [
+      { "title": "Define Ideal Prospect", "text": "As your LinkedIn automation agency, we build your ideal customer profile and targeting filters together." },
+      { "title": "Write Message Sequences", "text": "Personalised connection and follow-up messages are drafted and approved." },
+      { "title": "Launch Safe Outreach", "text": "Campaigns run within safe send limits, monitored continuously." },
+      { "title": "Track & Refine", "text": "Weekly reporting drives ongoing refinement of targeting and messaging." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries Our LinkedIn Automation Agency Supports",
+    "items": [
+      { "icon": "fas fa-building", "text": "B2B SaaS Companies" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-laptop-code", "text": "IT Services" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-truck", "text": "Logistics" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Reviews",
+    "title": "What Clients Say About Our LinkedIn Automation Services",
+    "items": [
+      { "quote": "We'd tried a cheap automation tool before that got our founder's account temporarily restricted. TechBliss's more conservative approach felt slower at first, but it's been running safely for months and actually books calls.", "name": "Ankur Bhatia", "role": "Founder, B2B SaaS Company, Gurugram" },
+      { "quote": "Pairing outreach with actual LinkedIn posts from our sales head made a visible difference in acceptance rates. Prospects mentioned recognising our content when they replied.", "name": "Meera Iyer", "role": "Sales Director, IT Services Firm, Noida" },
+      { "quote": "Having every reply automatically logged into our CRM meant our sales team never lost track of a warm conversation, which used to happen constantly with manual outreach.", "name": "Devesh Rana", "role": "VP Sales, Manufacturing Tech Company, Delhi NCR" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — LinkedIn Automation",
+    "items": [
+      { "question": "Is LinkedIn automation safe to use without getting my account restricted?", "answer": "LinkedIn automation is safe when done within reasonable daily connection and message limits that mimic natural human behaviour, using tools that respect LinkedIn's rate limits, rather than aggressive bulk automation that risks account restriction." },
+      { "question": "What is LinkedIn outreach automation used for?", "answer": "LinkedIn outreach automation is typically used to send personalised connection requests and follow-up messages to a targeted list of prospects based on job title, industry, or company size, streamlining the top of a B2B sales funnel." },
+      { "question": "Can LinkedIn automation work alongside LinkedIn ads?", "answer": "Yes, organic outreach automation and paid LinkedIn ads complement each other well — ads build broader awareness while personalised outreach targets specific high-value accounts directly, and the two can share the same targeting research." },
+      { "question": "How many connection requests can be sent per week safely?", "answer": "LinkedIn's own guidelines and typical safe practice suggest staying within a conservative weekly connection request limit to avoid triggering automated account restrictions, with exact safe thresholds varying by account age and activity history." },
+      { "question": "Does LinkedIn automation include content posting too?", "answer": "Yes, many LinkedIn automation strategies pair outreach automation with a content calendar for the founder or company page, since prospects are more likely to accept and respond to outreach from a profile that looks active and credible." },
+      { "question": "Do I need LinkedIn Sales Navigator for this to work?", "answer": "Sales Navigator significantly improves targeting precision through advanced filters, and we generally recommend it for serious B2B outreach, though basic campaigns can start without it depending on your targeting needs." },
+      { "question": "How long before LinkedIn automation generates qualified conversations?", "answer": "Given safe send limits, meaningful pipeline typically builds over 4-6 weeks as connection acceptance and reply rates compound, rather than producing an immediate flood of leads in the first few days." },
+      { "question": "Whose LinkedIn account is used for outreach — mine or an agency profile?", "answer": "Outreach is run through your own or your sales team's LinkedIn profiles, since prospects respond far better to a real person at your company than to an unfamiliar agency account." }
+    ]
+  },
+  "cta": {
+    "title": "Ready for LinkedIn Outreach That Doesn't Risk Your Account?",
+    "text": "Free strategy call with our LinkedIn automation agency team to review your ideal customer profile and build a safe, personalised outreach plan.",
+    "primaryCta": { "text": "Get a Free Strategy Call", "href": "#contact", "icon": "fab fa-linkedin-in" },
+    "secondaryCta": { "text": "Schedule Consultation", "href": "#contact", "icon": "fas fa-calendar-alt" }
+  },
+  "related": {
+    "title": "Explore Our Other TechBliss Services",
+    "items": [
+      { "icon": "fas fa-funnel-dollar", "text": "Lead Generation Company", "href": "lead-generation-company.html" },
+      { "icon": "fab fa-instagram", "text": "Social Media Management", "href": "social-media-management.html" },
+      { "icon": "fas fa-robot", "text": "AI Automation Agency", "href": "ai-automation-agency.html" },
+      { "icon": "fas fa-bullhorn", "text": "Digital Marketing Agency", "href": "digital-marketing-agency.html" },
+      { "icon": "fas fa-chart-line", "text": "Performance Marketing Agency", "href": "performance-marketing-agency.html" },
+      { "icon": "fas fa-search", "text": "SEO and AEO Agency", "href": "seo-aeo-agency.html" }
+    ]
+  }
+}

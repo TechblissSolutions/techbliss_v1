@@ -1,0 +1,477 @@
+﻿{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fas fa-sync-alt",
+    "eyebrow": "Microsoft 365 Renewal Support in Delhi",
+    "titleHtml": "Microsoft 365 <span class=\"landing-accent-text\">Renewal</span> Review in Delhi",
+    "subheading": "Delhi teams that scale headcount unevenly between projects and hiring cycles are exactly the profile most likely to be over-billed at Microsoft 365 renewal — carrying licenses for people who left months ago simply because nobody flagged it before the renewal date. TechBliss reviews every Delhi client's renewal against actual headcount before it bills, catching unused seats that a generic auto-renewal would have quietly charged for.",
+    "trustBadges": [
+      {
+        "icon": "fas fa-check-circle",
+        "text": "No Surprise Renewals"
+      },
+      {
+        "icon": "fas fa-search-dollar",
+        "text": "License Audit Included"
+      },
+      {
+        "icon": "fas fa-headset",
+        "text": "24/7 Support"
+      },
+      {
+        "icon": "fas fa-calendar-check",
+        "text": "Renewal Reminders"
+      }
+    ],
+    "primaryCta": {
+      "text": "Review My Renewal",
+      "href": "#contact",
+      "icon": "fas fa-search"
+    },
+    "secondaryCta": {
+      "text": "See Microsoft 365 Pricing",
+      "href": "../microsoft-365.html",
+      "icon": "fas fa-rupee-sign"
+    },
+    "stats": [
+      {
+        "value": "30%",
+        "label": "Average Seats Trimmed at Renewal"
+      },
+      {
+        "value": "24/7",
+        "label": "Renewal Support"
+      },
+      {
+        "value": "0",
+        "label": "Surprise Auto-Renewal Charges"
+      },
+      {
+        "value": "Delhi",
+        "label": "Delhi Coverage"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why Renewal Needs a Review",
+    "title": "Why Delhi Businesses Shouldn't Let Microsoft 365 Renewal Auto-Bill",
+    "text": "Delhi teams that scale headcount unevenly between projects and hiring cycles are exactly the profile most likely to be over-billed at Microsoft 365 renewal — carrying licenses for people who left months ago simply because nobody flagged it before the renewal date. TechBliss reviews every Delhi client's renewal against actual headcount before it bills, catching unused seats that a generic auto-renewal would have quietly charged for. A renewal review that understands your local business context catches the seat and tier mismatches a generic auto-renewal never will.",
+    "cards": [
+      {
+        "icon": "fas fa-user-minus",
+        "title": "Unused Seats Get Caught",
+        "text": "Former employees' licenses often sit active and billed for months after they've left — we catch these before your Microsoft 365 renewal locks them in for another year."
+      },
+      {
+        "icon": "fas fa-layer-group",
+        "title": "Tier Right-Sizing",
+        "text": "If your team's storage or security needs have changed, renewal is the moment to move tiers without waiting for a natural contract break."
+      },
+      {
+        "icon": "fas fa-bell",
+        "title": "Renewal Date Reminders",
+        "text": "We track your Microsoft 365 renewal date and reach out weeks in advance, not after the charge has already hit your card."
+      },
+      {
+        "icon": "fas fa-file-invoice-dollar",
+        "title": "Line-Item Billing Review",
+        "text": "Every renewal invoice gets checked against your actual active user count before it's approved."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Our Microsoft 365 Renewal Services",
+    "items": [
+      {
+        "icon": "fas fa-search",
+        "title": "Pre-Renewal License Audit",
+        "text": "We review active users, storage usage, and tier fit before your renewal date locks in another year of billing."
+      },
+      {
+        "icon": "fas fa-user-minus",
+        "title": "Inactive Seat Removal",
+        "text": "Licenses tied to former employees or unused departments get flagged and removed before renewal."
+      },
+      {
+        "icon": "fas fa-layer-group",
+        "title": "Tier Adjustment",
+        "text": "Upgrade or downgrade your Microsoft 365 tier at renewal based on actual usage, not guesswork."
+      },
+      {
+        "icon": "fas fa-calendar-check",
+        "title": "Renewal Date Tracking",
+        "text": "We track your exact renewal window and notify you well before any auto-charge occurs."
+      },
+      {
+        "icon": "fas fa-file-invoice-dollar",
+        "title": "Invoice Verification",
+        "text": "Every renewal invoice is checked line by line against your active seat count before approval."
+      },
+      {
+        "icon": "fas fa-headset",
+        "title": "24/7 Renewal Support",
+        "text": "Questions about a renewal charge or seat count get answered any time, not just during business hours."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Renewal Plans",
+    "title": "Microsoft 365 Plans We Manage at Renewal",
+    "text": "Renewal is the right time to re-evaluate your tier — here's what's available if your team's needs have changed since your last billing cycle.",
+    "plans": [
+      {
+        "name": "Business Basic",
+        "price": "₹167",
+        "period": "user/month",
+        "desc": "Web and mobile Office apps with Exchange, Teams, and SharePoint",
+        "features": [
+          "Web & mobile Office apps only",
+          "Exchange Online mailbox on your domain",
+          "Teams chat & meetings",
+          "1TB OneDrive per user"
+        ],
+        "cta": {
+          "text": "Renew at Basic",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Business Standard",
+        "price": "₹843",
+        "period": "user/month",
+        "desc": "Adds fully installed desktop Office apps for teams that need them",
+        "features": [
+          "Desktop Word, Excel, PowerPoint, Outlook",
+          "Access & Clipchamp (Windows)",
+          "Microsoft Loop",
+          "Everything in Business Basic"
+        ],
+        "featured": true,
+        "featuredLabel": "Most Popular",
+        "cta": {
+          "text": "Renew at Standard",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Business Premium",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "Desktop apps plus Intune, Defender for Business, and Entra ID P1",
+        "features": [
+          "Intune device management",
+          "Defender for Business",
+          "Entra ID P1 conditional access",
+          "Everything in Business Standard"
+        ],
+        "cta": {
+          "text": "Renew at Premium",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Enterprise E3",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "For organizations beyond the 300-user cap needing unlimited scale",
+        "features": [
+          "No user cap",
+          "Unlimited mailbox archiving",
+          "Data Loss Prevention",
+          "Dedicated account manager"
+        ],
+        "cta": {
+          "text": "Talk to Sales",
+          "href": "#contact"
+        }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Renewal Track Record",
+    "title": "What Our Microsoft 365 Renewal Reviews Have Saved",
+    "items": [
+      {
+        "value": "30%",
+        "label": "Average Seats Trimmed"
+      },
+      {
+        "value": "500+",
+        "label": "Renewals Reviewed"
+      },
+      {
+        "value": "0",
+        "label": "Missed Renewal Deadlines"
+      },
+      {
+        "value": "24/7",
+        "label": "Renewal Support"
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "Covered at Renewal",
+    "title": "Apps Included Through Your Microsoft 365 Renewal",
+    "items": [
+      {
+        "icon": "fas fa-envelope",
+        "text": "Outlook"
+      },
+      {
+        "icon": "fas fa-hdd",
+        "text": "OneDrive"
+      },
+      {
+        "icon": "fas fa-file-word",
+        "text": "Word"
+      },
+      {
+        "icon": "fas fa-file-excel",
+        "text": "Excel"
+      },
+      {
+        "icon": "fas fa-video",
+        "text": "Teams"
+      },
+      {
+        "icon": "fas fa-calendar-alt",
+        "text": "Calendar"
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "text": "Purview"
+      },
+      {
+        "icon": "fas fa-users-cog",
+        "text": "Admin Center"
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Trust TechBliss With Their Microsoft 365 Renewal",
+    "text": "Most Microsoft 365 renewal charges go through without a second look because nobody's job is to catch them. We make it our job — reviewing every renewal before it bills, not after.",
+    "cta": {
+      "text": "Schedule a Renewal Review",
+      "href": "#contact"
+    },
+    "items": [
+      {
+        "icon": "fas fa-search-dollar",
+        "title": "Pre-Renewal Audits",
+        "text": "Every renewal is checked against actual active users before it processes."
+      },
+      {
+        "icon": "fas fa-user-minus",
+        "title": "Unused Seat Recovery",
+        "text": "Former employees' licenses get caught and removed before they renew for another year."
+      },
+      {
+        "icon": "fas fa-bell",
+        "title": "Advance Reminders",
+        "text": "We flag your upcoming Microsoft 365 renewal date weeks ahead, not after the charge."
+      },
+      {
+        "icon": "fas fa-clock",
+        "title": "24/7 Renewal Support",
+        "text": "Billing questions get answered any time, not just business hours."
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "title": "Based in East Delhi, Active Across Delhi",
+        "text": "Based in East Delhi with dedicated remote-first support for Delhi clients across Connaught Place, Nehru Place, and the Okhla Industrial Area, not just an offshore ticket queue."
+      },
+      {
+        "icon": "fas fa-comments",
+        "title": "One Point of Contact",
+        "text": "A dedicated account contact who already knows your license history."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How It Works",
+    "title": "Our Microsoft 365 Renewal Review Process",
+    "steps": [
+      {
+        "title": "Renewal Date Flagged",
+        "text": "We track your upcoming renewal and reach out weeks before the auto-charge date."
+      },
+      {
+        "title": "License & Usage Audit",
+        "text": "Active users, storage usage, and tier fit are reviewed against your current invoice."
+      },
+      {
+        "title": "Adjustments Made",
+        "text": "Unused seats removed, tiers adjusted, before the renewal locks in for another cycle."
+      },
+      {
+        "title": "Renewal Confirmed",
+        "text": "You approve the final seat count and tier before anything is billed."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Businesses We Support at Microsoft 365 Renewal in Delhi",
+    "items": [
+      {
+        "icon": "fas fa-balance-scale",
+        "text": "Legal & Consulting Firms"
+      },
+      {
+        "icon": "fas fa-microchip",
+        "text": "IT & Electronics Traders"
+      },
+      {
+        "icon": "fas fa-shipping-fast",
+        "text": "Export & Manufacturing Units"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "Corporate Head Offices"
+      },
+      {
+        "icon": "fas fa-landmark",
+        "text": "Government-Adjacent Agencies"
+      },
+      {
+        "icon": "fas fa-store",
+        "text": "Wholesale & Retail Trading"
+      },
+      {
+        "icon": "fas fa-briefcase",
+        "text": "Chartered Accountancy Firms"
+      },
+      {
+        "icon": "fas fa-globe",
+        "text": "Import-Export Trading Houses"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Delhi Clients Say About Our Microsoft 365 Renewal Reviews",
+    "items": [
+      {
+        "quote": "Four Business Standard licenses from a finished export order were still active at renewal. TechBliss caught it before the charge.",
+        "name": "Deepak Anand",
+        "role": "Finance Manager, Export Company, Okhla"
+      },
+      {
+        "quote": "Our Nehru Place office adds and drops sales staff constantly. The renewal audit is now part of how we manage headcount.",
+        "name": "Priyanka Malhotra",
+        "role": "HR Lead, IT Trading Firm, Nehru Place"
+      },
+      {
+        "quote": "As a small consulting practice near CP, the tier downgrade recommended at renewal genuinely fit our team size.",
+        "name": "Nikhil Bhargava",
+        "role": "Founder, Consulting Practice, Connaught Place"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Microsoft 365 Renewal — Delhi",
+    "items": [
+      {
+        "question": "Does Microsoft 365 renewal happen automatically?",
+        "answer": "Yes, by default Microsoft 365 renewal auto-bills your saved payment method for the same seat count and tier as your last cycle unless you review and adjust it beforehand."
+      },
+      {
+        "question": "Can I reduce my seat count before Microsoft 365 renewal?",
+        "answer": "Yes, removing licenses for former employees or unused accounts before your renewal date prevents them from being billed for another cycle."
+      },
+      {
+        "question": "How far in advance should I review my Microsoft 365 renewal?",
+        "answer": "We recommend reviewing at least 3-4 weeks before your renewal date, giving enough time to audit usage and make seat or tier adjustments before the auto-charge processes."
+      },
+      {
+        "question": "Can I change my Microsoft 365 tier at renewal?",
+        "answer": "Yes, renewal is a natural checkpoint to upgrade or downgrade your tier based on how your storage and security needs have changed over the past year."
+      },
+      {
+        "question": "What happens if I miss my Microsoft 365 renewal review?",
+        "answer": "The renewal will auto-process at your existing seat count and tier, which often means paying for licenses or storage you no longer need."
+      },
+      {
+        "question": "Do you send reminders before Microsoft 365 renewal dates?",
+        "answer": "Yes, we track your renewal date and reach out with plenty of notice so there's time to make adjustments before anything bills."
+      },
+      {
+        "question": "Can TechBliss manage my Microsoft 365 renewal if I didn't buy through you originally?",
+        "answer": "Yes, we can take over renewal management and billing support for existing Microsoft 365 accounts regardless of who originally set them up."
+      },
+      {
+        "question": "Is there a fee for a Microsoft 365 renewal review?",
+        "answer": "The renewal audit itself is part of our ongoing support — we review usage and flag savings opportunities as part of managing your account."
+      },
+      {
+        "question": "Do you offer in-person Microsoft 365 setup visits in Delhi?",
+        "answer": "Yes, for Delhi clients across Connaught Place, Nehru Place, and Okhla Industrial Area, we can schedule in-person onboarding and admin center walkthroughs in addition to remote support."
+      },
+      {
+        "question": "Do you support export and trading businesses with international clients?",
+        "answer": "Yes, export and trading businesses are a large part of our Delhi client base, and we regularly configure OneDrive sharing and Purview retention policies for teams working with overseas partners and compliance reviewers."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Don't Let Your Delhi Microsoft 365 Renewal Auto-Bill Unchecked",
+    "text": "Get a free pre-renewal audit — we'll flag unused seats and tier mismatches before your next charge.",
+    "primaryCta": {
+      "text": "Get a Free Renewal Audit",
+      "href": "#contact",
+      "icon": "fas fa-search-dollar"
+    },
+    "secondaryCta": {
+      "text": "See Microsoft 365 Pricing",
+      "href": "../microsoft-365.html",
+      "icon": "fas fa-rupee-sign"
+    }
+  },
+  "related": {
+    "title": "Explore Microsoft 365 Renewal in Other Cities",
+    "items": [
+      {
+        "icon": "fas fa-store",
+        "text": "Microsoft 365 Plans (All India)",
+        "href": "../microsoft-365.html"
+      },
+      {
+        "icon": "fab fa-google",
+        "text": "Google Workspace Renewal (All India)",
+        "href": "../google-workspace-renewal.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Microsoft 365 Renewal in Noida",
+        "href": "microsoft-365-renewal-noida.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Microsoft 365 Renewal in Gurgaon",
+        "href": "microsoft-365-renewal-gurgaon.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Microsoft 365 Renewal in Ghaziabad",
+        "href": "microsoft-365-renewal-ghaziabad.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Microsoft 365 Renewal in East Delhi",
+        "href": "microsoft-365-renewal-east-delhi.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Microsoft 365 Renewal in Mumbai",
+        "href": "microsoft-365-renewal-mumbai.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Microsoft 365 Renewal in Bangalore",
+        "href": "microsoft-365-renewal-bangalore.html"
+      }
+    ]
+  }
+}

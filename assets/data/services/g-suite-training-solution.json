@@ -1,0 +1,47 @@
+{
+  "name": "G-Suite Training",
+  "containerId": "g-suite-training-container",
+  "image": "assets/img/products/g-suite-training.jpeg",
+  "overview": "General onboarding gets people using Gmail and Docs at a basic level; this training goes further into the features most employees never discover on their own — Sheets formulas and pivot tables, Docs version history and approval workflows, Meet's breakout rooms and recording options. It's built specifically for teams that already have Google Workspace running and want people actually using its full capability, not a repeat of the general software orientation.",
+  "additionalInfo": "Sessions are organized by role rather than by app — what a finance team needs from Sheets is different from what a marketing team needs from Slides, so training time goes toward what's actually relevant to each group instead of a one-size walkthrough of every feature.",
+  "keyBenefits": [
+    "Boost Productivity – Train employees to maximize Google Workspace tools.",
+    "Customized Training – Tailored sessions to fit your business needs.",
+    "Enhanced Collaboration – Learn how to efficiently use Docs, Sheets, and Meet.",
+    "Improved Security – Train teams on Google Workspace security best practices.",
+    "Flexible Learning – Online, on-premise, and hybrid training options available."
+  ],
+  "keyFeatures": [
+    "Comprehensive Google Workspace Training – 60+ Modules",
+    "Gmail, Google Drive, Docs, Sheets, and Meet Training",
+    "Security & Compliance Best Practices",
+    "Customized Learning Paths for Different Roles",
+    "24/7 Support & Assistance for Users"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Seamless Adoption",
+      "text": "Ensure smooth transition and adoption of Google Workspace tools in your business."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Maximized Efficiency",
+      "text": "Enable employees to work smarter with expert training on G-Suite applications."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What does the G-Suite training program cover?",
+      "answer": "The deeper features of Gmail, Drive, Docs, Sheets, and Meet that most self-taught users never find on their own — advanced formulas, workflow automation within Docs and Sheets, and Meet's less obvious controls."
+    },
+    {
+      "question": "Is the training suitable for beginners?",
+      "answer": "This program assumes basic familiarity already exists — for teams brand new to Google Workspace, general onboarding under our Employee Training service is the better starting point."
+    },
+    {
+      "question": "Can the training be customized for our business needs?",
+      "answer": "Yes, sessions are organized by department and role, since a sales team and an accounting team get value out of very different parts of the same toolset."
+    }
+  ]
+}

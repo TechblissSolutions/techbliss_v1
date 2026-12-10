@@ -1,0 +1,205 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Google Workspace Enterprise Plus",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Enterprise Plus</span> for Large Organizations With Serious Compliance Needs",
+    "subheading": "Storage as needed, Meet calls for up to 1,000 participants, Data Loss Prevention, S/MIME encryption, and the full Vault compliance suite — provisioned and supported by TechBliss Solutions, an authorized Google Workspace reseller in India.",
+    "trustBadges": [
+      { "icon": "fas fa-infinity", "text": "Storage As Needed" },
+      { "icon": "fas fa-users", "text": "1,000-Participant Meet" },
+      { "icon": "fas fa-shield-virus", "text": "Data Loss Prevention" },
+      { "icon": "fas fa-user-tie", "text": "Dedicated Account Manager" }
+    ],
+    "primaryCta": { "text": "Talk to a Licensing Specialist", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "1,000", "label": "Meet Participants" },
+      { "value": "DLP", "label": "Data Loss Prevention" },
+      { "value": "Custom", "label": "Pricing, Quoted Directly" },
+      { "value": "24/7", "label": "Admin Support" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who Enterprise Plus Is For",
+    "title": "Google Workspace Enterprise Plus: Full Compliance and Scale for Large Organizations",
+    "text": "Enterprise Plus is the tier organizations move to once headcount, regulatory exposure, or client contracts demand controls that Business Plus simply doesn't offer — storage that scales with the organization rather than a fixed per-user cap, Meet calls large enough for company-wide town halls, Data Loss Prevention rules that block sensitive data from leaving the domain, and S/MIME encryption for regulated email. Because Enterprise Plus pricing depends on seat count, storage needs, and add-ons negotiated per organization, Google (and TechBliss, as your reseller) quotes it directly rather than publishing a flat per-user rate — we'll size and quote it against your actual headcount and compliance requirements rather than a generic number.",
+    "cards": [
+      {
+        "icon": "fas fa-infinity",
+        "title": "Storage As Needed",
+        "text": "Pooled storage that scales with your organization rather than a fixed per-user allocation, sized to your actual usage patterns."
+      },
+      {
+        "icon": "fas fa-users",
+        "title": "1,000-Participant Meet Calls",
+        "text": "Company-wide town halls, large training sessions, and client webinars without hitting a participant cap."
+      },
+      {
+        "icon": "fas fa-shield-virus",
+        "title": "Data Loss Prevention (DLP)",
+        "text": "Rules that automatically detect and block sensitive data — financial records, PII, client contracts — from leaving your domain via Gmail or Drive."
+      },
+      {
+        "icon": "fas fa-lock",
+        "title": "S/MIME Encryption & Full Vault",
+        "text": "S/MIME for regulated outbound email plus the complete Vault suite for eDiscovery, legal hold, and audit across every workspace app."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What's Included",
+    "title": "Everything Provisioned With Your Enterprise Plus License",
+    "items": [
+      { "icon": "fas fa-user-tie", "title": "Dedicated Account Manager", "text": "One named contact who understands your domain, compliance requirements, and rollout history end to end." },
+      { "icon": "fas fa-exchange-alt", "title": "Enterprise-Scale Migration", "text": "Hundreds to thousands of mailboxes, shared drives, and calendars migrated in coordinated phases with rollback plans at each stage." },
+      { "icon": "fas fa-shield-virus", "title": "DLP Policy Configuration", "text": "Data Loss Prevention rules configured against your actual sensitive-data categories, not generic out-of-the-box templates." },
+      { "icon": "fas fa-lock", "title": "S/MIME & Encryption Setup", "text": "S/MIME certificates and encrypted mail flow configured for teams handling regulated or client-confidential communication." },
+      { "icon": "fas fa-shield-alt", "title": "Full Vault & Legal Hold", "text": "Retention policies, legal holds, and audit search configured across Gmail, Drive, Chat, Meet, and Voice." },
+      { "icon": "fas fa-headset", "title": "24/7 Priority Support", "text": "Enterprise-tier response times for admin console issues, security incidents, and account access problems." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Enterprise Plus Pricing",
+    "title": "Google Workspace Enterprise Plus Pricing — Quoted Directly",
+    "text": "Enterprise Plus doesn't have a flat published per-user rate because pricing depends on seat count, storage, and compliance add-ons negotiated per organization. Talk to TechBliss as your reseller for a custom quote sized to your actual headcount, rather than guessing from a generic number.",
+    "plans": [
+      {
+        "name": "Business Plus",
+        "price": "₹1,380",
+        "period": "user/month",
+        "desc": "For teams that need Vault eDiscovery and endpoint management",
+        "features": ["5 TB storage per user", "Vault for eDiscovery", "Advanced endpoint management", "Meet attendance tracking"],
+        "cta": { "text": "See Business Plus", "href": "google-workspace-business-plus.html" }
+      },
+      {
+        "name": "Enterprise Plus",
+        "price": "Custom",
+        "period": "Contact us",
+        "desc": "This plan — for large organizations needing full compliance controls",
+        "features": ["Storage as needed", "Up to 1,000 Meet participants", "DLP & S/MIME encryption", "Dedicated account manager"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Talk to Sales", "href": "#contact" }
+      },
+      {
+        "name": "Business Standard",
+        "price": "₹738",
+        "period": "user/month",
+        "desc": "For growing teams that have outgrown basic storage",
+        "features": ["2 TB storage per user", "Meet recording included", "Up to 150 participants", "eSignature & Gemini included"],
+        "cta": { "text": "See Business Standard", "href": "google-workspace-business-standard.html" }
+      },
+      {
+        "name": "Business Starter",
+        "price": "₹144",
+        "period": "user/month",
+        "desc": "For small teams just starting their first business domain",
+        "features": ["30 GB storage per user", "Gmail with custom domain", "Meet for up to 100 participants", "Standard admin console"],
+        "cta": { "text": "Compare Starter", "href": "google-workspace-comparison.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Enterprise Plus Clients Have Achieved With TechBliss",
+    "items": [
+      { "value": "1,000", "label": "Max Meet Participants Supported" },
+      { "value": "100%", "label": "Domains Kept Live During Cutover" },
+      { "value": "0", "label": "Missed Legal Hold Requests" },
+      { "value": "24/7", "label": "Priority Admin Support" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Features Bundled Into Enterprise Plus",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Gmail + S/MIME" },
+      { "icon": "fas fa-hdd", "text": "Drive (Storage as Needed)" },
+      { "icon": "fas fa-shield-virus", "text": "DLP" },
+      { "icon": "fas fa-shield-alt", "text": "Full Vault Suite" },
+      { "icon": "fas fa-video", "text": "Meet (1,000 Participants)" },
+      { "icon": "fas fa-mobile-alt", "text": "Advanced Endpoint Mgmt" },
+      { "icon": "fas fa-magic", "text": "Gemini" },
+      { "icon": "fas fa-user-tie", "text": "Dedicated Account Manager" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Large Organizations Choose TechBliss for Enterprise Plus",
+    "text": "Enterprise Plus rollouts involve more moving parts than a standard migration — phased mailbox cutovers, DLP policy design, and compliance sign-off from legal or security teams. As your Google Workspace reseller, we manage that complexity with a named account manager rather than a rotating support queue.",
+    "cta": { "text": "Start Your Migration", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-certificate", "title": "Authorized Reseller Status", "text": "Enterprise Plus licenses provisioned directly through Google's partner program, quoted transparently against your headcount." },
+      { "icon": "fas fa-user-tie", "title": "Dedicated Account Manager", "text": "One named contact for licensing, compliance questions, and escalations, not a support ticket queue." },
+      { "icon": "fas fa-shield-virus", "title": "DLP Designed Around Your Data", "text": "Data Loss Prevention rules built around your actual sensitive-data categories, not a generic template." },
+      { "icon": "fas fa-tasks", "title": "Phased Migration Planning", "text": "Large mailbox counts migrated in coordinated phases with rollback checkpoints, not a single risky cutover." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person planning sessions across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-headset", "title": "24/7 Priority Support", "text": "Enterprise-tier response times for admin console issues and security incidents around the clock." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Enterprise Plus Onboarding Process",
+    "steps": [
+      { "title": "Compliance & Scale Assessment", "text": "We review headcount, storage needs, DLP requirements, and encryption obligations to scope your custom quote." },
+      { "title": "DLP & Domain Configuration", "text": "MX, SPF, DKIM, DMARC, DLP rules, and S/MIME certificates configured and verified before rollout." },
+      { "title": "Phased Migration & Go-Live", "text": "Mailboxes and drives migrated in coordinated phases with rollback checkpoints at each stage." },
+      { "title": "Training & Dedicated Support", "text": "Admin and staff training delivered, followed by 24/7 priority support through a dedicated account manager." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Fit Enterprise Plus",
+    "items": [
+      { "icon": "fas fa-university", "text": "Financial Services" },
+      { "icon": "fas fa-hospital", "text": "Healthcare & Pharma" },
+      { "icon": "fas fa-gavel", "text": "Legal & Compliance" },
+      { "icon": "fas fa-industry", "text": "Large Manufacturing" },
+      { "icon": "fas fa-building", "text": "Enterprise & Conglomerates" },
+      { "icon": "fas fa-graduation-cap", "text": "Large Education Groups" },
+      { "icon": "fas fa-truck", "text": "Logistics at Scale" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services Firms" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Enterprise Plus, Set Up by TechBliss",
+    "items": [
+      { "quote": "We needed DLP rules that actually understood our client contract formats, not a generic template. TechBliss built that out with us before our compliance team signed off.", "name": "Vikram Sethi", "role": "Head of IT, Delhi NCR" },
+      { "quote": "Migrating over a thousand mailboxes sounded like a disaster waiting to happen. TechBliss phased it across two weekends with rollback plans and nothing broke.", "name": "Anjali Rastogi", "role": "CIO, Noida" },
+      { "quote": "Having one dedicated account manager instead of a rotating support queue has made all the difference during our Enterprise Plus renewal negotiations.", "name": "Manoj Tandon", "role": "Director of Operations, Ghaziabad" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Enterprise Plus",
+    "items": [
+      { "question": "How much does Google Workspace Enterprise Plus cost?", "answer": "Enterprise Plus doesn't have a flat published per-user price — it's quoted based on seat count, storage needs, and compliance add-ons. Contact TechBliss as your reseller for a custom quote." },
+      { "question": "How many participants can join a Meet call on Enterprise Plus?", "answer": "Enterprise Plus supports Google Meet calls with up to 1,000 participants, along with noise cancellation and attendance tracking." },
+      { "question": "Does Enterprise Plus include Data Loss Prevention (DLP)?", "answer": "Yes, Enterprise Plus includes DLP rules that automatically detect and block sensitive data, such as financial records or client PII, from leaving your domain." },
+      { "question": "What is S/MIME and does Enterprise Plus include it?", "answer": "S/MIME is an email encryption and digital signature standard. Enterprise Plus supports S/MIME for organizations handling regulated or highly sensitive outbound email." },
+      { "question": "How much storage does Enterprise Plus provide?", "answer": "Enterprise Plus provides storage as needed rather than a fixed per-user cap, scaled to your organization's actual usage rather than a flat allocation." },
+      { "question": "How is Enterprise Plus different from Business Plus?", "answer": "Enterprise Plus adds DLP, S/MIME encryption, 1,000-participant Meet calls, storage as needed, and a dedicated account manager — none of which are included in Business Plus's fixed 5 TB per-user plan." },
+      { "question": "Do we get a dedicated account manager with Enterprise Plus?", "answer": "Yes, Enterprise Plus includes a dedicated account manager as your single point of contact for licensing, compliance questions, and support escalations." },
+      { "question": "How long does an Enterprise Plus migration typically take?", "answer": "Large-scale Enterprise Plus migrations are typically phased across multiple weekends depending on mailbox count, with rollback checkpoints at each stage rather than a single risky cutover." },
+      { "question": "Do you support Enterprise Plus clients outside Delhi NCR?", "answer": "Yes, while we're based in East Delhi and work closely with clients across Delhi NCR, Noida, and Ghaziabad, our Enterprise Plus support is remote-first and available to organizations anywhere in India." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Talk Through a Custom Enterprise Plus Quote?",
+    "text": "Get a free compliance and scale assessment for Enterprise Plus from a Google Workspace reseller that answers the phone — no obligation, just a clear, custom quote.",
+    "primaryCta": { "text": "Talk to a Licensing Specialist", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare Workspace Plans", "href": "google-workspace-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Other Google Workspace Plans & Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "Compare All Workspace Plans", "href": "google-workspace-comparison.html" },
+      { "icon": "fas fa-rupee-sign", "text": "Google Workspace Pricing", "href": "google-workspace-pricing.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-hdd", "text": "Business Standard (2TB & Gemini)", "href": "google-workspace-business-standard.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Plus (5TB & Vault)", "href": "google-workspace-business-plus.html" },
+      { "icon": "fas fa-sync-alt", "text": "Google Workspace Renewal", "href": "google-workspace-renewal.html" }
+    ]
+  }
+}

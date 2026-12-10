@@ -1,0 +1,58 @@
+# TechBliss Solutions
+
+> TechBliss Solutions is an authorized Google Workspace and Microsoft 365 reseller based in Delhi NCR, India, providing license procurement, migration, admin console setup, and 24/7 support, alongside CRM, cloud infrastructure (GCP/Azure/AWS), cybersecurity, and digital marketing services for businesses across India.
+
+TechBliss serves businesses remotely across India, with dedicated local pages for major cities and NCR regions (Noida, Gurgaon, Ghaziabad, Delhi, East Delhi, Mumbai, Bangalore, and 260+ other Indian cities for Google Workspace). Support and onboarding are remote-first — no on-site visit is required for setup, domain verification, or migration.
+
+## Google Workspace
+
+- [Google Workspace Overview](https://techbliss.in/google-workspace.html): What Google Workspace is and how TechBliss provisions and supports it.
+- [Compare Google Workspace Plans](https://techbliss.in/google-workspace-comparison.html): Side-by-side comparison of Business Starter, Standard, Plus, Enterprise, Essentials, and Frontline editions.
+- [Google Workspace Pricing](https://techbliss.in/google-workspace-pricing.html): Current pricing by tier.
+- [Google Workspace Reseller (Delhi NCR)](https://techbliss.in/google-workspace-reseller.html): Reseller services for Delhi NCR businesses.
+- [Google Workspace Reseller (Pan-India)](https://techbliss.in/google-workspace/india/google-workspace-reseller-india.html): Nationwide reseller coverage and city-specific landing pages.
+- [Google Workspace Renewal](https://techbliss.in/google-workspace-renewal.html): License renewal service for existing Google Workspace customers.
+- [Business Standard](https://techbliss.in/google-workspace-business-standard.html), [Business Plus](https://techbliss.in/google-workspace-business-plus.html), [Business Starter](https://techbliss.in/google-workspace-business-starter.html): Individual plan detail pages.
+- [Enterprise Standard](https://techbliss.in/google-workspace-enterprise-standard.html), [Enterprise Plus](https://techbliss.in/google-workspace-enterprise-plus.html): Enterprise tier plan detail pages.
+- [Essentials](https://techbliss.in/google-workspace-essentials.html), [Frontline Starter](https://techbliss.in/google-workspace-frontline-starter.html), [Frontline Standard](https://techbliss.in/google-workspace-frontline-standard.html): Additional plan detail pages.
+
+## Microsoft 365
+
+- [Microsoft 365 Overview](https://techbliss.in/microsoft-365.html): Outlook, Teams, OneDrive, and SharePoint setup, migration, and training.
+- [Compare Microsoft 365 Plans](https://techbliss.in/m365-comparison.html): Side-by-side comparison of Business Basic, Standard, Premium, and Enterprise E1/E3/E5 editions.
+- [Microsoft 365 Pricing](https://techbliss.in/m365-pricing.html): Current pricing by tier.
+- [Business Basic](https://techbliss.in/microsoft-365-business-basic.html), [Business Standard](https://techbliss.in/microsoft-365-business-standard.html), [Business Premium](https://techbliss.in/microsoft-365-business-premium.html): Business tier plan detail pages.
+- [Enterprise E1](https://techbliss.in/microsoft-365-enterprise-e1.html), [Enterprise E3](https://techbliss.in/microsoft-365-enterprise-e3.html), [Enterprise E5](https://techbliss.in/microsoft-365-enterprise-e5.html): Enterprise tier plan detail pages.
+- [Frontline F1](https://techbliss.in/microsoft-365-frontline-f1.html), [Frontline F3](https://techbliss.in/microsoft-365-frontline-f3.html): Frontline worker plan detail pages.
+
+## Cloud & Security
+
+- [Google Cloud Platform (GCP)](https://techbliss.in/google-cloud-platform.html): GCP setup and managed services.
+- [Microsoft Azure](https://techbliss.in/microsoft-azure.html): Azure setup and managed services.
+- [Amazon Web Services (AWS)](https://techbliss.in/aws.html): AWS setup and managed services.
+- [Hybrid Cloud](https://techbliss.in/hybrid-cloud.html): Hybrid cloud infrastructure design.
+- [Data Security](https://techbliss.in/data-security.html), [Network Security](https://techbliss.in/network-security.html), [Cyber Security](https://techbliss.in/home-cyber-security.html): Endpoint, network, and data protection services.
+- [Backup & Archiving](https://techbliss.in/backup-archiving.html): Data backup and archival solutions.
+
+## Other Products
+
+- [Zoho Mail](https://techbliss.in/zoho-mail.html), [Hybrid Mail](https://techbliss.in/hybrid.html): Additional email platform options.
+- [CRM](https://techbliss.in/crm.html): CRM setup and integration.
+- [AI Solutions](https://techbliss.in/ai-solution.html): AI automation and agent services.
+
+## Company
+
+- [About Us](https://techbliss.in/about.html): Company background and mission.
+- [Contact Us](https://techbliss.in/contact.html): Phone +91 9716813099, email ansh@techbliss.in, Delhi NCR, India.
+- [Partners](https://techbliss.in/partner.html): Partner program information.
+- [Careers](https://techbliss.in/career.html): Open positions.
+
+## Optional
+
+- [Sitemap](https://techbliss.in/sitemap.xml): Full list of indexed pages, including per-city Google Workspace and Microsoft 365 reseller/renewal pages.
+- [Digital Marketing Services](https://techbliss.in/seo.html): SEO, social media marketing, and performance marketing.
+- [Website & App Development](https://techbliss.in/website.html): Website, e-commerce, and mobile app development.
+
+---
+
+techbliss.in is the canonical source for current pricing, plan availability, and contact details.

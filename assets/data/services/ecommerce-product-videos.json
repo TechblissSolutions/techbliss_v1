@@ -1,0 +1,47 @@
+{
+  "name": "E-Commerce & Product Videos",
+  "containerId": "ecommerce-product-container",
+  "image": "assets/img/products/ecommerce-product-videos.jpeg",
+  "overview": "A product photo shows what something looks like; a product video answers the questions a photo can't — how big is it actually, how does the zipper work, what does it sound like when it turns on. These videos are built to close that information gap on a listing page, formatted to each platform's specific requirements (Amazon, Flipkart, Shopify all have different aspect ratio and length constraints), since a video that gets rejected for the wrong format helps nobody.",
+  "additionalInfo": "The goal is reducing purchase hesitation, not winning a design award — a clear, well-lit demo that answers the obvious questions about size, function, and quality usually converts better than an artistically shot video that looks impressive but doesn't actually show what a buyer needs to see before clicking purchase.",
+  "keyBenefits": [
+    "Boost Sales – High-quality videos increase purchase confidence and conversions.",
+    "Professional Presentation – Showcase product features with engaging visuals.",
+    "Multi-Platform Optimization – Designed for e-commerce sites, social media, and ads.",
+    "Engaging & Informative – Help customers make informed buying decisions.",
+    "SEO & Engagement Boost – Optimized videos improve search rankings and reach."
+  ],
+  "keyFeatures": [
+    "Product Showcase & Explainer Videos",
+    "360° Product Views & Demo Videos",
+    "Amazon, Flipkart & Shopify Optimized Content",
+    "Social Media & Video Ads Production",
+    "High-Definition Cinematic Editing & Motion Graphics"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "High-Quality Visual Storytelling",
+      "text": "Engaging and dynamic product videos that capture customer attention and drive conversions."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Optimized for e-Commerce Platforms",
+      "text": "Videos tailored for Amazon, Flipkart, Shopify, and social media for maximum impact."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do product videos help increase sales?",
+      "answer": "They answer the practical questions a photo can't — actual size, how something functions, build quality — which is exactly what reduces the hesitation that stops someone from completing a purchase."
+    },
+    {
+      "question": "Can you create videos for different e-commerce platforms?",
+      "answer": "Yes — Amazon, Flipkart, and Shopify each have different format and length requirements, and videos are produced to match the specific platform they're going on."
+    },
+    {
+      "question": "Do you provide 360-degree product video production?",
+      "answer": "Yes, particularly useful for products where shape and detail from every angle matters to a buying decision — furniture and jewelry are common examples."
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fas fa-sync-alt",
+    "eyebrow": "Google Workspace Renewal Support in East Delhi",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Renewal</span> Review in East Delhi",
+    "subheading": "Being based in East Delhi means renewal reviews for local clients aren't limited to an email or a call — we can walk into a retail store in Preet Vihar or a clinic in Mayur Vihar and go through the actual license list with whoever handles the books. That in-person option catches things a remote-only review sometimes misses, like a staff member who left three months ago but whose Gmail login the owner didn't think to mention.",
+    "trustBadges": [
+      {
+        "icon": "fas fa-check-circle",
+        "text": "No Surprise Renewals"
+      },
+      {
+        "icon": "fas fa-search-dollar",
+        "text": "License Audit Included"
+      },
+      {
+        "icon": "fas fa-headset",
+        "text": "24/7 Support"
+      },
+      {
+        "icon": "fas fa-calendar-check",
+        "text": "Renewal Reminders"
+      }
+    ],
+    "primaryCta": {
+      "text": "Review My Renewal",
+      "href": "#contact",
+      "icon": "fas fa-search"
+    },
+    "secondaryCta": {
+      "text": "See Workspace Pricing",
+      "href": "../google-workspace-pricing.html",
+      "icon": "fas fa-rupee-sign"
+    },
+    "stats": [
+      {
+        "value": "30%",
+        "label": "Average Seats Trimmed at Renewal"
+      },
+      {
+        "value": "24/7",
+        "label": "Renewal Support"
+      },
+      {
+        "value": "0",
+        "label": "Surprise Auto-Renewal Charges"
+      },
+      {
+        "value": "East",
+        "label": "East Delhi & Wider NCR Coverage"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why Renewal Needs a Review",
+    "title": "Why East Delhi Businesses Shouldn't Let Google Workspace Renewal Auto-Bill",
+    "text": "Being based in East Delhi means renewal reviews for local clients aren't limited to an email or a call — we can walk into a retail store in Preet Vihar or a clinic in Mayur Vihar and go through the actual license list with whoever handles the books. That in-person option catches things a remote-only review sometimes misses, like a staff member who left three months ago but whose Gmail login the owner didn't think to mention. A renewal review that understands your local business context catches the seat and tier mismatches a generic auto-renewal never will.",
+    "cards": [
+      {
+        "icon": "fas fa-user-minus",
+        "title": "Unused Seats Get Caught",
+        "text": "Former employees' licenses often sit active and billed for months after they've left — we catch these before your Google Workspace renewal locks them in for another year."
+      },
+      {
+        "icon": "fas fa-layer-group",
+        "title": "Tier Right-Sizing",
+        "text": "If your team's storage or security needs have changed, renewal is the moment to move tiers without waiting for a natural contract break."
+      },
+      {
+        "icon": "fas fa-bell",
+        "title": "Renewal Date Reminders",
+        "text": "We track your Google Workspace renewal date and reach out weeks in advance, not after the charge has already hit your card."
+      },
+      {
+        "icon": "fas fa-file-invoice-dollar",
+        "title": "Line-Item Billing Review",
+        "text": "Every renewal invoice gets checked against your actual active user count before it's approved."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Our Google Workspace Renewal Services",
+    "items": [
+      {
+        "icon": "fas fa-search",
+        "title": "Pre-Renewal License Audit",
+        "text": "We review active users, storage usage, and tier fit before your renewal date locks in another year of billing."
+      },
+      {
+        "icon": "fas fa-user-minus",
+        "title": "Inactive Seat Removal",
+        "text": "Licenses tied to former employees or unused departments get flagged and removed before renewal."
+      },
+      {
+        "icon": "fas fa-layer-group",
+        "title": "Tier Adjustment",
+        "text": "Upgrade or downgrade your Google Workspace tier at renewal based on actual usage, not guesswork."
+      },
+      {
+        "icon": "fas fa-calendar-check",
+        "title": "Renewal Date Tracking",
+        "text": "We track your exact renewal window and notify you well before any auto-charge occurs."
+      },
+      {
+        "icon": "fas fa-file-invoice-dollar",
+        "title": "Invoice Verification",
+        "text": "Every renewal invoice is checked line by line against your active seat count before approval."
+      },
+      {
+        "icon": "fas fa-headset",
+        "title": "24/7 Renewal Support",
+        "text": "Questions about a renewal charge or seat count get answered any time, not just during business hours."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Renewal Plans",
+    "title": "Google Workspace Plans We Manage at Renewal",
+    "text": "Renewal is the right time to re-evaluate your tier — here's what's available if your team's needs have changed since your last billing cycle.",
+    "plans": [
+      {
+        "name": "Business Starter",
+        "price": "₹144",
+        "period": "user/month",
+        "desc": "For small teams renewing at the entry tier",
+        "features": [
+          "30 GB storage per user",
+          "Gmail with custom domain",
+          "Meet for up to 100 participants",
+          "Standard admin console"
+        ],
+        "cta": {
+          "text": "Renew at Starter",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Business Standard",
+        "price": "₹738",
+        "period": "user/month",
+        "desc": "For growing teams renewing with more storage",
+        "features": [
+          "2 TB storage per user",
+          "Meet recording included",
+          "Up to 150 participants",
+          "Shared drive governance"
+        ],
+        "featured": true,
+        "featuredLabel": "Most Renewed",
+        "cta": {
+          "text": "Renew at Standard",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Business Plus",
+        "price": "₹1,380",
+        "period": "user/month",
+        "desc": "For teams renewing with enhanced security needs",
+        "features": [
+          "5 TB storage per user",
+          "Attendance tracking in Meet",
+          "Vault for eDiscovery",
+          "Advanced endpoint management"
+        ],
+        "cta": {
+          "text": "Renew at Plus",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "period": "",
+        "desc": "For larger organizations renewing with custom terms",
+        "features": [
+          "Storage as needed",
+          "Up to 1,000 Meet participants",
+          "Noise cancellation & DLP",
+          "Dedicated account manager"
+        ],
+        "cta": {
+          "text": "Talk to Sales",
+          "href": "#contact"
+        }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Renewal Track Record",
+    "title": "What Our Google Workspace Renewal Reviews Have Saved",
+    "items": [
+      {
+        "value": "30%",
+        "label": "Average Seats Trimmed"
+      },
+      {
+        "value": "500+",
+        "label": "Renewals Reviewed"
+      },
+      {
+        "value": "0",
+        "label": "Missed Renewal Deadlines"
+      },
+      {
+        "value": "24/7",
+        "label": "Renewal Support"
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "Covered at Renewal",
+    "title": "Apps Included Through Your Google Workspace Renewal",
+    "items": [
+      {
+        "icon": "fas fa-envelope",
+        "text": "Gmail"
+      },
+      {
+        "icon": "fas fa-hdd",
+        "text": "Drive"
+      },
+      {
+        "icon": "fas fa-file-alt",
+        "text": "Docs"
+      },
+      {
+        "icon": "fas fa-table",
+        "text": "Sheets"
+      },
+      {
+        "icon": "fas fa-video",
+        "text": "Meet"
+      },
+      {
+        "icon": "fas fa-calendar-alt",
+        "text": "Calendar"
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "text": "Vault"
+      },
+      {
+        "icon": "fas fa-users-cog",
+        "text": "Admin Console"
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Trust TechBliss With Their Google Workspace Renewal",
+    "text": "Most Google Workspace renewal charges go through without a second look because nobody's job is to catch them. We make it our job — reviewing every renewal before it bills, not after.",
+    "cta": {
+      "text": "Schedule a Renewal Review",
+      "href": "#contact"
+    },
+    "items": [
+      {
+        "icon": "fas fa-search-dollar",
+        "title": "Pre-Renewal Audits",
+        "text": "Every renewal is checked against actual active users before it processes."
+      },
+      {
+        "icon": "fas fa-user-minus",
+        "title": "Unused Seat Recovery",
+        "text": "Former employees' licenses get caught and removed before they renew for another year."
+      },
+      {
+        "icon": "fas fa-bell",
+        "title": "Advance Reminders",
+        "text": "We flag your upcoming Google Workspace renewal date weeks ahead, not after the charge."
+      },
+      {
+        "icon": "fas fa-clock",
+        "title": "24/7 Renewal Support",
+        "text": "Billing questions get answered any time, not just business hours."
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "title": "Based in East Delhi",
+        "text": "TechBliss is headquartered right here in East Delhi, so local clients get in-person walkthroughs as standard, not just remote tickets."
+      },
+      {
+        "icon": "fas fa-comments",
+        "title": "One Point of Contact",
+        "text": "A dedicated account contact who already knows your license history."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How It Works",
+    "title": "Our Google Workspace Renewal Review Process",
+    "steps": [
+      {
+        "title": "Renewal Date Flagged",
+        "text": "We track your upcoming renewal and reach out weeks before the auto-charge date."
+      },
+      {
+        "title": "License & Usage Audit",
+        "text": "Active users, storage usage, and tier fit are reviewed against your current invoice."
+      },
+      {
+        "title": "Adjustments Made",
+        "text": "Unused seats removed, tiers adjusted, before the renewal locks in for another cycle."
+      },
+      {
+        "title": "Renewal Confirmed",
+        "text": "You approve the final seat count and tier before anything is billed."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Businesses We Support at Google Workspace Renewal in East Delhi",
+    "items": [
+      {
+        "icon": "fas fa-store",
+        "text": "Local Retail & Trading SMEs"
+      },
+      {
+        "icon": "fas fa-chalkboard-teacher",
+        "text": "Coaching & Education Institutes"
+      },
+      {
+        "icon": "fas fa-hospital",
+        "text": "Healthcare Clinics & Diagnostics"
+      },
+      {
+        "icon": "fas fa-boxes",
+        "text": "Wholesale Traders"
+      },
+      {
+        "icon": "fas fa-home",
+        "text": "Real Estate Agencies"
+      },
+      {
+        "icon": "fas fa-concierge-bell",
+        "text": "Event Management Firms"
+      },
+      {
+        "icon": "fas fa-briefcase",
+        "text": "Professional Services (CA/Legal)"
+      },
+      {
+        "icon": "fas fa-hands-helping",
+        "text": "Community Organizations & NGOs"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What East Delhi Clients Say About Our Google Workspace Renewal Reviews",
+    "items": [
+      {
+        "quote": "TechBliss came by our shop before our renewal date and went through our license list line by line. We were paying for two accounts nobody used anymore.",
+        "name": "Anil Chopra",
+        "role": "Owner, Wholesale Trading Firm, Krishna Nagar"
+      },
+      {
+        "quote": "As a small school, every renewal charge matters. Having someone visit in person and walk through our actual staff count instead of just emailing an invoice made it easy to trust.",
+        "name": "Shalini Dutta",
+        "role": "Admin Head, Local School, Mayur Vihar"
+      },
+      {
+        "quote": "Running a small retail chain across a few East Delhi markets, I never had time to check our Workspace bill closely. TechBliss's in-person renewal review found seats we didn't need.",
+        "name": "Rajeev Suri",
+        "role": "Founder, Retail Chain, East Delhi"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Renewal — East Delhi",
+    "items": [
+      {
+        "question": "Does Google Workspace renewal happen automatically?",
+        "answer": "Yes, by default Google Workspace renewal auto-bills your saved payment method for the same seat count and tier as your last cycle unless you review and adjust it beforehand."
+      },
+      {
+        "question": "Can I reduce my seat count before Google Workspace renewal?",
+        "answer": "Yes, removing licenses for former employees or unused accounts before your renewal date prevents them from being billed for another cycle."
+      },
+      {
+        "question": "How far in advance should I review my Google Workspace renewal?",
+        "answer": "We recommend reviewing at least 3-4 weeks before your renewal date, giving enough time to audit usage and make seat or tier adjustments before the auto-charge processes."
+      },
+      {
+        "question": "Can I change my Google Workspace tier at renewal?",
+        "answer": "Yes, renewal is a natural checkpoint to upgrade or downgrade your tier based on how your storage and security needs have changed over the past year."
+      },
+      {
+        "question": "What happens if I miss my Google Workspace renewal review?",
+        "answer": "The renewal will auto-process at your existing seat count and tier, which often means paying for licenses or storage you no longer need."
+      },
+      {
+        "question": "Do you send reminders before Google Workspace renewal dates?",
+        "answer": "Yes, we track your renewal date and reach out with plenty of notice so there's time to make adjustments before anything bills."
+      },
+      {
+        "question": "Can TechBliss manage my Google Workspace renewal if I didn't buy through you originally?",
+        "answer": "Yes, we can take over renewal management and billing support for existing Google Workspace accounts regardless of who originally set them up."
+      },
+      {
+        "question": "Is there a fee for a Google Workspace renewal review?",
+        "answer": "The renewal audit itself is part of our ongoing support — we review usage and flag savings opportunities as part of managing your account."
+      },
+      {
+        "question": "Since TechBliss is based in East Delhi, can you visit our office in person?",
+        "answer": "Yes, being based in East Delhi means in-person visits across Preet Vihar, Mayur Vihar, Laxmi Nagar, and nearby markets are our default for local clients, not a special request."
+      },
+      {
+        "question": "Do you work with small retail and trading businesses, not just larger companies?",
+        "answer": "Yes, a large share of our East Delhi client base is local retail traders, coaching institutes, and clinics, and we size licensing and support for that scale rather than assuming an enterprise-sized team."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Don't Let Your East Delhi Google Workspace Renewal Auto-Bill Unchecked",
+    "text": "Get a free pre-renewal audit — we'll flag unused seats and tier mismatches before your next charge.",
+    "primaryCta": {
+      "text": "Get a Free Renewal Audit",
+      "href": "#contact",
+      "icon": "fas fa-search-dollar"
+    },
+    "secondaryCta": {
+      "text": "See Workspace Pricing",
+      "href": "../google-workspace-pricing.html",
+      "icon": "fas fa-rupee-sign"
+    }
+  },
+  "related": {
+    "title": "Explore Google Workspace Renewal in Other Cities",
+    "items": [
+      {
+        "icon": "fas fa-sync-alt",
+        "text": "Google Workspace Renewal (All India)",
+        "href": "../google-workspace-renewal.html"
+      },
+      {
+        "icon": "fas fa-balance-scale",
+        "text": "Google Workspace Plan Comparison",
+        "href": "../google-workspace-comparison.html"
+      },
+      {
+        "icon": "fas fa-rupee-sign",
+        "text": "Google Workspace Pricing",
+        "href": "../google-workspace-pricing.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Renewal in Noida",
+        "href": "google-workspace-renewal-noida.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Renewal in Gurgaon",
+        "href": "google-workspace-renewal-gurgaon.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Renewal in Ghaziabad",
+        "href": "google-workspace-renewal-ghaziabad.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Renewal in Delhi",
+        "href": "google-workspace-renewal-delhi.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Renewal in Mumbai",
+        "href": "google-workspace-renewal-mumbai.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Renewal in Bangalore",
+        "href": "google-workspace-renewal-bangalore.html"
+      }
+    ]
+  }
+}

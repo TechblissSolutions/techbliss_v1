@@ -1,0 +1,188 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fab fa-microsoft",
+    "eyebrow": "Microsoft 365 Business Premium",
+    "titleHtml": "Microsoft 365 Business Premium <span class=\"landing-accent-text\">Setup & Support</span> for Security-Conscious SMBs",
+    "subheading": "Business Premium is the tier where Microsoft 365 stops being just email and Office apps and starts actively protecting your devices — Intune device management, Defender for Business, and Entra ID P1 conditional access, all included at the 300-user license cap. TechBliss configures it correctly the first time and supports it after go-live.",
+    "trustBadges": [
+      { "icon": "fas fa-shield-alt", "text": "Defender for Business Included" },
+      { "icon": "fas fa-mobile-alt", "text": "Intune Device Management" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" },
+      { "icon": "fas fa-user-shield", "text": "Entra ID P1 Conditional Access" }
+    ],
+    "primaryCta": { "text": "Talk to a Licensing Expert", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "300", "label": "User License Cap on This Tier" },
+      { "value": "1TB", "label": "OneDrive Storage Per User" },
+      { "value": "24/7", "label": "Admin & Security Support" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad Coverage" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who This Tier Is For",
+    "title": "Why SMBs Outgrow Business Standard and Move to Premium",
+    "text": "Microsoft 365 Business Standard covers a team that just needs Word, Excel, Outlook, and Teams working reliably. Business Premium exists for the moment a small business realizes its laptops, phones, and email are also its biggest security exposure — a lost laptop with no remote-wipe capability, a phishing email that Standard's basic filtering doesn't catch, or an auditor asking how devices are managed and getting no clear answer. Business Premium adds Microsoft Intune for mobile device and app management, Microsoft Defender for Business for endpoint protection, and Entra ID P1 for conditional access policies — the same class of security tooling larger Enterprise E3 licenses include, but capped at 300 users and priced for SMB budgets. We size, configure, and support this tier so the security features are actually enforced, not left at default settings nobody reviewed.",
+    "cards": [
+      { "icon": "fas fa-mobile-alt", "title": "Intune Device Enrollment", "text": "Company and BYOD laptops and phones enrolled with policy enforcement and remote wipe capability if a device is lost or an employee exits." },
+      { "icon": "fas fa-user-shield", "title": "Defender for Business", "text": "Endpoint Detection and Response tuned for SMB environments — the same anti-ransomware and threat protection tier without an enterprise-scale price tag." },
+      { "icon": "fas fa-key", "title": "Entra ID P1 Conditional Access", "text": "Sign-in policies that require MFA from unrecognized locations or devices, configured against your actual risk profile, not a generic template." },
+      { "icon": "fas fa-life-ring", "title": "Support That Knows the Tier", "text": "Our team configures Business Premium daily and knows exactly which settings matter for a 300-user cap, not a copy-paste Enterprise runbook." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Microsoft 365 Business Premium Services We Provide",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "License Procurement", "text": "Business Premium seats provisioned under one invoice, sized against your actual headcount within the 300-user cap for this tier." },
+      { "icon": "fas fa-mobile-alt", "title": "Intune MDM/MAM Rollout", "text": "Device enrollment, app protection policies, and Windows Autopilot configured so lost or stolen devices can be remotely wiped." },
+      { "icon": "fas fa-shield-virus", "title": "Defender for Business Configuration", "text": "Endpoint protection policies tuned to your environment, with alerts routed to whoever actually needs to see them." },
+      { "icon": "fas fa-key", "title": "Entra ID P1 & Conditional Access", "text": "Sign-in risk policies and MFA enforcement configured against real usage patterns, not left at Microsoft's defaults." },
+      { "icon": "fas fa-exchange-alt", "title": "Mailbox & Data Migration", "text": "Exchange Online mailboxes, SharePoint, and OneDrive migrated from your current provider with mail flow validated before go-live." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Locked accounts, device compliance failures, or Teams issues get a response around the clock, not just during business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Plans & Pricing",
+    "title": "Microsoft 365 Business Premium Pricing",
+    "text": "Business Premium is licensed per user with a 300-user cap on this tier, billed monthly or annually. Contact us for current per-seat pricing sized to your exact headcount — we don't publish a flat number here because Microsoft's list pricing shifts and annual commitment terms change your effective rate.",
+    "plans": [
+      {
+        "name": "Business Basic",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "Web and mobile Office apps with Exchange, Teams, and SharePoint",
+        "features": ["Web & mobile Office apps only", "Exchange Online mailbox", "Teams chat & meetings", "No Intune or Defender for Business"],
+        "cta": { "text": "Compare Plans", "href": "m365-comparison.html" }
+      },
+      {
+        "name": "Business Standard",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "Fully installed desktop Office apps for teams that don't need device security",
+        "features": ["Desktop Word, Excel, PowerPoint, Outlook", "1 TB OneDrive per user", "Teams with meeting recording", "No Intune or Entra ID P1"],
+        "cta": { "text": "Compare Plans", "href": "m365-comparison.html" }
+      },
+      {
+        "name": "Business Premium",
+        "price": "Contact Us",
+        "period": "user/month",
+        "desc": "Everything in Standard, plus Intune, Defender for Business, and Entra ID P1",
+        "features": ["Intune device management (MDM/MAM)", "Defender for Business endpoint protection", "Entra ID P1 conditional access", "Windows 11 Pro upgrade rights", "Capped at 300 users"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Talk to Us", "href": "#contact" }
+      },
+      {
+        "name": "Enterprise E3",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "For organizations beyond the 300-user cap needing unlimited scale",
+        "features": ["No user cap", "Unlimited mailbox archiving", "Data Loss Prevention", "See our E3 deep-dive page"],
+        "cta": { "text": "See Enterprise E3", "href": "microsoft-365-enterprise-e3.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Business Premium Clients Have Achieved",
+    "items": [
+      { "value": "300+", "label": "Devices Enrolled in Intune" },
+      { "value": "24hr", "label": "Average Migration Turnaround" },
+      { "value": "0", "label": "Unrecovered Devices After Remote Wipe" },
+      { "value": "100%", "label": "MFA Enforcement Post-Rollout" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Security Tools in Microsoft 365 Business Premium",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Exchange Online" },
+      { "icon": "fas fa-users", "text": "Microsoft Teams" },
+      { "icon": "fas fa-cloud", "text": "SharePoint & OneDrive" },
+      { "icon": "fas fa-file-word", "text": "Desktop Office Apps" },
+      { "icon": "fas fa-mobile-alt", "text": "Microsoft Intune" },
+      { "icon": "fas fa-shield-virus", "text": "Defender for Business" },
+      { "icon": "fas fa-key", "text": "Entra ID P1" },
+      { "icon": "fab fa-windows", "text": "Windows 11 Pro Upgrade" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why SMBs Choose TechBliss for Business Premium Rollouts",
+    "text": "Business Premium's security features only matter if they're actually turned on and enforced. We've seen tenants where Intune was licensed for a year but zero devices were ever enrolled, or Defender for Business sat in default detection mode with no one reviewing alerts. Our rollout treats the security stack as the point of the plan, not an afterthought bundled with the license.",
+    "cta": { "text": "Start Your Rollout", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-mobile-alt", "title": "Full Intune Enrollment", "text": "Every eligible device actually enrolled and policy-compliant, not just licensed and left untouched." },
+      { "icon": "fas fa-shield-virus", "title": "Defender Actively Monitored", "text": "Alerts routed to a real inbox someone checks, with response steps agreed on before an incident happens." },
+      { "icon": "fas fa-key", "title": "Conditional Access Tuned to You", "text": "Policies built around how your team actually signs in, not Microsoft's generic starter template." },
+      { "icon": "fas fa-clock", "title": "24/7 Support", "text": "Device compliance failures and lockouts get a response outside business hours too." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "In-person support available across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated contact who knows your tenant's device and security history." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Business Premium Rollout Process",
+    "steps": [
+      { "title": "License & Cap Assessment", "text": "We confirm your headcount fits the 300-user cap and size licenses against actual device and security needs." },
+      { "title": "Migration & Domain Setup", "text": "Mailboxes, SharePoint, and OneDrive migrated with DNS and mail flow validated before go-live." },
+      { "title": "Intune & Defender Configuration", "text": "Devices enrolled, app protection policies applied, and Defender for Business tuned to your environment." },
+      { "title": "Conditional Access & Ongoing Support", "text": "Entra ID P1 sign-in policies enforced, followed by 24/7 support for compliance and account issues." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Rely on Business Premium's Security Stack",
+    "items": [
+      { "icon": "fas fa-briefcase", "text": "Professional Services" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" },
+      { "icon": "fas fa-balance-scale", "text": "Law Firms" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-industry", "text": "Manufacturing SMBs" },
+      { "icon": "fas fa-building", "text": "Growing Startups" },
+      { "icon": "fas fa-hand-holding-usd", "text": "Financial Advisory" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Business Premium Rollouts",
+    "items": [
+      { "quote": "We had Business Premium licenses for months before TechBliss actually got Intune enrolling devices. Now if someone's laptop goes missing, we can wipe it the same day.", "name": "Neha Kapoor", "role": "Office Manager, Noida" },
+      { "quote": "The conditional access setup caught two suspicious sign-in attempts in the first month alone. That alone justified the upgrade from Standard.", "name": "Sanjay Bhatia", "role": "Partner, Law Firm, Delhi NCR" },
+      { "quote": "TechBliss explained clearly why we needed Premium and not Standard for our clinic's compliance requirements, then set up Defender without disrupting our daily operations.", "name": "Dr. Ritu Malhotra", "role": "Clinic Director, Ghaziabad" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Microsoft 365 Business Premium",
+    "items": [
+      { "question": "What does Business Premium include that Business Standard doesn't?", "answer": "Business Premium adds Microsoft Intune for device management, Defender for Business for endpoint protection, and Entra ID P1 for conditional access policies — none of which are included in Business Standard." },
+      { "question": "Is there a user limit on Business Premium?", "answer": "Yes, Business Premium is capped at 300 users per tenant. Organizations that need more seats should look at Enterprise E3 or E5, which have no user cap." },
+      { "question": "Does Business Premium include Windows 11 Pro?", "answer": "Yes, Business Premium includes Windows 11 Pro upgrade rights for eligible devices, which is required for full Intune management capability." },
+      { "question": "How much does Microsoft 365 Business Premium cost?", "answer": "Pricing is licensed per user per month, billed monthly or annually. Contact us for current pricing sized to your exact headcount, since list pricing and commitment terms can change your effective rate." },
+      { "question": "Can you migrate our existing email to Business Premium?", "answer": "Yes, we migrate mailboxes, calendars, and files from your current provider and validate mail flow before your team's next working day." },
+      { "question": "Do you configure Intune and Defender for Business, or just sell the license?", "answer": "We configure both fully — device enrollment, app protection policies, and Defender alert routing — not just license provisioning." },
+      { "question": "What happens if our company grows past 300 users?", "answer": "We handle the transition to Enterprise E3 or E5 licensing, migrating your existing security policies rather than starting configuration from scratch." },
+      { "question": "Is support included after the Business Premium setup?", "answer": "Yes, our service includes 24/7 support for device compliance failures, account lockouts, and Defender alerts, not just support during initial rollout." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Turn On Business Premium's Security Features?",
+    "text": "Get a free assessment of your Business Premium licensing, device enrollment, and security configuration — no obligation, just a clear plan.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Our Other Microsoft 365 Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "M365 Full Plan Comparison", "href": "m365-comparison.html" },
+      { "icon": "fab fa-microsoft", "text": "Microsoft 365 Overview", "href": "microsoft-365.html" },
+      { "icon": "fas fa-building", "text": "Enterprise E3 Deep Dive", "href": "microsoft-365-enterprise-e3.html" },
+      { "icon": "fas fa-shield-alt", "text": "Enterprise E5 Deep Dive", "href": "microsoft-365-enterprise-e5.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-cogs", "text": "Cloud & Business Automation", "href": "cloud-business-automation.html" }
+    ]
+  }
+}

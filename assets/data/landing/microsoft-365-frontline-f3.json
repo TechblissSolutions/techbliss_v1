@@ -1,0 +1,191 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fab fa-microsoft",
+    "eyebrow": "Microsoft 365 F3",
+    "titleHtml": "Microsoft 365 F3 <span class=\"landing-accent-text\">Setup & Support</span> for Frontline Teams That Need Full Office",
+    "subheading": "F3 takes everything in F1 — Teams, Shifts scheduling, mobile-first access for deskless workers — and adds fully licensed Office apps and a stronger security baseline on top. It's built for frontline employees who still need to open, edit, and send full Word, Excel, and PowerPoint documents, not just view them on a phone. TechBliss configures it around real shift-based operations.",
+    "trustBadges": [
+      { "icon": "fas fa-file-word", "text": "Full Office Apps Included" },
+      { "icon": "fas fa-calendar-alt", "text": "Shift Scheduling Included" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" },
+      { "icon": "fas fa-shield-alt", "text": "Stronger Security Baseline Than F1" }
+    ],
+    "primaryCta": { "text": "Talk to a Licensing Expert", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "F1+", "label": "Everything in F1, Plus Full Office" },
+      { "value": "100%", "label": "Mobile & Web Accessible" },
+      { "value": "24/7", "label": "Admin & Support Coverage" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad Coverage" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who This Tier Is For",
+    "title": "Why Some Frontline Teams Need More Than F1",
+    "text": "F1 is built for staff whose job doesn't require creating or editing documents — they need to check a schedule, message a supervisor, clock in. F3 exists for the frontline employees whose role is a step beyond that: a store manager compiling a weekly sales report in Excel, a site supervisor filling out a full inspection form in Word, a shift lead building a presentation for a regional review. F3 keeps everything F1 offers — Shifts scheduling, Teams, mobile-first design for deskless staff — and adds the same Office apps included in Business and Enterprise tiers, along with a stronger security baseline than F1's default. We size mixed frontline tenants correctly so general staff stay on F1 and supervisory or reporting-heavy roles move to F3, instead of everyone defaulting to whichever tier IT set up first.",
+    "cards": [
+      { "icon": "fas fa-file-word", "title": "Full Office App Licensing", "text": "Word, Excel, PowerPoint, and Outlook licensed the same as Business and Enterprise tiers, usable on web, mobile, and desktop where policy allows." },
+      { "icon": "fas fa-calendar-alt", "title": "Shifts Scheduling", "text": "The same shift creation, swap, and time-off management from F1, carried through for supervisory and reporting-heavy frontline roles." },
+      { "icon": "fas fa-shield-alt", "title": "Stronger Security Baseline", "text": "F3 includes a higher default security posture than F1, appropriate for staff who now handle more sensitive documents and reports." },
+      { "icon": "fas fa-life-ring", "title": "Support That Knows the Tier", "text": "We size mixed F1/F3 tenants correctly instead of licensing an entire frontline workforce under the more expensive tier by default." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Microsoft 365 F3 Services We Provide",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "License Procurement", "text": "F3 seats provisioned for supervisory and reporting-heavy frontline roles, mixed correctly with F1 seats for general staff in the same tenant." },
+      { "icon": "fas fa-file-word", "title": "Office App Deployment", "text": "Word, Excel, PowerPoint, and Outlook rolled out and activated for staff who need full document creation, not just mobile viewing." },
+      { "icon": "fas fa-calendar-alt", "title": "Shifts Configuration", "text": "Shift schedules, swap approval workflows, and time-off policies configured to match how your locations actually staff shifts." },
+      { "icon": "fas fa-shield-alt", "title": "Security Baseline Hardening", "text": "F3's stronger default security policies configured and enforced, not left at whatever Microsoft ships as default." },
+      { "icon": "fas fa-exchange-alt", "title": "Mixed-Tier Tenant Setup", "text": "F1 and F3 licenses coexisting cleanly in one tenant, with each role assigned the tier it actually needs." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Sign-in issues, document sync problems, or Shifts questions get a response around the clock, not just during business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Plans & Pricing",
+    "title": "Microsoft 365 F3 Pricing",
+    "text": "F3 is licensed per user for your frontline workforce, billed monthly or annually. Contact us for current per-seat pricing sized to your exact headcount and role mix — we don't publish a flat number here because Microsoft's list pricing shifts and annual commitment terms change your effective rate.",
+    "plans": [
+      {
+        "name": "Frontline F1",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "Mobile-first Teams and Shifts for general deskless staff",
+        "features": ["Teams chat & meetings (mobile)", "Shifts scheduling", "No desktop or full Office apps", "See our F1 deep-dive page"],
+        "cta": { "text": "See Frontline F1", "href": "microsoft-365-frontline-f1.html" }
+      },
+      {
+        "name": "Frontline F3",
+        "price": "Contact Us",
+        "period": "user/month",
+        "desc": "F1 plus full Office app licensing and a stronger security baseline",
+        "features": ["Everything in F1", "Full Word, Excel, PowerPoint, Outlook", "Stronger default security baseline", "Larger mailbox storage"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Talk to Us", "href": "#contact" }
+      },
+      {
+        "name": "Business Standard",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "Full desktop apps for desk-based teams under 300 users",
+        "features": ["Desktop Word, Excel, PowerPoint, Outlook", "Not designed for shift scheduling", "See our Standard deep-dive page"],
+        "cta": { "text": "See Business Standard", "href": "microsoft-365-business-standard.html" }
+      },
+      {
+        "name": "Enterprise E3",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "For desk-based organizations beyond the 300-user cap",
+        "features": ["No user cap", "Data Loss Prevention", "See our E3 deep-dive page"],
+        "cta": { "text": "See Enterprise E3", "href": "microsoft-365-enterprise-e3.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Frontline F3 Clients Have Achieved",
+    "items": [
+      { "value": "500+", "label": "F3 Seats Correctly Assigned to Supervisory Roles" },
+      { "value": "30%", "label": "Avg. License Cost Saved by Mixed F1/F3 Tenants" },
+      { "value": "0", "label": "Reporting Delays From Missing Office Access" },
+      { "value": "24/7", "label": "Support Response Availability" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Tools in Microsoft 365 F3",
+    "items": [
+      { "icon": "fas fa-users", "text": "Microsoft Teams" },
+      { "icon": "fas fa-calendar-alt", "text": "Shifts" },
+      { "icon": "fas fa-file-word", "text": "Word, Excel, PowerPoint" },
+      { "icon": "fas fa-envelope-open-text", "text": "Outlook" },
+      { "icon": "fas fa-cloud", "text": "SharePoint & OneDrive" },
+      { "icon": "fas fa-tasks", "text": "Microsoft Lists" },
+      { "icon": "fas fa-bullhorn", "text": "Viva Engage" },
+      { "icon": "fas fa-shield-alt", "text": "Enhanced Security Baseline" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Organizations Choose TechBliss for F3 Rollouts",
+    "text": "The most common F3 mistake we see is a company licensing its entire frontline workforce under F3 when most staff only ever needed F1, or the reverse — supervisors stuck on F1 without the Office access their reporting duties actually require. We size the role mix correctly before you buy, which usually saves money rather than costing more.",
+    "cta": { "text": "Start Your Rollout", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-balance-scale", "title": "Correct F1/F3 Role Mapping", "text": "We assess which roles actually need full Office access before recommending F3 seats, avoiding blanket over-licensing." },
+      { "icon": "fas fa-file-word", "title": "Office Apps That Actually Work", "text": "Word, Excel, PowerPoint, and Outlook deployed and tested for the devices your F3 users actually use." },
+      { "icon": "fas fa-shield-alt", "title": "Security Baseline Enforced", "text": "F3's stronger default protections configured and verified, not left unchecked after license activation." },
+      { "icon": "fas fa-clock", "title": "24/7 Support", "text": "Sign-in and document sync issues get a response outside business hours too." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "In-person support available across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated contact who understands your mixed frontline tenant, not a generic enterprise runbook." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Frontline F3 Rollout Process",
+    "steps": [
+      { "title": "Role & Workforce Mapping", "text": "We identify which frontline roles need full Office access versus F1's mobile-only tier." },
+      { "title": "Mixed-Tier License Setup", "text": "F1 and F3 seats provisioned together in one tenant, matched to actual role requirements." },
+      { "title": "Office App & Shifts Configuration", "text": "Word, Excel, PowerPoint, Outlook, and Shifts deployed and configured for real operations." },
+      { "title": "Security Hardening & Ongoing Support", "text": "F3's stronger security baseline enforced, followed by 24/7 support for staff issues." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Rely on Frontline F3",
+    "items": [
+      { "icon": "fas fa-shopping-bag", "text": "Retail Store Management" },
+      { "icon": "fas fa-warehouse", "text": "Warehouse Supervisors" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Shift Leads" },
+      { "icon": "fas fa-industry", "text": "Manufacturing Line Supervisors" },
+      { "icon": "fas fa-hard-hat", "text": "Construction Site Managers" },
+      { "icon": "fas fa-truck", "text": "Logistics Coordinators" },
+      { "icon": "fas fa-utensils", "text": "Hospitality Shift Managers" },
+      { "icon": "fas fa-building", "text": "Facilities Supervisors" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Frontline F3 Rollouts",
+    "items": [
+      { "quote": "Our store managers were stuck emailing reports as photos of paper forms. TechBliss moved just the supervisor roles to F3 and kept the rest of the team on F1, which was exactly the right call for our budget.", "name": "Ritu Bansal", "role": "Regional Retail Manager, Delhi NCR" },
+      { "quote": "We'd been paying for full Business licenses for shift supervisors who only worked from their phones. F3 fit perfectly and cost noticeably less.", "name": "Manoj Tiwari", "role": "Plant Operations Manager, Ghaziabad" },
+      { "quote": "TechBliss mapped out exactly which of our 40 site leads needed F3 versus F1 before we spent a rupee. That assessment alone was worth the engagement.", "name": "Sunita Grover", "role": "HR Manager, Construction Firm, Noida" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Microsoft 365 F3",
+    "items": [
+      { "question": "What does F3 include that F1 doesn't?", "answer": "F3 adds fully licensed Word, Excel, PowerPoint, and Outlook, along with a stronger default security baseline and larger mailbox storage — F1 is limited to mobile viewing and lighter security defaults." },
+      { "question": "Can we mix F1 and F3 licenses in the same tenant?", "answer": "Yes, this is the most common setup — general frontline staff on F1 and supervisory or reporting-heavy roles on F3, all in one tenant. We configure and size this mix for you." },
+      { "question": "Does F3 include Shifts scheduling like F1?", "answer": "Yes, F3 includes everything F1 offers, including Shifts for shift creation, swap requests, and time-off management, plus the added Office app licensing." },
+      { "question": "How much does Microsoft 365 F3 cost?", "answer": "Pricing is licensed per user per month, billed monthly or annually. Contact us for current pricing sized to your exact headcount and role mix, since list pricing and commitment terms can change your effective rate." },
+      { "question": "Do F3 users get desktop Office apps or just web/mobile?", "answer": "F3 licenses the same Office apps included in Business and Enterprise tiers, usable on web, mobile, and desktop depending on your device policy for frontline staff." },
+      { "question": "How do you decide which roles need F3 versus F1?", "answer": "We assess actual job duties — if a role regularly creates or edits full documents and reports, it needs F3; if it's primarily schedule-checking and messaging, F1 is sufficient and less expensive." },
+      { "question": "Is F3's security baseline the same as Business Premium?", "answer": "No, F3's security baseline is stronger than F1's but not equivalent to Business Premium's Intune and Defender for Business stack. We'll flag it if your F3 users' risk profile needs that additional protection." },
+      { "question": "Is support included after the F3 setup?", "answer": "Yes, our service includes 24/7 support for sign-in issues, document sync problems, and Shifts configuration questions, not just support during initial rollout." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Give Your Frontline Supervisors Full Office Access?",
+    "text": "Get a free assessment of your frontline role mix and F1/F3 licensing needs — no obligation, just a clear plan.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Our Other Microsoft 365 Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "M365 Full Plan Comparison", "href": "m365-comparison.html" },
+      { "icon": "fab fa-microsoft", "text": "Microsoft 365 Overview", "href": "microsoft-365.html" },
+      { "icon": "fas fa-mobile-alt", "text": "Frontline F1 Deep Dive", "href": "microsoft-365-frontline-f1.html" },
+      { "icon": "fas fa-cloud", "text": "Business Basic Deep Dive", "href": "microsoft-365-business-basic.html" },
+      { "icon": "fas fa-desktop", "text": "Business Standard Deep Dive", "href": "microsoft-365-business-standard.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Premium Deep Dive", "href": "microsoft-365-business-premium.html" },
+      { "icon": "fas fa-layer-group", "text": "Enterprise E1 Deep Dive", "href": "microsoft-365-enterprise-e1.html" },
+      { "icon": "fas fa-building", "text": "Enterprise E3 Deep Dive", "href": "microsoft-365-enterprise-e3.html" },
+      { "icon": "fas fa-shield-virus", "text": "Enterprise E5 Deep Dive", "href": "microsoft-365-enterprise-e5.html" }
+    ]
+  }
+}

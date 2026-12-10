@@ -1,0 +1,955 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>Customer Success Stories | TechBliss Solutions</title>
+<meta name="author" content="TechBliss Solutions">
+<meta name="description" content="See how businesses use Google Workspace with Gemini to work smarter, and how TechBliss helps clients get the same results.">
+<meta name="keywords" content="TechBliss Solutions, Google Workspace customer stories, customer success, case studies, Gemini for business">
+<meta name="robots" content="index,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link rel="canonical" href="https://techbliss.in/customers.html">
+
+<!-- GOOGLE FONTS (same as site) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<!-- CSS FILES (identical to site) -->
+<link rel="preload" href="assets/css/style.min.css" as="style">
+<link rel="stylesheet" href="assets/css/bootstrap.min.css">
+<link rel="stylesheet" href="assets/css/fontawesome.min.css">
+<link rel="stylesheet" href="assets/css/magnific-popup.min.css">
+<link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+<link rel="stylesheet" href="assets/css/style.min.css">
+
+<!-- ============================================================
+     CUSTOMER SUCCESS PAGE — PAGE-SPECIFIC STYLES
+     Everything below is namespaced with "cs-" and built entirely
+     on top of the existing design tokens in style.css
+     (var(--theme-color), var(--title-color), var(--title-font), etc.)
+     Safe to lift into style.css as its own "4.00. Customer Success"
+     block — nothing here overrides existing selectors.
+============================================================ -->
+<style>
+
+  /* ---------- Stats strip ---------- */
+  .cs-stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:0;
+    background-color:var(--white-color);
+    border:1px solid var(--th-border-color);
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(8,14,28,.06);
+    margin-top:-95px;
+    position:relative;
+    z-index:5;
+  }
+  .cs-stats__item{
+    text-align:center;
+    padding:35px 20px;
+    border-right:1px solid var(--th-border-color);
+  }
+  .cs-stats__item:last-child{border-right:none;}
+  .cs-stats__num{
+    font-family:var(--title-font);
+    font-weight:700;
+    font-size:38px;
+    color:var(--theme-color);
+    line-height:1.2;
+    margin-bottom:4px;
+  }
+  .cs-stats__label{
+    font-size:14px;
+    font-weight:500;
+    color:var(--body-color);
+    margin-bottom:0;
+  }
+  @media (max-width:991px){
+    .cs-stats{grid-template-columns:repeat(2,1fr);margin-top:-40px;}
+    .cs-stats__item:nth-child(2){border-right:none;}
+    .cs-stats__item{border-bottom:1px solid var(--th-border-color);}
+  }
+  @media (max-width:575px){
+    .cs-stats{grid-template-columns:repeat(1,1fr);}
+    .cs-stats__item{border-right:none;}
+  }
+
+  /* ---------- Featured story ---------- */
+  .cs-featured{
+    background-color:var(--smoke-color);
+    border-radius:30px;
+    overflow:hidden;
+  }
+  .cs-featured__row{
+    display:grid;
+    grid-template-columns:1.05fr 1fr;
+    align-items:stretch;
+  }
+  @media (max-width:991px){
+    .cs-featured__row{grid-template-columns:1fr;}
+  }
+  .cs-featured__media{
+    position:relative;
+    min-height:340px;
+    background-size:cover;
+    background-position:center;
+    cursor:pointer;
+  }
+  .cs-featured__media:before{
+    content:"";
+    position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(8,14,28,.15) 0%, rgba(8,14,28,.55) 100%);
+  }
+  .cs-featured__play{
+    position:absolute;
+    top:50%;left:50%;
+    transform:translate(-50%,-50%);
+    z-index:2;
+  }
+  .cs-featured__content{
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+  @media (max-width:575px){
+    .cs-featured__content{padding:40px 25px;}
+  }
+  .cs-tag{
+    display:inline-block;
+    width:fit-content;
+    background-color:rgba(0,139,222,.1);
+    color:var(--theme-color);
+    font-family:var(--title-font);
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+    padding:6px 16px;
+    border-radius:100px;
+    margin-bottom:18px;
+  }
+  .cs-featured__title{
+    font-size:32px;
+    line-height:1.3;
+    margin-bottom:16px;
+  }
+  .cs-featured__text{
+    margin-bottom:22px;
+  }
+  .cs-featured__metrics{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-bottom:26px;
+  }
+  .cs-metric strong{
+    display:block;
+    font-family:var(--title-font);
+    font-size:26px;
+    color:var(--title-color);
+    line-height:1.2;
+  }
+  .cs-metric span{
+    font-size:13px;
+    color:var(--body-color);
+  }
+
+  /* ---------- Filter tabs ---------- */
+  .cs-filters{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+    margin-bottom:45px;
+  }
+  .cs-filter-btn{
+    font-family:var(--title-font);
+    font-weight:600;
+    font-size:14px;
+    color:var(--title-color);
+    background-color:var(--white-color);
+    border:1px solid var(--th-border-color);
+    padding:10px 24px;
+    border-radius:100px;
+    cursor:pointer;
+    transition:all .3s ease-in-out;
+  }
+  .cs-filter-btn:hover{
+    border-color:var(--theme-color);
+    color:var(--theme-color);
+  }
+  .cs-filter-btn.is-active{
+    background-color:var(--theme-color);
+    border-color:var(--theme-color);
+    color:var(--white-color);
+  }
+
+  /* ---------- Story grid ---------- */
+  .cs-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+  }
+  @media (max-width:991px){
+    .cs-grid{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:575px){
+    .cs-grid{grid-template-columns:1fr;}
+  }
+  .cs-card{
+    background-color:var(--white-color);
+    border:1px solid var(--th-border-color);
+    border-radius:20px;
+    padding:34px 30px;
+    height:100%;
+    transition:all .4s ease-in-out;
+  }
+  .cs-card:hover{
+    box-shadow:0 20px 40px rgba(8,14,28,.08);
+    transform:translateY(-6px);
+    border-color:transparent;
+  }
+  .cs-card__top{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:22px;
+  }
+  .cs-card__logo{
+    width:52px;height:52px;min-width:52px;
+    border-radius:12px;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--white-color);
+    font-family:var(--title-font);
+    font-weight:700;
+    font-size:18px;
+    background:linear-gradient(135deg, var(--theme-color) 0%, #0031DD 100%);
+  }
+  .cs-card__name{
+    font-size:18px;
+    font-weight:700;
+    margin-bottom:2px;
+    color:var(--title-color);
+  }
+  .cs-card__industry{
+    font-size:13px;
+    color:var(--theme-color);
+    font-weight:500;
+  }
+  .cs-card__quote{
+    font-size:15px;
+    color:var(--body-color);
+    line-height:1.7;
+    margin-bottom:20px;
+  }
+  .cs-card__foot{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-top:1px solid var(--th-border-color);
+    padding-top:18px;
+  }
+  .cs-card__stat strong{
+    font-family:var(--title-font);
+    font-size:22px;
+    color:var(--title-color);
+    display:block;
+    line-height:1.2;
+  }
+  .cs-card__stat span{
+    font-size:12px;
+    color:var(--body-color);
+  }
+  .cs-card__link{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-family:var(--title-font);
+    font-weight:600;
+    font-size:14px;
+    color:var(--theme-color);
+    cursor:pointer;
+  }
+  .cs-card__link i{font-size:12px;}
+  .cs-card[data-cat] {display:none;}
+  .cs-card.is-visible{display:block;}
+
+  /* ---------- Video highlights ---------- */
+  .cs-video-row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+  }
+  @media (max-width:767px){
+    .cs-video-row{grid-template-columns:1fr;}
+  }
+  .cs-video-card{
+    position:relative;
+    border-radius:16px;
+    overflow:hidden;
+    cursor:pointer;
+    aspect-ratio:16/10;
+    background-size:cover;
+    background-position:center;
+  }
+  .cs-video-card:before{
+    content:"";
+    position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(8,14,28,0) 30%, rgba(8,14,28,.85) 100%);
+    transition:.4s;
+  }
+  .cs-video-card:hover:before{background:linear-gradient(180deg, rgba(0,139,222,.15) 0%, rgba(8,14,28,.9) 100%);}
+  .cs-video-card__play{
+    position:absolute;top:50%;left:50%;
+    transform:translate(-50%,-50%);
+    z-index:2;
+  }
+  .cs-video-card__cap{
+    position:absolute;
+    left:20px;right:20px;bottom:16px;
+    z-index:2;
+    color:var(--white-color);
+    font-family:var(--title-font);
+    font-weight:600;
+    font-size:16px;
+    line-height:1.4;
+  }
+
+  /* ---------- Video Modal ---------- */
+  .cs-modal{
+    position:fixed;inset:0;
+    z-index:99999;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    background:rgba(8,14,28,.9);
+    padding:20px;
+  }
+  .cs-modal.is-open{display:flex;}
+  .cs-modal__inner{
+    position:relative;
+    width:100%;
+    max-width:960px;
+  }
+  .cs-modal__frame-wrap{
+    position:relative;
+    width:100%;
+    padding-top:56.25%;
+    border-radius:14px;
+    overflow:hidden;
+    background:#000;
+  }
+  .cs-modal__frame-wrap iframe{
+    position:absolute;inset:0;
+    width:100%;height:100%;
+    border:0;
+  }
+  .cs-modal__close{
+    position:absolute;
+    top:-48px;right:0;
+    width:40px;height:40px;
+    border-radius:50%;
+    border:1px solid rgba(255,255,255,.4);
+    background:transparent;
+    color:var(--white-color);
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+  }
+  .cs-modal__close:hover{
+    background:var(--theme-color);
+    border-color:var(--theme-color);
+  }
+  body.cs-no-scroll{overflow:hidden;}
+
+  /* ---------- CTA ---------- */
+  .cs-cta{
+    background:linear-gradient(135deg, var(--theme-color) 0%, #0031DD 100%);
+    border-radius:30px;
+    padding:70px 40px;
+    text-align:center;
+  }
+  .cs-cta h2{color:var(--white-color);margin-bottom:14px;}
+  .cs-cta p{color:rgba(255,255,255,.85);max-width:560px;margin:0 auto 28px auto;}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://techbliss.in/"},
+    {"@type":"ListItem","position":2,"name":"Customer Success Stories","item":"https://techbliss.in/customer-success.html"}
+  ]
+}
+</script>
+</head>
+<body class="theme-blue3 home-hero-glass">
+
+<div class="cursor"></div>
+<div class="cursor2"></div>
+
+<!--============================== Preloader ==============================-->
+<div id="preloader" class="preloader">
+  <button class="th-btn th-radius preloaderCls">Cancel Preloader</button>
+  <div id="loader" class="th-preloader">
+    <div class="animation-preloader">
+      <div class="txt-loading">
+        <span preloader-text="T" class="characters">T</span>
+        <span preloader-text="e" class="characters">e</span>
+        <span preloader-text="c" class="characters">c</span>
+        <span preloader-text="h" class="characters">h</span>
+        <span preloader-text="B" class="characters">B</span>
+        <span preloader-text="l" class="characters">l</span>
+        <span preloader-text="i" class="characters">i</span>
+        <span preloader-text="s" class="characters">s</span>
+        <span preloader-text="s" class="characters">s</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- header start -->
+    <div class="header"></div>
+    <main>
+    <!-- header end -->
+
+<!--============================== Breadcrumb / Hero ==============================-->
+<div class="breadcumb-wrapper " style="margin-top: 15%; " data-bg-src="assets/img/bg/testi_bg_3.jpg">
+  <div class="container th-container4">
+    <span class="sub-title text-capitalize fs-20">
+      <div class="icon-masking me-2">
+        <span class="mask-icon" data-mask-src="assets/img/theme-img/title_shape_5.svg"></span>
+        <img src="assets/img/theme-img/title_shape_5.svg" alt="shape" width="30" height="30">
+      </div>Customer Success
+    </span>
+    <h1 class="breadcumb-title">Real Businesses. Real Results with Google Workspace.</h1>
+    <p class="text-white mb-0" style="max-width:640px;margin:14px auto 0 auto;">
+      From small teams to global enterprises, see how organizations use Google Workspace with Gemini to work faster — and how TechBliss Solutions helps businesses like yours get there.
+    </p>
+    <ul class="breadcumb-menu">
+      <li><a href="index.html">Home</a></li>
+      <li>Customer Success</li>
+    </ul>
+  </div>
+</div>
+
+<!--============================== Stats Strip ==============================-->
+<div class="container th-container4 d-none d-md-block">
+  <div class="cs-stats" data-ani="fadein">
+    <div class="cs-stats__item">
+      <h3 class="cs-stats__num">3M+</h3>
+      <p class="cs-stats__label">Businesses run on Google Workspace worldwide</p>
+    </div>
+    <div class="cs-stats__item">
+      <h3 class="cs-stats__num">7 hrs</h3>
+      <p class="cs-stats__label">Saved per employee, per week, with Gemini</p>
+    </div>
+    <div class="cs-stats__item">
+      <h3 class="cs-stats__num">10+</h3>
+      <p class="cs-stats__label">Years TechBliss has deployed cloud solutions</p>
+    </div>
+    <div class="cs-stats__item">
+      <h3 class="cs-stats__num">24/7</h3>
+      <p class="cs-stats__label">Support from our certified implementation team</p>
+    </div>
+  </div>
+</div>
+
+<!--============================== Featured Story ==============================-->
+<section class="space" id="featured-story">
+  <div class="container th-container4">
+    <div class="title-area text-center">
+      <span class="sub-title text-capitalize fs-20">
+        <div class="icon-masking me-2">
+          <span class="mask-icon" data-mask-src="assets/img/theme-img/title_shape_5.svg"></span>
+          <img src="assets/img/theme-img/title_shape_5.svg" alt="shape" width="30" height="30">
+        </div>Featured Story
+      </span>
+      <h2 class="sec-title">Every Business Has a Google Workspace Story</h2>
+    </div>
+
+    <div class="cs-featured">
+      <div class="cs-featured__row">
+        <div class="cs-featured__media js-video-trigger" data-video="z5otycHksmg" style="background-image:url('https://img.youtube.com/vi/z5otycHksmg/hqdefault.jpg');">
+          <div class="cs-featured__play play-btn style3">
+            <i class="fas fa-play"></i>
+          </div>
+        </div>
+        <div class="cs-featured__content">
+          <span class="cs-tag">Automotive · EV Manufacturing</span>
+          <h3 class="cs-featured__title">Rivian builds faster by putting Gemini at the center of collaboration</h3>
+          <p class="cs-featured__text">
+            Rivian moved its workforce onto Google Workspace with Gemini to give employees a single, secure place to think, plan and build. Using NotebookLM, technical and non-technical teams cut down on hours of back-and-forth meetings, letting product teams move from documentation to execution in a fraction of the time.
+          </p>
+          <div class="cs-featured__metrics">
+            <div class="cs-metric">
+              <strong>Faster</strong>
+              <span>Docs-to-decision cycle</span>
+            </div>
+            <div class="cs-metric">
+              <strong>Fewer</strong>
+              <span>Status meetings needed</span>
+            </div>
+            <div class="cs-metric">
+              <strong>1</strong>
+              <span>Unified collaboration hub</span>
+            </div>
+          </div>
+          <a class="th-btn style-radius text-capitalize js-video-trigger" data-video="z5otycHksmg">
+            <i class="fas fa-play me-2"></i>Watch the film
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--============================== Customer Grid ==============================-->
+<section class="bg-smoke space" id="customer-grid">
+  <div class="container th-container4">
+    <div class="title-area text-center">
+      <span class="sub-title text-capitalize fs-20">
+        <div class="icon-masking me-2">
+          <span class="mask-icon" data-mask-src="assets/img/theme-img/title_shape_5.svg"></span>
+          <img src="assets/img/theme-img/title_shape_5.svg" alt="shape" width="30" height="30">
+        </div>Success Stories
+      </span>
+      <h2 class="sec-title">Teams of Every Size, Solving Real Problems</h2>
+    </div>
+
+    <div class="cs-filters">
+      <button class="cs-filter-btn is-active" data-filter="all">All Stories</button>
+      <button class="cs-filter-btn" data-filter="automotive">Automotive</button>
+      <button class="cs-filter-btn" data-filter="retail">Retail</button>
+      <button class="cs-filter-btn" data-filter="healthcare">Healthcare</button>
+      <button class="cs-filter-btn" data-filter="telecom">Telecom</button>
+      <button class="cs-filter-btn" data-filter="marketing">Marketing</button>
+      <button class="cs-filter-btn" data-filter="technology">Technology</button>
+    </div>
+
+    <div class="cs-grid" id="csGrid">
+
+      <div class="cs-card is-visible" data-cat="retail">
+        <div class="cs-card__top">
+          <div class="cs-card__logo">Et</div>
+          <div>
+            <h4 class="cs-card__name">Etsy</h4>
+            <span class="cs-card__industry">Retail &amp; E-commerce</span>
+          </div>
+        </div>
+        <p class="cs-card__quote">
+          Etsy rolled out Gemini to its entire support team, giving agents an instant way to read customer insight trends that used to take hours of manual review to compile.
+        </p>
+        <div class="cs-card__foot">
+          <div class="cs-card__stat">
+            <strong>2–4 hrs → 5 min</strong>
+            <span>Time to analyze insights</span>
+          </div>
+          <span class="cs-card__link js-video-trigger" data-video="jpp8UPpzuBc">Watch story <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </div>
+
+      <div class="cs-card is-visible" data-cat="healthcare">
+        <div class="cs-card__top">
+          <div class="cs-card__logo">Me</div>
+          <div>
+            <h4 class="cs-card__name">MEDITECH</h4>
+            <span class="cs-card__industry">Healthcare Technology</span>
+          </div>
+        </div>
+        <p class="cs-card__quote">
+          Working across a highly regulated industry in 23 countries, MEDITECH uses Gemini in Workspace to lighten the load of note-taking, drafting and revising documents.
+        </p>
+        <div class="cs-card__foot">
+          <div class="cs-card__stat">
+            <strong>7 hrs/week</strong>
+            <span>Saved per employee</span>
+          </div>
+          <span class="cs-card__link js-video-trigger" data-video="FPunQPpNjGQ">Watch story <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </div>
+
+      <div class="cs-card is-visible" data-cat="telecom">
+        <div class="cs-card__top">
+          <div class="cs-card__logo">Gt</div>
+          <div>
+            <h4 class="cs-card__name">Globe Telecom</h4>
+            <span class="cs-card__industry">Telecommunications</span>
+          </div>
+        </div>
+        <p class="cs-card__quote">
+          The largest mobile network in the Philippines built an internal assistant, "Ask Globe," on Gemini in Chat, and now uses Meet's live transcription to keep every team aligned.
+        </p>
+        <div class="cs-card__foot">
+          <div class="cs-card__stat">
+            <strong>97%</strong>
+            <span>Employee satisfaction</span>
+          </div>
+          <span class="cs-card__link js-video-trigger" data-video="jpp8UPpzuBc">Watch story <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </div>
+
+      <div class="cs-card is-visible" data-cat="marketing">
+        <div class="cs-card__top">
+          <div class="cs-card__logo">Mg</div>
+          <div>
+            <h4 class="cs-card__name">MERGE</h4>
+            <span class="cs-card__industry">Marketing &amp; Technology Agency</span>
+          </div>
+        </div>
+        <p class="cs-card__quote">
+          A 200-user pilot of Gemini in Workspace grew into near-universal adoption at MERGE, replacing blank-page starts with AI-assisted briefs and client-ready templates.
+        </p>
+        <div class="cs-card__foot">
+          <div class="cs-card__stat">
+            <strong>33%</strong>
+            <span>Faster client turnaround</span>
+          </div>
+          <span class="cs-card__link js-video-trigger" data-video="z5otycHksmg">Watch story <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </div>
+
+      <div class="cs-card is-visible" data-cat="technology">
+        <div class="cs-card__top">
+          <div class="cs-card__logo">Gb</div>
+          <div>
+            <h4 class="cs-card__name">Geotab</h4>
+            <span class="cs-card__industry">Telematics &amp; IoT</span>
+          </div>
+        </div>
+        <p class="cs-card__quote">
+          One of the world's largest telematics companies relies on Gemini across nearly 90% of its workforce, running well over a hundred thousand queries a month.
+        </p>
+        <div class="cs-card__foot">
+          <div class="cs-card__stat">
+            <strong>110K+</strong>
+            <span>Gemini queries / month</span>
+          </div>
+          <span class="cs-card__link js-video-trigger" data-video="FPunQPpNjGQ">Watch story <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </div>
+
+      <div class="cs-card is-visible" data-cat="automotive">
+        <div class="cs-card__top">
+          <div class="cs-card__logo">Rv</div>
+          <div>
+            <h4 class="cs-card__name">Rivian</h4>
+            <span class="cs-card__industry">Automotive &amp; EV</span>
+          </div>
+        </div>
+        <p class="cs-card__quote">
+          Rivian's product and creative teams use NotebookLM and Gemini in Workspace to move from technical documentation to planning in minutes instead of hours.
+        </p>
+        <div class="cs-card__foot">
+          <div class="cs-card__stat">
+            <strong>1 hub</strong>
+            <span>For docs, chat &amp; meetings</span>
+          </div>
+          <span class="cs-card__link js-video-trigger" data-video="z5otycHksmg">Watch story <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="text-center mt-5 mb-0" style="font-size:13px;color:var(--body-color);">
+      Case details sourced from publicly published Google Workspace customer stories.
+    </p>
+  </div>
+</section>
+
+<!--============================== Video Highlights ==============================-->
+<section class="space" id="video-highlights">
+  <div class="container th-container4">
+    <div class="title-area text-center">
+      <span class="sub-title text-capitalize fs-20">
+        <div class="icon-masking me-2">
+          <span class="mask-icon" data-mask-src="assets/img/theme-img/title_shape_5.svg"></span>
+          <img src="assets/img/theme-img/title_shape_5.svg" alt="shape" width="30" height="30">
+        </div>Video Highlights
+      </span>
+      <h2 class="sec-title">Watch the Stories, Straight From Google Workspace</h2>
+    </div>
+
+    <div class="cs-video-row">
+      <div class="cs-video-card js-video-trigger" data-video="jpp8UPpzuBc" style="background-image:url('https://img.youtube.com/vi/jpp8UPpzuBc/hqdefault.jpg');">
+        <div class="cs-video-card__play play-btn"><i class="fas fa-play"></i></div>
+        <p class="cs-video-card__cap">50 States, 50 Stories: Google Workspace with Gemini</p>
+      </div>
+      <div class="cs-video-card js-video-trigger" data-video="FPunQPpNjGQ" style="background-image:url('https://img.youtube.com/vi/FPunQPpNjGQ/hqdefault.jpg');">
+        <div class="cs-video-card__play play-btn"><i class="fas fa-play"></i></div>
+        <p class="cs-video-card__cap">Google Cloud Customer Stories</p>
+      </div>
+      <div class="cs-video-card js-video-trigger" data-video="z5otycHksmg" style="background-image:url('https://img.youtube.com/vi/z5otycHksmg/hqdefault.jpg');">
+        <div class="cs-video-card__play play-btn"><i class="fas fa-play"></i></div>
+        <p class="cs-video-card__cap">The Journey to Google Workspace</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--============================== Testimonials (TechBliss clients) ==============================-->
+<section class="bg-top-center space" data-bg-src="assets/img/bg/testi_bg_3.jpg">
+  <div class="container">
+    <div class="title-area text-center">
+      <span class="sub-title">
+        <div class="icon-masking me-2">
+          <span class="mask-icon" data-mask-src="assets/img/theme-img/title_shape_2.svg"></span>
+          <img src="assets/img/theme-img/title_shape_2.svg" alt="Decorative shape" / width="27" height="27">
+        </div>
+        FROM OUR OWN CLIENTS
+      </span>
+      <h2 class="sec-title text-white">
+        What Businesses Say <br />
+        <span class="text-theme">About Working With TechBliss</span>
+      </h2>
+    </div>
+    <div class="slider-area">
+      <div class="swiper th-slider has-shadow" id="testiSliderCS" data-slider-options='{"loop":true,"breakpoints":{"0":{"slidesPerView":1},"576":{"slidesPerView":"1"},"768":{"slidesPerView":"2"},"992":{"slidesPerView":"2"},"1200":{"slidesPerView":"3"}}}'>
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testi-grid">
+              <div class="testi-grid_content">
+                <p class="testi-grid_text">
+                  "Switching to Google Workspace through TechBliss was the best decision we made this year. The migration was seamless, and their team's training sessions helped our staff go from 'confused' to 'power users' in just a few days."
+                </p>
+                <h3 class="box-title">Rohan Mehta</h3>
+                <p class="testi-grid_desig">Operations Director</p>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testi-grid">
+              <div class="testi-grid_content">
+                <p class="testi-grid_text">
+                  "TechBliss helped us integrate an AI-powered lead generation system that transformed our sales pipeline. Their expertise in automation cut manual data entry by 40%."
+                </p>
+                <h3 class="box-title">Sana Kapoor</h3>
+                <p class="testi-grid_desig">Founder, SK Digital</p>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testi-grid">
+              <div class="testi-grid_content">
+                <p class="testi-grid_text">
+                  "Finding a partner with genuine 24/7 support is rare. Whether it's a cloud telephony issue or an email configuration, TechBliss's response time gives us real peace of mind."
+                </p>
+                <h3 class="box-title">Amit Verma</h3>
+                <p class="testi-grid_desig">CEO, AV Logistics</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button data-slider-prev="#testiSliderCS" class="slider-arrow style3 slider-prev" aria-label="Previous testimonial"><i class="far fa-arrow-left"></i></button>
+      <button data-slider-next="#testiSliderCS" class="slider-arrow style3 slider-next" aria-label="Next testimonial"><i class="far fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!--============================== CTA ==============================-->
+<section class="space">
+  <div class="container th-container4">
+    <div class="cs-cta">
+      <h2>Ready to write your own success story?</h2>
+      <p>Tell us where your team is stuck, and we'll show you what Google Workspace with Gemini — set up and supported by TechBliss — could look like for you.</p>
+      <a class="th-btn style5 style-radius text-capitalize showPopupBtn" data-key="Make An Appointment">Talk to Our Team</a>
+    </div>
+  </div>
+</section>
+
+<!--============================== FAQ ==============================-->
+<div class="space" id="faq-sec">
+  <div class="container th-container4">
+    <div class="row justify-content-center">
+      <div class="col-xl-8">
+        <div class="title-area text-center">
+          <span class="sub-title text-capitalize fs-20">
+            <div class="icon-masking me-2">
+              <span class="mask-icon" data-mask-src="assets/img/theme-img/title_shape_5.svg"></span>
+            </div>FAQs
+          </span>
+          <h2 class="sec-title">Common Questions About These Stories</h2>
+        </div>
+        <div class="accordion-area style2 accordion" id="csFaqAccordion">
+
+          <div class="accordion-card style2">
+            <div class="accordion-header" id="cs-collapse-item-1">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#cs-collapse-1" aria-expanded="true" aria-controls="cs-collapse-1">
+                Are these Google Workspace customer stories real?
+              </button>
+            </div>
+            <div id="cs-collapse-1" class="accordion-collapse collapse show" aria-labelledby="cs-collapse-item-1" data-bs-parent="#csFaqAccordion">
+              <div class="accordion-body">
+                <p class="faq-text">Yes. Every story on this page is drawn from case studies and videos published by Google Workspace. We share them so you can see, in the customers' own words, what's possible before TechBliss helps you set up the same tools.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-card style2">
+            <div class="accordion-header" id="cs-collapse-item-2">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cs-collapse-2" aria-expanded="false" aria-controls="cs-collapse-2">
+                Can a small business get the same results as a large enterprise?
+              </button>
+            </div>
+            <div id="cs-collapse-2" class="accordion-collapse collapse" aria-labelledby="cs-collapse-item-2" data-bs-parent="#csFaqAccordion">
+              <div class="accordion-body">
+                <p class="faq-text">Gemini in Google Workspace is included across business and enterprise plans alike, so a 5-person team gets the same AI writing, summarizing and automation tools as a global brand. TechBliss scopes the rollout to match your team's size and workflows.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-card style2">
+            <div class="accordion-header" id="cs-collapse-item-3">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cs-collapse-3" aria-expanded="false" aria-controls="cs-collapse-3">
+                How does TechBliss help us reach similar results?
+              </button>
+            </div>
+            <div id="cs-collapse-3" class="accordion-collapse collapse" aria-labelledby="cs-collapse-item-3" data-bs-parent="#csFaqAccordion">
+              <div class="accordion-body">
+                <p class="faq-text">We handle setup, data migration, and staff training across 60+ Google Workspace modules, then stay on as your 24/7 support desk. Our goal is the same outcome these customer stories describe: less admin, faster collaboration, more time on real work.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-card style2">
+            <div class="accordion-header" id="cs-collapse-item-4">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cs-collapse-4" aria-expanded="false" aria-controls="cs-collapse-4">
+                Do you support Microsoft 365 or Zoho customers as well?
+              </button>
+            </div>
+            <div id="cs-collapse-4" class="accordion-collapse collapse" aria-labelledby="cs-collapse-item-4" data-bs-parent="#csFaqAccordion">
+              <div class="accordion-body">
+                <p class="faq-text">Yes. Alongside Google Workspace, TechBliss is a partner for Microsoft 365 and Zoho, so we can recommend and support whichever platform fits your existing tools and team best.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--============================== Video Modal ==============================-->
+<div class="cs-modal" id="csVideoModal">
+  <div class="cs-modal__inner">
+    <button class="cs-modal__close" id="csModalClose" aria-label="Close video"><i class="fal fa-times"></i></button>
+    <div class="cs-modal__frame-wrap">
+      <iframe id="csModalFrame" src="" title="Customer story video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+<!--============================== Footer Area ==============================-->
+</main>
+    <div class="footer"></div>
+
+<!--============================== Scroll To Top ==============================-->
+<div class="scroll-top">
+  <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+    <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" style="transition: stroke-dashoffset 10ms linear 0s; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;"></path>
+  </svg>
+</div>
+
+<!--============================== All Js File ============================== -->
+<script src="assets/js/vendor/jquery-3.7.1.min.js" defer></script>
+<script src="assets/js/swiper-bundle.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/jquery.magnific-popup.min.js" defer></script>
+<script src="assets/js/jquery.counterup.min.js" defer></script>
+<script src="assets/js/circle-progress.js" defer></script>
+<script src="assets/js/jquery-ui.min.js" defer></script>
+<script src="assets/js/imagesloaded.pkgd.min.js" defer></script>
+<script src="assets/js/isotope.pkgd.min.js" defer></script>
+<script src="assets/js/tilt.jquery.min.js" defer></script>
+<script src="assets/js/gsap.min.js" defer></script>
+<script src="assets/js/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/smooth-scroll.js" defer></script>
+<script src="assets/js/particles.min.js" defer></script>
+<script src="assets/js/particles-config.min.js" defer></script>
+<script src="assets/js/main.min.js" defer></script>
+<script src="assets/js/layout.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+<script src="assets/js/form.min.js" defer></script>
+
+<!-- ============================================================
+     CUSTOMER SUCCESS PAGE — PAGE-SPECIFIC JAVASCRIPT
+     Vanilla JS, self-contained. Handles:
+       1) Industry filter tabs on the story grid
+       2) YouTube video modal (open/close/escape/backdrop/scroll-lock)
+============================================================ -->
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 1) Grid filter ---------- */
+  var filterBtns = document.querySelectorAll(".cs-filter-btn");
+  var cards = document.querySelectorAll(".cs-card");
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      filterBtns.forEach(function (b) { b.classList.remove("is-active"); });
+      btn.classList.add("is-active");
+
+      var filter = btn.getAttribute("data-filter");
+      cards.forEach(function (card) {
+        var match = filter === "all" || card.getAttribute("data-cat") === filter;
+        card.classList.toggle("is-visible", match);
+      });
+    });
+  });
+
+  /* ---------- 2) Video modal ---------- */
+  var modal = document.getElementById("csVideoModal");
+  var frame = document.getElementById("csModalFrame");
+  var closeBtn = document.getElementById("csModalClose");
+  var triggers = document.querySelectorAll(".js-video-trigger");
+
+  function openModal(videoId) {
+    if (!videoId) return;
+    frame.src = "https://www.youtube.com/embed/" + videoId + "?autoplay=1&rel=0";
+    modal.classList.add("is-open");
+    document.body.classList.add("cs-no-scroll");
+  }
+
+  function closeModal() {
+    modal.classList.remove("is-open");
+    frame.src = ""; /* stop playback */
+    document.body.classList.remove("cs-no-scroll");
+  }
+
+  triggers.forEach(function (el) {
+    el.addEventListener("click", function (e) {
+      e.preventDefault();
+      openModal(el.getAttribute("data-video"));
+    });
+  });
+
+  closeBtn.addEventListener("click", closeModal);
+
+  /* close on backdrop click (but not when clicking inside the player) */
+  modal.addEventListener("click", function (e) {
+    if (e.target === modal) closeModal();
+  });
+
+  /* close on Escape key */
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && modal.classList.contains("is-open")) {
+      closeModal();
+    }
+  });
+})();
+</script>
+
+<!--
+<elevenlabs-convai agent-id="agent_2201kysjb247e45sqr35f50jhs5k"></elevenlabs-convai>
+<script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+-->
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "name": "Exhibition Marketing",
+  "containerId": "exhibition-marketing-container",
+  "image": "assets/img/products/exhibition-marketing.jpeg",
+  "overview": "A trade show booth has about three seconds to make someone stop walking — that's the actual design constraint, more than any general branding principle. We design booths and pre-show promotion around getting the right visitors to stop, not just look, and staff them with a plan for capturing contact details on the spot rather than relying on people remembering to follow up after the show ends.",
+  "additionalInfo": "The value of an exhibition is decided mostly by what happens after it closes — a booth that generated fifty conversations means little if none of those contacts get a timely follow-up. Lead capture and post-show outreach are built into the plan from the start, not treated as a separate task for someone else to handle later.",
+  "keyBenefits": [
+    "High Visibility – Get noticed with an impactful exhibition presence.",
+    "Lead Generation – Capture potential clients through strategic booth marketing.",
+    "Immersive Experience – Engage attendees with interactive displays and demos.",
+    "End-to-End Management – From setup to post-event follow-ups, we handle it all.",
+    "Data-Driven Insights – Optimize your exhibition marketing with performance tracking."
+  ],
+  "keyFeatures": [
+    "Custom Exhibition Booth Design",
+    "Promotional Campaigns & Branding",
+    "Interactive Demos & Engagement Activities",
+    "Social Media & Digital Promotions",
+    "Post-Event Follow-Ups & Lead Nurturing"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_5.svg",
+      "title": "Eye-Catching Booth Designs",
+      "text": "Attract visitors with innovative and visually compelling exhibition setups."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_6.svg",
+      "title": "Maximized Audience Interaction",
+      "text": "Utilize cutting-edge marketing tactics to engage attendees and convert them into leads."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do you ensure a successful exhibition marketing campaign?",
+      "answer": "A booth design that stops the right people, plus a lead capture and follow-up process that actually gets used after the show — most exhibition marketing fails on the follow-up, not the booth itself."
+    },
+    {
+      "question": "Do you offer customized booth design services?",
+      "answer": "Yes, booth design is built around your specific brand and the space and budget available for a given show."
+    },
+    {
+      "question": "How do you measure the success of an exhibition marketing campaign?",
+      "answer": "Footfall and engagement matter, but qualified leads captured and follow-up conversion rate are the numbers that actually reflect ROI."
+    }
+  ]
+}

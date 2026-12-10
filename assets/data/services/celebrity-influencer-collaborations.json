@@ -1,0 +1,47 @@
+{
+  "name": "Celebrity & Influencer Collaborations",
+  "containerId": "celebrity-influencer-container",
+  "image": "assets/img/products/celebrity-influencer.jpeg",
+  "overview": "Where our Social Media Marketing service builds your brand's own audience over time, this is about borrowing someone else's — a well-matched influencer or public figure lending their existing trust to your brand for a specific campaign. The match matters more than follower count: an influencer with a smaller but highly relevant audience usually converts better than a huge account with no real connection to your industry.",
+  "additionalInfo": "We vet fit before reach — an endorsement from someone whose audience doesn't actually overlap with your target customer looks impressive in a report but rarely drives real business results. Relevance to your specific audience is the filter we apply first.",
+  "keyBenefits": [
+    "Massive Reach – Tap into a celebrity's or influencer’s audience to expand brand visibility.",
+    "Enhanced Credibility – Build trust with endorsements from trusted public figures.",
+    "High Engagement – Drive audience interaction and conversions through influencer content.",
+    "Multi-Platform Exposure – Leverage Instagram, YouTube, TikTok, and more.",
+    "Targeted Campaigns – Connect with the right audience through relevant influencers."
+  ],
+  "keyFeatures": [
+    "Influencer & Celebrity Partnerships",
+    "Sponsored Social Media Campaigns",
+    "Live Streams, Webinars, & Product Launches",
+    "Brand Endorsements & Collaborations",
+    "Performance Tracking & ROI Analysis"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Authentic Brand Storytelling",
+      "text": "Leverage influencer credibility to create relatable and engaging brand narratives."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "High-Impact Campaigns",
+      "text": "Strategically designed influencer collaborations to maximize brand exposure and sales."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do you select the right influencers or celebrities for my brand?",
+      "answer": "Audience overlap with your actual target customer is the first filter, ahead of follower count — a smaller, relevant audience typically outperforms a large but disconnected one."
+    },
+    {
+      "question": "Which platforms are best for influencer collaborations?",
+      "answer": "Depends entirely on where your specific audience already spends time — Instagram and YouTube suit different campaign types than LinkedIn does."
+    },
+    {
+      "question": "How do you measure the success of influencer collaborations?",
+      "answer": "Engagement and reach matter, but conversions and actual attributable traffic are weighted more heavily, since a high-reach post that drives no action isn't the goal."
+    }
+  ]
+}

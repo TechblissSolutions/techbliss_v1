@@ -1,0 +1,378 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/aws.png",
+    "badgeIcon": "fab fa-aws",
+    "eyebrow": "AWS Database Services",
+    "titleHtml": "AWS <span class=\"landing-accent-text\">Database</span> Services",
+    "subheading": "A database that isn’t sized, backed up, or monitored correctly becomes a business risk long before it becomes a performance problem. TechBliss provides AWS database services covering AWS RDS setup, migration, and ongoing management, so your database infrastructure stays reliable as your application grows.",
+    "trustBadges": [
+      {
+        "icon": "fas fa-check-circle",
+        "text": "Certified AWS Partner"
+      },
+      {
+        "icon": "fas fa-headset",
+        "text": "24/7 Support"
+      },
+      {
+        "icon": "fas fa-map-marked-alt",
+        "text": "Pan-India Coverage"
+      },
+      {
+        "icon": "fas fa-coins",
+        "text": "Cost Optimization"
+      }
+    ],
+    "primaryCta": {
+      "text": "Talk to an AWS Expert",
+      "href": "#contact",
+      "icon": "fas fa-comments"
+    },
+    "secondaryCta": {
+      "text": "Call +91 9716813099",
+      "href": "tel:+919716813099",
+      "icon": "fas fa-phone"
+    },
+    "stats": [
+      {
+        "value": "13+",
+        "label": "Years Supporting Cloud Migrations"
+      },
+      {
+        "value": "24/7",
+        "label": "Infrastructure Monitoring"
+      },
+      {
+        "value": "150+",
+        "label": "Workloads Migrated"
+      },
+      {
+        "value": "30%",
+        "label": "Avg. Cost Reduction"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": "AWS Database Services",
+    "title": "AWS Database Services",
+    "text": "Whether you need a new AWS RDS environment, an AWS database migration service to move off legacy infrastructure, or a review of your current AWS RDS pricing, our AWS database services cover setup, migration, and ongoing management.",
+    "cards": [
+      {
+        "icon": "fas fa-database",
+        "title": "RDS Setup & Configuration",
+        "text": "Provisioning AWS RDS instances — MySQL, PostgreSQL, or other supported engines — sized correctly for your application’s read and write load."
+      },
+      {
+        "icon": "fas fa-exchange-alt",
+        "title": "Database Migration to AWS",
+        "text": "Moving your existing database to AWS RDS with a validated cutover plan, part of our broader AWS database migration service work."
+      },
+      {
+        "icon": "fas fa-tachometer-alt",
+        "title": "Performance Tuning & Scaling",
+        "text": "Query optimization, indexing review, and instance scaling to keep performance consistent as your data volume grows."
+      },
+      {
+        "icon": "fas fa-history",
+        "title": "Backup & Point-in-Time Recovery",
+        "text": "Automated backups and point-in-time recovery configured so a bad deployment or accidental deletion doesn’t become a data-loss incident."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "AWS Database Services We Provide",
+    "items": [
+      {
+        "icon": "fas fa-database",
+        "title": "RDS Setup & Configuration",
+        "text": "Provisioning AWS RDS instances — MySQL, PostgreSQL, or other supported engines — sized correctly for your application’s read and write load."
+      },
+      {
+        "icon": "fas fa-exchange-alt",
+        "title": "Database Migration to AWS",
+        "text": "Moving your existing database to AWS RDS with a validated cutover plan, part of our broader AWS database migration service work."
+      },
+      {
+        "icon": "fas fa-tachometer-alt",
+        "title": "Performance Tuning & Scaling",
+        "text": "Query optimization, indexing review, and instance scaling to keep performance consistent as your data volume grows."
+      },
+      {
+        "icon": "fas fa-history",
+        "title": "Backup & Point-in-Time Recovery",
+        "text": "Automated backups and point-in-time recovery configured so a bad deployment or accidental deletion doesn’t become a data-loss incident."
+      },
+      {
+        "icon": "fas fa-clone",
+        "title": "Multi-AZ & Read Replica Setup",
+        "text": "High-availability configurations and read replicas that keep your database available during maintenance and distribute read-heavy workloads."
+      },
+      {
+        "icon": "fas fa-user-shield",
+        "title": "Database Security & Access Control",
+        "text": "IAM database authentication, encryption at rest, and network isolation configured as part of every AWS database services engagement."
+      }
+    ]
+  },
+  "pricing": null,
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our AWS Clients Have Achieved",
+    "items": [
+      {
+        "value": "150+",
+        "label": "Workloads Migrated"
+      },
+      {
+        "value": "30%",
+        "label": "Avg. Cost Reduction"
+      },
+      {
+        "value": "99.9%",
+        "label": "Uptime SLA Delivered"
+      },
+      {
+        "value": "24hr",
+        "label": "Avg. Support Response Time"
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What We Work With",
+    "title": "AWS Services You Get Through Your Partner",
+    "items": [
+      {
+        "icon": "fas fa-cloud",
+        "text": "RDS"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "DynamoDB"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "Aurora"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "Redshift"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "ElastiCache"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "Database Migration Service"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "CloudWatch"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "IAM"
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss for AWS Database Services",
+    "text": "Choosing an AWS partner isn’t only about technical implementation — businesses also need reliable communication, ongoing support, and a clear understanding of their operational requirements. TechBliss works with businesses across India on aws database services, from initial planning through ongoing management.",
+    "cta": {
+      "text": "Talk to an AWS Expert",
+      "href": "#contact"
+    },
+    "items": [
+      {
+        "icon": "fas fa-drafting-compass",
+        "title": "Practical Cloud Planning",
+        "text": "We recommend AWS resources according to your actual workload instead of using the same setup for every business."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Secure AWS Environments",
+        "text": "Security controls, access permissions, and monitoring are considered as part of the setup, not added afterward."
+      },
+      {
+        "icon": "fas fa-expand-arrows-alt",
+        "title": "Scalable Infrastructure",
+        "text": "Resources configured around current requirements while keeping future growth in mind."
+      },
+      {
+        "icon": "fas fa-headset",
+        "title": "24/7 Support",
+        "text": "Businesses receive continued assistance with operations, troubleshooting, and optimization."
+      },
+      {
+        "icon": "fas fa-coins",
+        "title": "Cost-Conscious Architecture",
+        "text": "We review resource utilization and look for opportunities to avoid unnecessary AWS spending without compromising performance."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Engagement Process",
+    "steps": [
+      {
+        "title": "Assessment & Planning",
+        "text": "We review your current setup, workload, and business requirements before recommending an approach."
+      },
+      {
+        "title": "Architecture & Configuration",
+        "text": "Resources configured according to your actual workload, not a default template."
+      },
+      {
+        "title": "Deployment & Validation",
+        "text": "Changes rolled out in phases with validation at each step, so nothing breaks mid-cutover."
+      },
+      {
+        "title": "Ongoing Management & Optimization",
+        "text": "Monitoring, backup, security review, and cost optimization on a regular schedule after go-live."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries We Support",
+    "items": [
+      {
+        "icon": "fas fa-laptop-code",
+        "text": "IT & SaaS Companies"
+      },
+      {
+        "icon": "fas fa-shopping-cart",
+        "text": "E-commerce & D2C Brands"
+      },
+      {
+        "icon": "fas fa-chart-line",
+        "text": "FinTech & Financial Services"
+      },
+      {
+        "icon": "fas fa-hospital",
+        "text": "Healthcare & HealthTech"
+      },
+      {
+        "icon": "fas fa-graduation-cap",
+        "text": "EdTech"
+      },
+      {
+        "icon": "fas fa-industry",
+        "text": "Manufacturing & Logistics"
+      },
+      {
+        "icon": "fas fa-film",
+        "text": "Media & Entertainment"
+      },
+      {
+        "icon": "fas fa-rocket",
+        "text": "Startups & Scale-ups"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Our Clients Say About Our AWS Database Services",
+    "items": [
+      {
+        "quote": "We needed aws database services handled by people who understood our actual traffic patterns, not a one-size-fits-all setup. That’s exactly what we got.",
+        "name": "Amit Verma",
+        "role": "CTO, SaaS Company"
+      },
+      {
+        "quote": "Cost visibility was our biggest gap before this engagement. We now get a clear monthly breakdown and our bill has dropped significantly.",
+        "name": "Sana Kapoor",
+        "role": "Finance Head, E-commerce Brand"
+      },
+      {
+        "quote": "The team documented everything clearly enough that our own engineers could pick up maintenance without a learning curve.",
+        "name": "Rohan Mehta",
+        "role": "IT Director, Financial Services Firm"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — AWS Database Services",
+    "items": [
+      {
+        "question": "What does TechBliss’s aws database services cover?",
+        "answer": "Our aws database services covers assessment, setup or migration, security configuration, and ongoing management, so you’re not left configuring AWS alone or waiting in Amazon’s general support queue."
+      },
+      {
+        "question": "Is TechBliss a certified AWS partner?",
+        "answer": "Yes. TechBliss Solutions works with certified AWS expertise to provision, architect, and support AWS infrastructure for businesses across India."
+      },
+      {
+        "question": "How is pricing structured for this service?",
+        "answer": "AWS itself bills on consumption — compute, storage, and data transfer used. Our engagement is priced separately from your AWS bill and scoped to the setup, migration, or management work involved."
+      },
+      {
+        "question": "Do you provide ongoing support after setup?",
+        "answer": "Yes, our service includes 24/7 support for infrastructure incidents, scaling events, and configuration issues, not just support during the initial setup window."
+      },
+      {
+        "question": "Can you help reduce our AWS costs?",
+        "answer": "Yes, cost optimization is part of our ongoing management — reviewing resource usage, storage classes, and instance sizing typically reduces client bills by 20-30% within the first quarter."
+      },
+      {
+        "question": "Do you support businesses outside Delhi NCR?",
+        "answer": "Yes, while we’re based in East Delhi, our AWS support is remote-first and available to businesses anywhere in India."
+      },
+      {
+        "question": "How long does a typical engagement take?",
+        "answer": "Timelines vary by scope — a single-service setup can complete within one to two weeks, while a full migration typically takes two to six weeks depending on complexity."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Get Started With AWS Database Services?",
+    "text": "Get a free assessment from an AWS partner that answers the phone — no obligation, just a clear plan.",
+    "primaryCta": {
+      "text": "Book a Free Assessment",
+      "href": "#contact",
+      "icon": "fas fa-calendar-check"
+    },
+    "secondaryCta": {
+      "text": "Call +91 9716813099",
+      "href": "tel:+919716813099",
+      "icon": "fas fa-phone"
+    }
+  },
+  "related": {
+    "title": "Explore More AWS Services",
+    "items": [
+      {
+        "icon": "fab fa-aws",
+        "text": "AWS Services Overview",
+        "href": "aws.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "AWS Cloud Services",
+        "href": "aws-cloud-services.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "AWS Hosting Services",
+        "href": "aws-hosting-services.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "AWS EC2 Services",
+        "href": "aws-ec2-services.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "AWS S3 Services",
+        "href": "aws-s3-services.html"
+      },
+      {
+        "icon": "fas fa-cloud",
+        "text": "AWS Cloud Migration Services",
+        "href": "aws-cloud-migration-services.html"
+      }
+    ]
+  }
+}

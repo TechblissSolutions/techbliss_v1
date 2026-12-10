@@ -1,0 +1,46 @@
+{
+  "name": "Setup & Implementation",
+  "containerId": "setup-implementation-container",
+  "image": "assets/img/products/setup-implementation.jpeg",
+  "overview": "Rolling out any new system — whether it's a cloud platform, new software, or a piece of infrastructure — tends to go wrong in the same place: nobody tested it with real users before flipping the switch for everyone. We run implementation as a staged process: plan the configuration around how the business actually operates, test it with a small group first, and only expand to the full team once the rough edges are found and fixed, rather than discovering them during a company-wide go-live.",
+  "additionalInfo": "The difference between a smooth rollout and a chaotic one usually comes down to training timing — teaching people to use a new system before it goes live, not after they're already stuck trying to work in it. We build training into the implementation timeline itself, not as a follow-up afterthought.",
+  "keyBenefits": [
+    "Seamless Deployment – Quick and efficient setup with minimal downtime",
+    "Optimized Performance – Configured for maximum efficiency and security",
+    "Expert Guidance – Dedicated professionals for smooth implementation",
+    "Scalability – Future-proof solutions tailored to business growth"
+  ],
+  "keyFeatures": [
+    "Cloud & Software Setup (Google Workspace, Microsoft 365, Zoho, etc.)",
+    "Enterprise IT Infrastructure Deployment",
+    "System Integration & Custom Configuration",
+    "Security & Compliance Implementation",
+    "24/7 Support & Troubleshooting"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Customized IT Implementation",
+      "text": "Tailored setup solutions that align with your business needs."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Technical Assistance",
+      "text": "Ongoing support to ensure a smooth and uninterrupted transition."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What types of IT setups do you handle?",
+      "answer": "Cloud platforms, business software, and infrastructure deployments across businesses of different sizes — the approach scales with complexity rather than following one fixed process regardless of scope."
+    },
+    {
+      "question": "Can you migrate our existing data and systems?",
+      "answer": "Data migration specifically is handled as its own dedicated service — see Data Migration — since it has different planning requirements than a general software rollout."
+    },
+    {
+      "question": "Do you provide post-implementation support?",
+      "answer": "Yes, support continues past go-live for the adjustment period when staff are still learning the new system and issues that only surface under real use come up."
+    }
+  ]
+}

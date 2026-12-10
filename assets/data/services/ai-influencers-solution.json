@@ -1,0 +1,47 @@
+{
+  "name": "AI Influencers (Songs, Photos, Videos)",
+  "containerId": "ai-influencers-container",
+  "image": "assets/img/products/ai-influencers.jpeg",
+  "overview": "This is about building a recurring virtual persona — a consistent AI character your brand uses across campaigns, not a one-off generated image or clip. We design the persona's visual identity and voice once, then produce ongoing content around it — photos, videos, even original music — so the same recognizable face represents your brand consistently over time, the way a human brand ambassador would, minus the scheduling and appearance-fee constraints of hiring one.",
+  "additionalInfo": "Consistency is the entire point of a persona — if the AI influencer looks noticeably different from one post to the next, it stops reading as a character and starts reading as disconnected generated images. We maintain a reference model for the persona's appearance across every piece of content produced, precisely to avoid that drift.",
+  "keyBenefits": [
+    "AI-Generated Songs – Create unique, brand-aligned music tracks with AI-powered composition.",
+    "Lifelike AI Photos – Generate stunning images of AI influencers for campaigns and branding.",
+    "Automated Video Production – AI-driven influencers can produce high-quality videos with engaging storytelling.",
+    "Cost-Effective Content Creation – Reduce production costs while maintaining high creative quality.",
+    "Customizable AI Personalities – Tailor AI influencers to fit your brand’s identity and style."
+  ],
+  "keyFeatures": [
+    "AI-Generated Music Composition for Branding & Advertising",
+    "Realistic AI Photos for Social Media & Marketing Campaigns",
+    "AI-Driven Video Production with Human-Like Expressions & Speech",
+    "Seamless Integration with Social Media, Ads, and Digital Campaigns",
+    "Performance Analytics & AI Optimization for Targeted Engagement"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "AI-Powered Creativity",
+      "text": "Harness AI to create music, images, and videos that enhance brand storytelling."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Scalable & Future-Ready Content",
+      "text": "Produce unlimited high-quality digital assets with AI-driven efficiency."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do AI influencers create songs, photos, and videos?",
+      "answer": "Generative AI models produce the persona's visual likeness and voice consistently across content, built from a reference design established at the start of the project rather than generated fresh and inconsistently each time."
+    },
+    {
+      "question": "Can AI-generated content be customized for my brand?",
+      "answer": "Yes — the persona's look, voice, and personality are designed around your brand from the outset, not adapted from a stock template."
+    },
+    {
+      "question": "What industries can benefit from AI influencers?",
+      "answer": "Entertainment, fashion, advertising, and e-commerce brands looking for a consistent recurring character tend to get the most value, since the format rewards ongoing use rather than a single campaign."
+    }
+  ]
+}

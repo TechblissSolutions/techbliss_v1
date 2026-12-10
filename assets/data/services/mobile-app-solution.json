@@ -1,0 +1,46 @@
+{
+  "name": "Mobile App Solution",
+  "containerId": "mobile-app-container",
+  "image": "assets/img/products/mobile-app-solution.jpeg",
+  "overview": "Not every business idea that sounds like an app actually needs to be one — a lot of use cases are served just as well by a fast, mobile-optimized website, at a fraction of the cost and without the App Store approval cycle. Where a native or cross-platform app genuinely is the right call — offline functionality, push notifications, device features a browser can't access — we build for Android and iOS with that specific need driving the technical decisions, rather than defaulting to 'build an app' because that's what got asked for.",
+  "additionalInfo": "App development doesn't end at launch — app store review changes, OS updates break things that worked fine last month, and users expect bug fixes fast. We stay involved past deployment for exactly that reason, since an abandoned app quietly stops working within a year or two as the platforms underneath it change.",
+  "keyBenefits": [
+    "Cross-Platform Compatibility – Develop apps for Android, iOS, or both",
+    "User-Centric UI/UX – Intuitive designs for better user engagement",
+    "Scalability – Apps built to grow with your business needs",
+    "Seamless Integration – API and third-party service integration"
+  ],
+  "keyFeatures": [
+    "Custom Android & iOS App Development",
+    "UI/UX Design & Prototyping",
+    "API & Third-Party Integrations",
+    "App Security & Performance Optimization",
+    "24/7 App Maintenance & Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Innovative & Scalable Solutions",
+      "text": "Develop high-performance mobile apps tailored to your business goals."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Technical Support",
+      "text": "Ensure your app runs smoothly with round-the-clock assistance and updates."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What types of mobile apps do you develop?",
+      "answer": "Business, e-commerce, and on-demand service apps for Android and iOS — though we'll also tell you honestly if your use case would work just as well as a mobile website, since that's often the cheaper and faster path."
+    },
+    {
+      "question": "Can you integrate third-party services into our app?",
+      "answer": "Yes — payment gateways, CRM, and other APIs get integrated based on what the app actually needs to do, not bundled in by default."
+    },
+    {
+      "question": "Do you provide ongoing maintenance and updates?",
+      "answer": "Yes, and this matters more for apps than most other software — OS updates from Apple and Google routinely break things that worked fine the version before, so ongoing maintenance isn't optional if the app needs to keep working."
+    }
+  ]
+}

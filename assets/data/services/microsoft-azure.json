@@ -1,0 +1,46 @@
+{
+  "name": "Microsoft Azure",
+  "containerId": "azure-container",
+  "image": "assets/img/products/microsoft-azure.jpeg",
+  "overview": "For a business already running Microsoft 365, Azure is usually the path of least resistance for cloud infrastructure — the same Entra ID directory that manages Microsoft 365 logins can extend to control access to virtual machines and applications on Azure, instead of standing up a completely separate identity system. We handle virtual machine deployment, set up Azure AD/Entra ID integration so access policies stay consistent across both environments, and configure storage and database services (Blob Storage, Azure SQL) around actual workload needs rather than default tiers.",
+  "additionalInfo": "Migrating an on-premise server to Azure isn't a lift-and-shift most of the time — dependencies between applications, licensing considerations, and network configuration all need to be mapped first. We plan that groundwork before moving anything, so the migration doesn't surface a dependency nobody accounted for halfway through.",
+  "keyBenefits": [
+    "Scalability & Flexibility – Easily scale computing resources based on business needs",
+    "Advanced Security – Built-in security features, encryption, and compliance solutions",
+    "AI & Data Analytics – Leverage Azure AI, Machine Learning, and Power BI for insights",
+    "Cost Optimization – Manage cloud costs efficiently with Azure cost-saving tools"
+  ],
+  "keyFeatures": [
+    "Azure Cloud Migration & Infrastructure Setup",
+    "Virtual Machines (VMs) & Kubernetes (AKS) Deployment",
+    "Azure Storage & Database Management (SQL, CosmosDB, Blob Storage)",
+    "Security & Compliance Management",
+    "24/7 Monitoring & Cloud Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Seamless Cloud Migration",
+      "text": "Efficiently move your IT infrastructure to Azure with minimal downtime."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Azure Support",
+      "text": "Continuous monitoring and expert assistance to ensure smooth cloud operations."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can Microsoft Azure benefit my business?",
+      "answer": "The main advantage is continuity with Microsoft 365 — the same identity and access management (Entra ID) can govern both your productivity apps and your cloud infrastructure, instead of managing two separate systems."
+    },
+    {
+      "question": "Can you migrate our existing infrastructure to Microsoft Azure?",
+      "answer": "Yes — we map application dependencies and licensing considerations before migrating, since moving a server without understanding what else depends on it is how migrations go wrong."
+    },
+    {
+      "question": "Do you offer ongoing support for Azure services?",
+      "answer": "Yes, including access policy management through Entra ID and cost monitoring across your Azure resources."
+    }
+  ]
+}

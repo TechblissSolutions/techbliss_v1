@@ -1,0 +1,47 @@
+{
+  "name": "Conversion Rate Optimization (CRO)",
+  "containerId": "cro-container",
+  "image": "assets/img/products/conversion-rate-optimization.jpeg",
+  "overview": "Every other marketing service is about getting more people to your site; CRO is about what happens once they're already there and leave without doing anything. We watch how visitors actually behave — where they drop off in a form, which sections of a landing page get ignored via heatmap data — and test specific changes against that evidence, rather than redesigning a whole page based on a hunch about what might convert better.",
+  "additionalInfo": "A/B testing only produces reliable answers with enough traffic to reach statistical significance — running a test on a page that gets ten visitors a day and calling the result meaningful is a common mistake. We scope tests to what the actual traffic volume can support.",
+  "keyBenefits": [
+    "Higher Conversion Rates – Optimize user journeys for better engagement and conversions.",
+    "A/B Testing & Experimentation – Test variations to improve performance and maximize ROI.",
+    "Landing Page Optimization – Improve design, content, and CTAs for better results.",
+    "Data-Driven Decision Making – Leverage analytics and AI-driven insights.",
+    "Funnel Optimization – Refine each stage of the sales funnel for higher efficiency."
+  ],
+  "keyFeatures": [
+    "Landing Page Design & Optimization",
+    "A/B Testing & Split Testing Strategies",
+    "Heatmap Analysis & User Behavior Tracking",
+    "Sales Funnel Optimization & Lead Flow Analysis",
+    "AI-Powered Analytics & Performance Monitoring"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Data-Driven Growth",
+      "text": "Enhance conversions with AI-powered insights and strategic optimizations."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Optimized User Experience",
+      "text": "Improve website navigation, engagement, and usability for higher retention."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is Conversion Rate Optimization (CRO)?",
+      "answer": "It's the practice of improving what percentage of your existing visitors take a desired action — filling out a form, completing a purchase — based on observed behavior rather than guesswork about what might work better."
+    },
+    {
+      "question": "How does A/B testing improve conversions?",
+      "answer": "It replaces opinion with evidence — two versions of a page run simultaneously, and the one that actually performs better with real visitors wins, rather than whichever version looked better in a meeting."
+    },
+    {
+      "question": "Can CRO work for eCommerce and service-based businesses?",
+      "answer": "Yes, though what counts as a 'conversion' differs — a completed purchase for e-commerce versus a booked consultation for a service business — so the specific pages and tests we prioritize depend on that distinction."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Custom AI-Generated Content (Songs, Photos, Videos)",
+  "containerId": "ai-generated-content-container",
+  "image": "assets/img/products/ai-generated-content.jpeg",
+  "overview": "Not every content need justifies building a full recurring persona — sometimes a business just needs a one-off background score for an ad, a set of AI-enhanced product photos, or a short animated clip for a single campaign. This service covers that ad-hoc, project-based AI content generation: a specific deliverable for a specific need, without the ongoing character-consistency work a persona-based project requires.",
+  "additionalInfo": "Turnaround is faster than a persona project for exactly that reason — there's no reference model to build and maintain first, just the direct output you need. Style and tone are still matched to your brand, but scoped to the single piece of content being produced.",
+  "keyBenefits": [
+    "Fast & Scalable Content Creation – Generate media content in minutes with AI.",
+    "Unique & Customizable – Tailored songs, images, and videos that match brand identity.",
+    "Cost-Effective – Reduce production costs while maintaining high-quality outputs.",
+    "AI-Powered Creativity – Advanced algorithms generate engaging, trend-driven content.",
+    "Seamless Integration – Content optimized for social media, websites, and digital ads."
+  ],
+  "keyFeatures": [
+    "AI-Composed Music & Background Scores",
+    "AI-Enhanced Photo Editing & Custom Artwork",
+    "AI-Powered Video Generation & Animation",
+    "Style & Tone Customization for Branding",
+    "Multi-Platform Optimization (Social Media, Ads, Marketing)"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Personalized AI-Driven Content",
+      "text": "Get unique, AI-generated songs, photos, and videos tailored to your brand’s style."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Effortless High-Quality Production",
+      "text": "AI automates and enhances content creation, saving time and resources."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can AI-generated songs be customized for different industries?",
+      "answer": "Yes — custom compositions are produced for advertisements, branding, and entertainment use, matched to whatever style and tone the project calls for."
+    },
+    {
+      "question": "How does AI improve photo and video quality?",
+      "answer": "AI tools enhance resolution, remove imperfections, and apply consistent artistic styles, producing polished output faster than manual editing alone."
+    },
+    {
+      "question": "What are the usage rights for AI-generated content?",
+      "answer": "Copyright law around AI-generated content is still evolving and varies by jurisdiction and how the content is created — we'll walk through what that means for your specific project rather than giving a blanket guarantee that doesn't reflect the actual legal landscape."
+    }
+  ]
+}

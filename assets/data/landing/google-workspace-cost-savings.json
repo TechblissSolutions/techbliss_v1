@@ -1,0 +1,357 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Free Google Workspace Cost Audit",
+    "titleHtml": "Stop <span class=\"landing-accent-text\">Overpaying</span> for Google Workspace",
+    "subheading": "Most businesses we audit are paying for at least one license tier higher than they need, or carrying unused seats from employees who left months ago. TechBliss runs a free Google Workspace cost audit and shows you exactly where the savings are — before you commit to anything.",
+    "trustBadges": [
+      {
+        "icon": "fas fa-check-circle",
+        "text": "Free Audit"
+      },
+      {
+        "icon": "fas fa-headset",
+        "text": "No Obligation"
+      },
+      {
+        "icon": "fas fa-gift",
+        "text": "30% Avg. Savings Identified"
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "text": "24/7 Support"
+      }
+    ],
+    "primaryCta": {
+      "text": "Get My Free Cost Audit",
+      "href": "#contact",
+      "icon": "fas fa-comments"
+    },
+    "secondaryCta": {
+      "text": "Call +91 9716813099",
+      "href": "tel:+919716813099",
+      "icon": "fas fa-phone"
+    },
+    "stats": [
+      {
+        "value": "30%",
+        "label": "Avg. Savings Identified"
+      },
+      {
+        "value": "13+",
+        "label": "Years in Business"
+      },
+      {
+        "value": "500+",
+        "label": "Licenses Audited & Migrated"
+      },
+      {
+        "value": "24hr",
+        "label": "Avg. Audit Turnaround"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Free Google Workspace Cost Audit",
+    "title": "Stop Overpaying for Google Workspace",
+    "text": "The audit is free and comes with no obligation to switch — some businesses we audit are already on the right plan, and we tell them that too. The goal is an honest read on whether your Google Workspace spend matches what your team actually uses.",
+    "cards": [
+      {
+        "icon": "fas fa-search-dollar",
+        "title": "License Tier Audit",
+        "text": "Reviewing whether your current tier actually matches your storage, security, and Meet participant needs, or if you’re paying for headroom you don’t use."
+      },
+      {
+        "icon": "fas fa-user-slash",
+        "title": "Unused Seat Identification",
+        "text": "Finding licenses still billed for employees who’ve left or accounts that were never fully deprovisioned."
+      },
+      {
+        "icon": "fas fa-file-invoice-dollar",
+        "title": "Renewal Cost Review",
+        "text": "Checking your renewal pricing against current published rates, since legacy pricing sometimes drifts above what new customers pay."
+      },
+      {
+        "icon": "fas fa-layer-group",
+        "title": "Billing Consolidation",
+        "text": "Combining scattered licenses under one consolidated invoice if your team has grown through multiple sign-ups over time."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "What’s Included",
+    "items": [
+      {
+        "icon": "fas fa-search-dollar",
+        "title": "License Tier Audit",
+        "text": "Reviewing whether your current tier actually matches your storage, security, and Meet participant needs, or if you’re paying for headroom you don’t use."
+      },
+      {
+        "icon": "fas fa-user-slash",
+        "title": "Unused Seat Identification",
+        "text": "Finding licenses still billed for employees who’ve left or accounts that were never fully deprovisioned."
+      },
+      {
+        "icon": "fas fa-file-invoice-dollar",
+        "title": "Renewal Cost Review",
+        "text": "Checking your renewal pricing against current published rates, since legacy pricing sometimes drifts above what new customers pay."
+      },
+      {
+        "icon": "fas fa-layer-group",
+        "title": "Billing Consolidation",
+        "text": "Combining scattered licenses under one consolidated invoice if your team has grown through multiple sign-ups over time."
+      },
+      {
+        "icon": "fas fa-exchange-alt",
+        "title": "Switching Resellers Without Downtime",
+        "text": "If you’re moving from another reseller, we handle the transfer without disrupting mail flow."
+      },
+      {
+        "icon": "fas fa-chart-line",
+        "title": "Ongoing Cost Monitoring",
+        "text": "Quarterly reviews after the initial audit, so savings don’t quietly disappear again next year."
+      }
+    ]
+  },
+  "pricing": null,
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Google Workspace Clients Have Achieved",
+    "items": [
+      {
+        "value": "500+",
+        "label": "Mailboxes Migrated"
+      },
+      {
+        "value": "24hr",
+        "label": "Average Migration Turnaround"
+      },
+      {
+        "value": "40%",
+        "label": "Fewer Support Tickets Post-Onboarding"
+      },
+      {
+        "value": "100%",
+        "label": "Domains Kept Live During Cutover"
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What’s Included",
+    "title": "Google Workspace Apps You Get",
+    "items": [
+      {
+        "icon": "fas fa-envelope",
+        "text": "Gmail"
+      },
+      {
+        "icon": "fas fa-hdd",
+        "text": "Drive"
+      },
+      {
+        "icon": "fas fa-file-alt",
+        "text": "Docs"
+      },
+      {
+        "icon": "fas fa-table",
+        "text": "Sheets"
+      },
+      {
+        "icon": "fas fa-video",
+        "text": "Meet"
+      },
+      {
+        "icon": "fas fa-calendar-alt",
+        "text": "Calendar"
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "text": "Vault"
+      },
+      {
+        "icon": "fas fa-users-cog",
+        "text": "Admin Console"
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss",
+    "text": "The audit is free and comes with no obligation to switch — some businesses we audit are already on the right plan, and we tell them that too. The goal is an honest read on whether your Google Workspace spend matches what your team actually uses.",
+    "cta": {
+      "text": "Get My Free Cost Audit",
+      "href": "#contact"
+    },
+    "items": [
+      {
+        "icon": "fas fa-search-dollar",
+        "title": "Honest, No-Obligation Audit",
+        "text": "If you’re already on the right plan, we’ll tell you that instead of pushing a switch."
+      },
+      {
+        "icon": "fas fa-percentage",
+        "title": "30% Average Savings Identified",
+        "text": "Across audited accounts, right-sizing typically uncovers meaningful savings within the first review."
+      },
+      {
+        "icon": "fas fa-certificate",
+        "title": "Authorized Reseller Status",
+        "text": "Any recommended changes are provisioned directly through Google’s partner program."
+      },
+      {
+        "icon": "fas fa-clock",
+        "title": "24-Hour Audit Turnaround",
+        "text": "A cost breakdown in your inbox within a day of sharing your current billing details."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Process",
+    "steps": [
+      {
+        "title": "Assessment",
+        "text": "We review your team size, current setup, and requirements to recommend the right approach."
+      },
+      {
+        "title": "Setup & Verification",
+        "text": "Domain, DNS, and admin console configured and verified before anything goes live."
+      },
+      {
+        "title": "Migration & Go-Live",
+        "text": "Data migrated with a rollback plan in place, validated before we call it complete."
+      },
+      {
+        "title": "Training & Ongoing Support",
+        "text": "Staff training delivered, followed by 24/7 support for admin console and account issues."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries We Support",
+    "items": [
+      {
+        "icon": "fas fa-chart-line",
+        "text": "Financial Services"
+      },
+      {
+        "icon": "fas fa-laptop-code",
+        "text": "IT & Product Companies"
+      },
+      {
+        "icon": "fas fa-shopping-cart",
+        "text": "E-commerce & D2C"
+      },
+      {
+        "icon": "fas fa-industry",
+        "text": "Manufacturing"
+      },
+      {
+        "icon": "fas fa-hospital",
+        "text": "Healthcare"
+      },
+      {
+        "icon": "fas fa-hotel",
+        "text": "Hospitality"
+      },
+      {
+        "icon": "fas fa-graduation-cap",
+        "text": "Education"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "Corporate Offices"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Our Clients Say",
+    "items": [
+      {
+        "quote": "The pricing was exactly what was quoted, no surprise add-ons when the invoice came. That alone made this an easy decision.",
+        "name": "Aditi Rao",
+        "role": "Operations Head, Financial Services Firm"
+      },
+      {
+        "quote": "Our migration happened over a weekend and nobody on Monday morning even noticed anything had changed.",
+        "name": "Farhan Sheikh",
+        "role": "IT Manager, Media Company"
+      },
+      {
+        "quote": "Support actually picks up the phone. That shouldn’t be a selling point but after our last vendor, it is.",
+        "name": "Neha Kulkarni",
+        "role": "Founder, Product Startup"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Is the cost audit really free?",
+        "answer": "Yes, the audit is free with no obligation to switch providers or plans afterward."
+      },
+      {
+        "question": "What information do you need to run the audit?",
+        "answer": "A recent Google Workspace invoice and an approximate headcount is usually enough for an initial estimate; a full audit may ask for admin console read access."
+      },
+      {
+        "question": "What if the audit shows we’re already on the right plan?",
+        "answer": "Then we’ll tell you that directly — the audit is meant to be an honest read on your spend, not a sales pitch regardless of the outcome."
+      },
+      {
+        "question": "Can you help if we’re on a different reseller right now?",
+        "answer": "Yes, we can review your current setup and, if it makes sense to switch, handle the transfer without disrupting mail flow."
+      },
+      {
+        "question": "How much can businesses typically save?",
+        "answer": "Audited accounts have identified savings averaging around 30%, mainly from unused seats and over-provisioned tiers, though results vary by account."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Find Out What You’re Overpaying For",
+    "text": "Get a free, no-obligation cost audit of your current Google Workspace spend.",
+    "primaryCta": {
+      "text": "Get My Free Cost Audit",
+      "href": "#contact",
+      "icon": "fas fa-calendar-check"
+    },
+    "secondaryCta": {
+      "text": "Call +91 9716813099",
+      "href": "tel:+919716813099",
+      "icon": "fas fa-phone"
+    }
+  },
+  "comparisonTable": {
+    "eyebrow": "Compare",
+    "title": "Signs You’re Overpaying vs. What a Right-Sized Setup Looks Like",
+    "headers": [
+      "Signs You’re Overpaying",
+      "What We Fix"
+    ],
+    "rows": [
+      [
+        "Paying Business Plus for a team that never uses Vault",
+        "Right-sized to Business Standard"
+      ],
+      [
+        "5+ licenses still active for former employees",
+        "Deprovisioned and removed from billing"
+      ],
+      [
+        "Multiple separate invoices across teams",
+        "Consolidated into one invoice"
+      ],
+      [
+        "No idea what your renewal price will be",
+        "Locked-in, reviewed pricing"
+      ]
+    ]
+  },
+  "related": null
+}

@@ -1,0 +1,158 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fas fa-robot",
+    "eyebrow": "AI Automation Agency for Growing Teams",
+    "titleHtml": "The AI Automation <span class=\"landing-accent-text\">Agency</span> That Removes Repetitive Work",
+    "subheading": "TechBliss Solutions is an AI automation agency building custom chatbots, workflow automations, and AI agents that take repetitive manual work off your team's plate — not a generic chatbot template, but automation scoped to how your business actually operates.",
+    "trustBadges": [
+      { "icon": "fas fa-robot", "text": "Custom AI Agents" },
+      { "icon": "fas fa-bolt", "text": "Workflow Automation" },
+      { "icon": "fas fa-comments", "text": "AI Chatbots" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" }
+    ],
+    "primaryCta": { "text": "Automate My Workflow", "href": "#contact", "icon": "fas fa-bolt" },
+    "secondaryCta": { "text": "See How It Works", "href": "#contact", "icon": "fas fa-route" },
+    "stats": [
+      { "value": "40%", "label": "Average Manual Work Reduced" },
+      { "value": "24/7", "label": "Automated Response Coverage" },
+      { "value": "13+", "label": "Years in Automation & IT" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why Automation, Not Just Software",
+    "title": "What an AI Automation Agency Should Build For You",
+    "text": "Most businesses don't need more software — they need the software they already have to talk to each other without someone manually copying data between systems. An AI automation agency like TechBliss Solutions maps your actual workflows first, then builds chatbots, integrations, and AI agents that plug into your existing tools instead of asking you to replace them.",
+    "cards": [
+      { "icon": "fas fa-sitemap", "title": "Workflow Mapping First", "text": "We document how work actually moves through your team before recommending any automation, so we're not automating the wrong step." },
+      { "icon": "fas fa-comments", "title": "Chatbots That Actually Resolve Issues", "text": "AI chatbots trained on your real FAQs and processes, not a generic script that just deflects to a human anyway." },
+      { "icon": "fas fa-plug", "title": "Integrates With What You Have", "text": "Automation connects to your existing CRM, spreadsheets, and tools instead of requiring a full software replacement." },
+      { "icon": "fas fa-chart-line", "title": "Measurable Time Saved", "text": "Every automation is scoped with a clear before-and-after on hours saved, not just a demo that looks impressive." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Build",
+    "title": "Our AI Automation Agency Services",
+    "items": [
+      { "icon": "fas fa-comments", "title": "Custom AI Chatbots", "text": "Chatbots trained on your business's actual data for customer support, WhatsApp, and lead qualification." },
+      { "icon": "fas fa-robot", "title": "AI Agents", "text": "Autonomous agents that handle multi-step tasks like data entry, follow-ups, and report generation." },
+      { "icon": "fas fa-bolt", "title": "Workflow Automation", "text": "Connecting your existing tools so data flows automatically instead of manual copy-paste between systems." },
+      { "icon": "fas fa-chart-bar", "title": "Predictive Analytics", "text": "AI-driven insights from your existing business data to support decision-making." },
+      { "icon": "fas fa-users-cog", "title": "AI Influencer & Content Tools", "text": "AI-assisted content generation workflows for marketing and social teams." },
+      { "icon": "fas fa-headset", "title": "24/7 Automation Support", "text": "Ongoing monitoring and fixes for automations already in production, not just a one-time build." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "How We Price",
+    "title": "AI Automation Agency Engagement Options",
+    "text": "AI automation agency engagements vary widely in scope — here's the general shape of how we typically structure ours.",
+    "plans": [
+      { "name": "Single Workflow", "price": "₹35,000", "period": "project", "desc": "For automating one specific repetitive process", "features": ["1 workflow automated", "Basic integration", "2 weeks turnaround", "30-day support"], "cta": { "text": "Start Here", "href": "#contact" } },
+      { "name": "Chatbot Build", "price": "₹60,000", "period": "project", "desc": "For a custom-trained AI chatbot deployment", "features": ["Trained on your data", "WhatsApp & web deployment", "Lead qualification logic", "60-day support"], "featured": true, "featuredLabel": "Most Popular", "cta": { "text": "Build My Chatbot", "href": "#contact" } },
+      { "name": "Multi-Workflow Automation", "price": "₹1,50,000+", "period": "project", "desc": "For automating several connected processes", "features": ["3-5 workflows automated", "CRM & tool integration", "AI agent deployment", "Ongoing monitoring"], "cta": { "text": "Talk to Sales", "href": "#contact" } },
+      { "name": "Ongoing Automation Partner", "price": "Custom", "period": "month", "desc": "For continuous automation as your business grows", "features": ["Dedicated automation team", "Monthly new automations", "Priority support", "Quarterly strategy review"], "cta": { "text": "Get a Quote", "href": "#contact" } }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our AI Automation Agency Clients Have Achieved",
+    "items": [
+      { "value": "40%", "label": "Average Manual Work Reduced" },
+      { "value": "60+", "label": "Automations Deployed" },
+      { "value": "24/7", "label": "Chatbot Availability" },
+      { "value": "2wk", "label": "Average Time to First Automation" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What We Work With",
+    "title": "Platforms Our AI Automation Agency Integrates",
+    "items": [
+      { "icon": "fab fa-whatsapp", "text": "WhatsApp Business" },
+      { "icon": "fas fa-comments", "text": "Chatbot Platforms" },
+      { "icon": "fas fa-table", "text": "Google Sheets" },
+      { "icon": "fas fa-users-cog", "text": "CRM Systems" },
+      { "icon": "fas fa-envelope", "text": "Email Automation" },
+      { "icon": "fas fa-project-diagram", "text": "Workflow Tools" },
+      { "icon": "fas fa-brain", "text": "AI Language Models" },
+      { "icon": "fas fa-chart-bar", "text": "Analytics Dashboards" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss as Their AI Automation Agency",
+    "text": "We've built automations for startups replacing a single manual spreadsheet process and for enterprises automating entire support queues. What stays consistent is that we scope for measurable time saved, not just an impressive-looking demo.",
+    "cta": { "text": "Map My Workflow", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-sitemap", "title": "Workflow-First Approach", "text": "We document your actual process before recommending any automation." },
+      { "icon": "fas fa-plug", "title": "Works With Your Existing Tools", "text": "No forced software replacement — automation connects to what you already use." },
+      { "icon": "fas fa-comments", "title": "Chatbots Trained on Real Data", "text": "Not a generic script — trained on your actual FAQs and processes." },
+      { "icon": "fas fa-chart-line", "title": "Measurable Time Savings", "text": "Every project is scoped with a clear before-and-after on hours saved." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person workflow mapping across Delhi NCR, Noida, and Ghaziabad." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated automation lead who already knows your systems." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our AI Automation Agency Process",
+    "steps": [
+      { "title": "Workflow Discovery", "text": "As your AI automation agency, we map how work currently moves through your team to find the highest-impact automation opportunities." },
+      { "title": "Build & Integrate", "text": "Chatbots, agents, or workflow automations are built and connected to your existing tools." },
+      { "title": "Test & Refine", "text": "Automations are tested against real scenarios before going live, not just a demo environment." },
+      { "title": "Monitor & Support", "text": "Ongoing monitoring catches issues before they affect your team's daily work." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries Our AI Automation Agency Supports",
+    "items": [
+      { "icon": "fas fa-building", "text": "Startups & SMBs" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-truck", "text": "Logistics" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our AI Automation Agency",
+    "items": [
+      { "quote": "The chatbot TechBliss built actually resolves customer questions instead of just forwarding everything to our support team. That alone cut our response backlog dramatically.", "name": "Rohan Mehta", "role": "Operations Director, Noida" },
+      { "quote": "We were manually copying data between three systems every day. That workflow is now fully automated and nobody touches it.", "name": "Priya Nair", "role": "Operations Manager, Ghaziabad" },
+      { "quote": "TechBliss mapped our actual process before suggesting anything, which was different from every other agency that just pitched us a generic bot.", "name": "Amit Verma", "role": "CEO, AV Logistics, Delhi NCR" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — AI Automation Agency",
+    "items": [
+      { "question": "What does an AI automation agency actually do?", "answer": "An AI automation agency builds chatbots, workflow automations, and AI agents that reduce manual, repetitive work by connecting and automating a business's existing tools and processes." },
+      { "question": "How much does it cost to work with an AI automation agency?", "answer": "Single-workflow automations typically start around ₹35,000 per project, while multi-workflow or ongoing automation partnerships are scoped based on complexity." },
+      { "question": "How long does it take to build a custom AI chatbot?", "answer": "A custom-trained chatbot deployment typically takes a few weeks from data review to launch, depending on the complexity of the FAQs and integrations involved." },
+      { "question": "Will AI automation replace our existing software?", "answer": "No, automation is built to connect and work with your existing tools and systems rather than requiring a full software replacement." },
+      { "question": "Can an AI automation agency integrate with our CRM?", "answer": "Yes, workflow automations are typically built to connect directly with your existing CRM, spreadsheets, or other business tools." },
+      { "question": "Do AI chatbots need ongoing maintenance?", "answer": "Yes, chatbots and automations benefit from ongoing monitoring and updates as your business processes or FAQs change over time." },
+      { "question": "How do I know which workflow to automate first?", "answer": "We start with a workflow discovery session to identify which repetitive processes are consuming the most manual hours, then prioritize automation there first." },
+      { "question": "Is AI automation only for large enterprises?", "answer": "No, single-workflow automation projects are scoped for startups and SMBs just as much as larger enterprise multi-workflow engagements." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Automate the Work Nobody Wants to Do Manually?",
+    "text": "Get a free workflow assessment from an AI automation agency that maps your process before pitching a solution — we'll show you exactly where automation would save the most time.",
+    "primaryCta": { "text": "Get My Free Assessment", "href": "#contact", "icon": "fas fa-bolt" },
+    "secondaryCta": { "text": "Talk to Our Team", "href": "#contact", "icon": "fas fa-comments" }
+  },
+  "related": {
+    "title": "Explore Our Other TechBliss Services",
+    "items": [
+      { "icon": "fas fa-store", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-bullhorn", "text": "Digital Marketing Agency", "href": "digital-marketing-agency.html" },
+      { "icon": "fab fa-linkedin", "text": "LinkedIn Automation Agency", "href": "linkedin-automation-agency.html" },
+      { "icon": "fas fa-cogs", "text": "Cloud & Business Automation", "href": "cloud-business-automation.html" },
+      { "icon": "fas fa-funnel-dollar", "text": "Lead Generation", "href": "lead-generation.html" },
+      { "icon": "fas fa-robot", "text": "AI Solutions", "href": "ai-solution.html" }
+    ]
+  }
+}

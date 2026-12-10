@@ -1,0 +1,47 @@
+{
+  "name": "Outreach Campaign",
+  "containerId": "outreach-campaign-container",
+  "image": "assets/img/products/outreach-campaign.jpeg",
+  "overview": "This is the proactive counterpart to lead generation — instead of waiting for people to find you through a landing page, we reach out directly to a defined target list via email and LinkedIn. It only works if the messaging is genuinely personalized to the recipient, which is why campaigns are built around specific segments and relevant hooks rather than one generic message blasted to a purchased list.",
+  "additionalInfo": "Response rates on cold outreach live and die on the follow-up sequence, not just the first message — most replies come from the second or third touch, not the initial email. Campaigns are structured with that in mind rather than treating outreach as a single send-and-hope effort.",
+  "keyBenefits": [
+    "Targeted Engagement – Reach the right audience with personalized communication.",
+    "Multi-Channel Strategy – Use email, social media, and influencer marketing effectively.",
+    "Increased Lead Conversion – Generate high-quality leads with optimized outreach.",
+    "Brand Awareness Growth – Enhance visibility through strategic campaigns.",
+    "AI-Driven Insights – Improve results with analytics and performance tracking."
+  ],
+  "keyFeatures": [
+    "Personalized Email & LinkedIn Outreach",
+    "Influencer & Partnership Collaborations",
+    "AI-Powered Lead Scoring & Targeting",
+    "Automated Follow-Ups & Drip Campaigns",
+    "Performance Analytics & Campaign Optimization"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Highly Targeted Campaigns",
+      "text": "We craft customized outreach campaigns to engage your ideal audience effectively."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Data-Driven Performance Tracking",
+      "text": "AI-powered insights help optimize outreach efforts for better results."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What industries can benefit from Outreach Campaigns?",
+      "answer": "B2B businesses tend to see the strongest results, since outreach works best when there's a clearly defined target list of companies or roles worth reaching directly."
+    },
+    {
+      "question": "How do you ensure high engagement rates?",
+      "answer": "Segmented targeting and messaging relevant to each recipient's actual situation, paired with a structured follow-up sequence rather than a single message left to sink or swim on its own."
+    },
+    {
+      "question": "Can we track campaign performance in real-time?",
+      "answer": "Yes, open rates, reply rates, and which messages are actually landing get tracked so the approach can be adjusted mid-campaign instead of only reviewed after it ends."
+    }
+  ]
+}

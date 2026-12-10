@@ -1,0 +1,501 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/gws-banner.png",
+    "badgeIcon": "fab fa-google",
+    "eyebrow": "Authorized Google Workspace Reseller in Gandhidham",
+    "titleHtml": "Google Workspace <span class=\"landing-accent-text\">Reseller</span> in Gandhidham",
+    "subheading": "Gandhidham is a growing business hub in Gujarat, with a local economy shaped in part by port and logistics trade alongside a wider mix of trading and service businesses. TechBliss Solutions works with Gandhidham businesses to get Google Workspace licensing, domain verification, and mailbox migration handled remotely, without the back-and-forth of a generic reseller ticket queue.",
+    "trustBadges": [
+      {
+        "icon": "fas fa-check-circle",
+        "text": "Authorized Reseller"
+      },
+      {
+        "icon": "fas fa-headset",
+        "text": "24/7 Support"
+      },
+      {
+        "icon": "fas fa-exchange-alt",
+        "text": "Zero-Downtime Migration"
+      },
+      {
+        "icon": "fas fa-graduation-cap",
+        "text": "60+ Training Modules"
+      }
+    ],
+    "primaryCta": {
+      "text": "Talk to a Reseller Expert",
+      "href": "#contact",
+      "icon": "fas fa-comments"
+    },
+    "secondaryCta": {
+      "text": "See Workspace Pricing",
+      "href": "../google-workspace-pricing.html",
+      "icon": "fas fa-rupee-sign"
+    },
+    "stats": [
+      {
+        "value": "13+",
+        "label": "Years Supporting Cloud Migrations"
+      },
+      {
+        "value": "24/7",
+        "label": "Admin Console Support"
+      },
+      {
+        "value": "60+",
+        "label": "Training Modules Delivered"
+      },
+      {
+        "value": "Gandhidham",
+        "label": "Gandhidham Coverage"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why Buy Through a Reseller",
+    "title": "What a Google Workspace Reseller Does for Gandhidham Businesses",
+    "text": "Gandhidham is a growing business hub in Gujarat, with a local economy shaped in part by port and logistics trade alongside a wider mix of trading and service businesses. TechBliss Solutions works with Gandhidham businesses to get Google Workspace licensing, domain verification, and mailbox migration handled remotely, without the back-and-forth of a generic reseller ticket queue. Working with a reseller who understands your state's business mix means license tiers, training, and support are matched to how your team actually operates, not a one-size-fits-all rollout.",
+    "cards": [
+      {
+        "icon": "fas fa-cogs",
+        "title": "Correct Setup the First Time",
+        "text": "MX records, SPF, DKIM, and DMARC configured correctly before go-live, so mail actually lands in inboxes instead of spam folders from day one."
+      },
+      {
+        "icon": "fas fa-layer-group",
+        "title": "The Right License Tier",
+        "text": "We size Business Starter, Standard, Business Plus, or Enterprise against your actual storage and security needs, not the tier Google's checkout page nudges you toward."
+      },
+      {
+        "icon": "fas fa-life-ring",
+        "title": "A Human to Call",
+        "text": "When Google's own support queue feels endless, our team already knows your domain, your admin console history, and your prior tickets."
+      },
+      {
+        "icon": "fas fa-route",
+        "title": "Migration Without the Chaos",
+        "text": "Historical mail, calendars, and contacts moved from Outlook, Zoho, or on-premise Exchange with a rollback plan in place before anything switches over."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Google Workspace Reseller Services We Provide",
+    "items": [
+      {
+        "icon": "fas fa-shopping-cart",
+        "title": "License Procurement & Billing",
+        "text": "Business Starter through Enterprise licenses provisioned under one consolidated invoice, with tier changes handled without re-onboarding your whole domain."
+      },
+      {
+        "icon": "fas fa-exchange-alt",
+        "title": "Email & Data Migration",
+        "text": "Mailboxes, shared drives, and calendars migrated from your current provider with minimal disruption to daily operations."
+      },
+      {
+        "icon": "fas fa-user-shield",
+        "title": "Admin Console Configuration",
+        "text": "Two-factor enforcement, device management, and organizational units set up so IT has real control from day one."
+      },
+      {
+        "icon": "fas fa-chalkboard-teacher",
+        "title": "Staff Training (60+ Modules)",
+        "text": "Hands-on sessions covering Gmail filters, Drive governance, Sheets automation, and Meet, so licenses get used, not ignored."
+      },
+      {
+        "icon": "fas fa-headset",
+        "title": "24/7 Technical Support",
+        "text": "Locked accounts, bounced mail, or admin console errors get a response around the clock, not just during business hours."
+      },
+      {
+        "icon": "fas fa-sync-alt",
+        "title": "Renewal & License Audits",
+        "text": "Annual reviews to right-size your license count and tier as headcount and storage needs change, avoiding overpaying for unused seats."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Plans & Pricing",
+    "title": "Google Workspace Plans Available Through Your Reseller",
+    "text": "Every plan below is provisioned, migrated, and supported by your Google Workspace reseller at TechBliss — pick the tier that matches your team size and storage needs today; upgrading later doesn't require re-onboarding your domain.",
+    "plans": [
+      {
+        "name": "Business Starter",
+        "price": "₹144",
+        "period": "user/month",
+        "desc": "For small teams just starting their first business domain",
+        "features": [
+          "30 GB storage per user",
+          "Gmail with custom domain",
+          "Meet for up to 100 participants",
+          "Standard admin console"
+        ],
+        "cta": {
+          "text": "Choose Starter",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Business Standard",
+        "price": "₹738",
+        "period": "user/month",
+        "desc": "For growing teams that have outgrown basic storage",
+        "features": [
+          "2 TB storage per user",
+          "Meet recording included",
+          "Up to 150 participants",
+          "Shared drive governance"
+        ],
+        "featured": true,
+        "featuredLabel": "Most Popular",
+        "cta": {
+          "text": "Choose Standard",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Business Plus",
+        "price": "₹1,380",
+        "period": "user/month",
+        "desc": "For teams that need enhanced security and eDiscovery",
+        "features": [
+          "5 TB storage per user",
+          "Attendance tracking in Meet",
+          "Vault for eDiscovery",
+          "Advanced endpoint management"
+        ],
+        "cta": {
+          "text": "Choose Plus",
+          "href": "#contact"
+        }
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "period": "",
+        "desc": "For larger organizations needing advanced admin controls",
+        "features": [
+          "Storage as needed",
+          "Up to 1,000 Meet participants",
+          "Noise cancellation & DLP",
+          "Dedicated account manager"
+        ],
+        "cta": {
+          "text": "Talk to Sales",
+          "href": "#contact"
+        }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Google Workspace Reseller Clients Have Achieved",
+    "items": [
+      {
+        "value": "500+",
+        "label": "Mailboxes Migrated"
+      },
+      {
+        "value": "24hr",
+        "label": "Average Migration Turnaround"
+      },
+      {
+        "value": "40%",
+        "label": "Fewer Support Tickets Post-Onboarding"
+      },
+      {
+        "value": "100%",
+        "label": "Domains Kept Live During Cutover"
+      }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Google Workspace Apps You Get Through Your Reseller",
+    "items": [
+      {
+        "icon": "fas fa-envelope",
+        "text": "Gmail"
+      },
+      {
+        "icon": "fas fa-hdd",
+        "text": "Drive"
+      },
+      {
+        "icon": "fas fa-file-alt",
+        "text": "Docs"
+      },
+      {
+        "icon": "fas fa-table",
+        "text": "Sheets"
+      },
+      {
+        "icon": "fas fa-video",
+        "text": "Meet"
+      },
+      {
+        "icon": "fas fa-calendar-alt",
+        "text": "Calendar"
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "text": "Vault"
+      },
+      {
+        "icon": "fas fa-users-cog",
+        "text": "Admin Console"
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss as Their Google Workspace Reseller",
+    "text": "As a Google Workspace reseller, we've supported rollouts for startups moving off free Gmail accounts and for established businesses migrating dozens of mailboxes at once. What stays consistent across both is that we treat licensing as an ongoing relationship, not a one-time sale.",
+    "cta": {
+      "text": "Start Your Migration",
+      "href": "#contact"
+    },
+    "items": [
+      {
+        "icon": "fas fa-certificate",
+        "title": "Authorized Reseller Status",
+        "text": "Licenses provisioned directly through Google's partner program, not through a third-party markup layer."
+      },
+      {
+        "icon": "fas fa-clock",
+        "title": "24/7 Unlimited Support",
+        "text": "A Sunday-night admin console issue gets a Sunday-night response from our team."
+      },
+      {
+        "icon": "fas fa-graduation-cap",
+        "title": "Structured Training Program",
+        "text": "Over 60 modules covering the tools your team actually uses daily, not a one-hour generic walkthrough."
+      },
+      {
+        "icon": "fas fa-shield-alt",
+        "title": "Security-First Configuration",
+        "text": "Two-factor authentication, Vault e-discovery, and device policy enforced from the first day of rollout."
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "title": "Remote-First Support Across Gujarat",
+        "text": "Based in East Delhi with dedicated remote-first support for Gandhidham and businesses across Gujarat, not just an offshore ticket queue."
+      },
+      {
+        "icon": "fas fa-comments",
+        "title": "One Point of Contact",
+        "text": "A dedicated account contact who already knows your domain history instead of a rotating support queue."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Google Workspace Reseller Onboarding Process",
+    "steps": [
+      {
+        "title": "License & Tier Assessment",
+        "text": "We review your team size, storage needs, and security requirements to recommend the right Workspace tier."
+      },
+      {
+        "title": "Domain & DNS Setup",
+        "text": "MX, SPF, DKIM, and DMARC records configured and verified before any mailbox goes live."
+      },
+      {
+        "title": "Migration & Go-Live",
+        "text": "Historical mail, calendars, and files migrated with a rollback plan in place in case anything needs to pause."
+      },
+      {
+        "title": "Training & Ongoing Support",
+        "text": "Staff training sessions delivered, followed by 24/7 support for admin console and account issues."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries We Support as Your Gandhidham Google Workspace Reseller",
+    "items": [
+      {
+        "icon": "fas fa-warehouse",
+        "text": "Manufacturing Units"
+      },
+      {
+        "icon": "fas fa-industry",
+        "text": "Port & Logistics trade Businesses"
+      },
+      {
+        "icon": "fas fa-store",
+        "text": "Trading & Distribution Firms"
+      },
+      {
+        "icon": "fas fa-briefcase",
+        "text": "Professional Services Firms"
+      },
+      {
+        "icon": "fas fa-graduation-cap",
+        "text": "Coaching & Ed-Tech Centers"
+      },
+      {
+        "icon": "fas fa-home",
+        "text": "Real Estate Agencies"
+      },
+      {
+        "icon": "fas fa-hospital",
+        "text": "Healthcare Clinics"
+      },
+      {
+        "icon": "fas fa-building",
+        "text": "Local Corporate Offices"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Gandhidham Clients Say About Our Google Workspace Reseller Support",
+    "items": [
+      {
+        "quote": "We didn't have anyone in-house who understood domain setup. TechBliss walked us through it over a couple of calls and handled the rest remotely.",
+        "name": "Ramesh Kumar",
+        "role": "Owner, Trading Firm, Gandhidham"
+      },
+      {
+        "quote": "As a smaller team in the local port trade, we didn't want to overpay for storage we'd never use. The tier TechBliss recommended fit our size exactly.",
+        "name": "Sunita Devi",
+        "role": "Manager, Local Business, Gandhidham"
+      },
+      {
+        "quote": "We've stuck with TechBliss for renewals too, since they already know our setup and don't need to be briefed every time.",
+        "name": "Ajay Pratap",
+        "role": "Director, Professional Services, Gandhidham"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Google Workspace Reseller — Gandhidham",
+    "items": [
+      {
+        "question": "What does a Google Workspace reseller do differently than buying directly from Google?",
+        "answer": "A Google Workspace reseller handles license provisioning, DNS and domain setup, mailbox migration, and ongoing admin console support, so your team isn't left configuring SPF and DKIM records alone or waiting in Google's general support queue."
+      },
+      {
+        "question": "Is TechBliss an authorized Google Workspace reseller?",
+        "answer": "Yes. TechBliss Solutions is a trusted Google partner authorized to provision, license, and support Google Workspace accounts for businesses across India."
+      },
+      {
+        "question": "Can you migrate our existing email to Google Workspace without downtime?",
+        "answer": "Yes. We migrate historical mail, calendars, and contacts from providers like Outlook, Zoho, or on-premise Exchange, and validate mail flow before your team's next working day, keeping downtime to a minimum."
+      },
+      {
+        "question": "How is Google Workspace pricing structured for resellers?",
+        "answer": "Pricing scales by tier — Business Starter, Standard, Business Plus, and Enterprise — based on storage, security features, and Meet participant limits. As your reseller, we help size the right tier instead of over-provisioning."
+      },
+      {
+        "question": "Do you provide training after the Google Workspace setup is complete?",
+        "answer": "Yes, every rollout includes structured training across more than 60 modules covering Gmail, Drive, Sheets, and Meet, so licenses get used productively rather than sitting idle."
+      },
+      {
+        "question": "What happens if we need to change our Google Workspace license tier later?",
+        "answer": "As your reseller, we handle tier upgrades or downgrades directly, adjusting billing and storage without requiring you to re-onboard your entire domain."
+      },
+      {
+        "question": "Do you support businesses in Gandhidham if TechBliss is based in Delhi?",
+        "answer": "Yes, our Google Workspace reseller support is remote-first and available to businesses in Gandhidham and anywhere in Gujarat, with the same response times as our Delhi NCR clients get."
+      },
+      {
+        "question": "How long does a typical Google Workspace migration take?",
+        "answer": "Most small to mid-sized migrations complete within a few days to a week, depending on mailbox count and data volume, with a rollback plan kept in place until mail flow is fully validated."
+      },
+      {
+        "question": "Is technical support included after the sale?",
+        "answer": "Yes, our Google Workspace reseller service includes 24/7 support for admin console issues, account lockouts, and mail delivery problems, not just support during the initial setup window."
+      },
+      {
+        "question": "Can you set up Google Workspace remotely for a business in Gandhidham without an office visit?",
+        "answer": "Yes, our full setup and migration process is designed to be handled remotely — domain verification, DNS configuration, migration, and training are all done over call and screen-share, with no on-site visit required."
+      },
+      {
+        "question": "Can you support small businesses that don’t have an in-house IT person?",
+        "answer": "Yes, most of our clients in Gujarat don't have a dedicated IT team — we handle the technical setup end-to-end and train non-technical staff to use Gmail, Drive, and Meet confidently."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Switch to a Google Workspace Reseller in Gandhidham?",
+    "text": "Get a free license and migration assessment from a Google Workspace reseller that answers the phone — no obligation, just a clear plan.",
+    "primaryCta": {
+      "text": "Book a Free Assessment",
+      "href": "#contact",
+      "icon": "fas fa-calendar-check"
+    },
+    "secondaryCta": {
+      "text": "Compare Workspace Pricing",
+      "href": "../google-workspace-pricing.html",
+      "icon": "fas fa-rupee-sign"
+    }
+  },
+  "related": {
+    "title": "Explore Google Workspace Reseller in Other Cities",
+    "items": [
+      {
+        "icon": "fas fa-store",
+        "text": "Google Workspace Reseller (All India)",
+        "href": "../google-workspace-reseller.html"
+      },
+      {
+        "icon": "fas fa-balance-scale",
+        "text": "Google Workspace Plan Comparison",
+        "href": "../google-workspace-comparison.html"
+      },
+      {
+        "icon": "fas fa-rupee-sign",
+        "text": "Google Workspace Pricing",
+        "href": "../google-workspace-pricing.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Reseller in Mumbai",
+        "href": "google-workspace-reseller-mumbai.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Reseller in Pune",
+        "href": "google-workspace-reseller-pune.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Reseller in Ahmedabad",
+        "href": "google-workspace-reseller-ahmedabad.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Reseller in Ahmedabad",
+        "href": "google-workspace-reseller-ahmedabad.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Reseller in Anand",
+        "href": "google-workspace-reseller-anand.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Reseller in Bhavnagar",
+        "href": "google-workspace-reseller-bhavnagar.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Reseller in Gandhinagar",
+        "href": "google-workspace-reseller-gandhinagar.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Reseller in Jamnagar",
+        "href": "google-workspace-reseller-jamnagar.html"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "text": "Google Workspace Reseller in Junagadh",
+        "href": "google-workspace-reseller-junagadh.html"
+      }
+    ]
+  }
+}

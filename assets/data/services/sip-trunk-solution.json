@@ -1,0 +1,47 @@
+{
+  "name": "SIP Trunk",
+  "containerId": "sip-trunk-container",
+  "image": "assets/img/products/sip-trunk.jpeg",
+  "overview": "If your business already has a PBX system in place and just needs to stop paying for physical phone lines, SIP Trunking is the more targeted fix compared to replacing the whole phone system — it connects your existing PBX to the internet for calling, keeping the hardware and phone numbers you already have while cutting the ongoing line costs. It's the right call when the PBX itself still works fine and only the underlying connection needs modernizing.",
+  "additionalInfo": "Channel capacity is scaled to actual concurrent call volume rather than sold as one fixed package — a business with occasional call spikes needs a different setup than one with steady, high call volume throughout the day, and pricing should reflect that difference.",
+  "keyBenefits": [
+    "Cost Savings – Reduce telecom costs with cloud-based SIP Trunking.",
+    "Scalability – Add or remove channels as per your business needs.",
+    "HD Voice Quality – Crystal-clear audio with VoIP-based calling.",
+    "PBX & CRM Integration – Seamlessly connect with your business tools.",
+    "Global Connectivity – Make and receive calls from anywhere worldwide."
+  ],
+  "keyFeatures": [
+    "Cloud-Based SIP Trunking with VoIP Support",
+    "Seamless Integration with PBX & Unified Communications",
+    "Call Routing, Load Balancing & Failover Support",
+    "Secure & Encrypted Communications",
+    "24/7 Monitoring & Technical Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Scalable Communication",
+      "text": "Expand your voice channels instantly without additional hardware costs."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Reliable & Secure Calls",
+      "text": "Ensure high availability and security with encrypted VoIP communications."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is SIP Trunking, and how does it work?",
+      "answer": "It connects an existing business phone system to the internet for making calls, replacing physical phone lines without requiring you to replace the phone system itself."
+    },
+    {
+      "question": "Can I integrate SIP Trunking with my existing PBX?",
+      "answer": "Yes — that's the specific use case this service is built for, whether your PBX is on-premise or already cloud-hosted."
+    },
+    {
+      "question": "Is SIP Trunking secure for business communications?",
+      "answer": "Yes, calls run over encrypted connections, and channel capacity is scoped to your actual call volume rather than left open-ended."
+    }
+  ]
+}

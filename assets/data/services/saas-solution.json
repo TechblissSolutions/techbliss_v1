@@ -1,0 +1,46 @@
+{
+  "name": "SaaS Solution",
+  "containerId": "saas-container",
+  "image": "assets/img/products/saas-solution.jpeg",
+  "overview": "Most businesses don't have a SaaS problem, they have a SaaS sprawl problem — a project management tool one team picked, a separate invoicing tool another team subscribed to, none of it talking to each other or centrally managed by IT. We help evaluate and deploy SaaS applications with actual integration in mind, connecting them to your existing identity system so access is managed centrally instead of each app having its own separate login nobody's tracking.",
+  "additionalInfo": "The ongoing risk with SaaS tools is less about the software itself and more about visibility — a former employee's account that never got deactivated, a subscription still being paid for after the team stopped using it. Access reviews and license audits are part of ongoing support, not just the initial rollout.",
+  "keyBenefits": [
+    "Cost-Efficiency – No hardware costs, pay-as-you-go pricing models",
+    "Scalability – Easily scale software usage based on business needs",
+    "Automatic Updates – Stay updated with the latest features and security patches",
+    "Anywhere Access – Work from any device with an internet connection"
+  ],
+  "keyFeatures": [
+    "SaaS Application Deployment & Integration",
+    "Cloud Security & Compliance Management",
+    "Custom SaaS Solutions & API Integrations",
+    "User Access Management & Role-Based Permissions",
+    "24/7 SaaS Support & Maintenance"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Seamless Cloud-Based Solutions",
+      "text": "Enhance business efficiency with scalable and secure SaaS applications."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 SaaS Support",
+      "text": "Expert assistance for smooth operations, troubleshooting, and security management."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can SaaS benefit my business?",
+      "answer": "Beyond avoiding upfront infrastructure costs, the real benefit is consolidation — fewer disconnected tools means less time spent re-entering the same data across systems that don't talk to each other."
+    },
+    {
+      "question": "Can you integrate SaaS solutions with our existing systems?",
+      "answer": "Yes — new SaaS tools get connected to your existing identity provider (Google Workspace or Microsoft 365) so access is managed in one place rather than each app having its own separate account list."
+    },
+    {
+      "question": "Do you provide security management for SaaS applications?",
+      "answer": "Yes, including periodic access reviews to catch accounts that should have been deactivated when someone left the business — that's the most common SaaS security gap, not a technical vulnerability."
+    }
+  ]
+}

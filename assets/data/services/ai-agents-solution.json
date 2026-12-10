@@ -1,0 +1,46 @@
+{
+  "name": "AI Agents",
+  "containerId": "ai-agents-container",
+  "image": "assets/img/products/ai-agents.jpeg",
+  "overview": "A chatbot answers questions; an AI agent actually does something — looks up an order status in your system, schedules a follow-up, pulls data from a CRM and acts on it, without a person manually completing each step. We build agents scoped to specific multi-step tasks your business repeats often, connected directly to the tools you already run (CRM, ERP, communication platforms) so the agent isn't just talking about the task, it's completing it.",
+  "additionalInfo": "The failure mode with agentic AI is giving it too much autonomy too soon — an agent that can take real actions needs guardrails and monitoring, especially early on. We start with human review on key actions and expand autonomy as the agent's track record earns it, rather than handing over full control on day one.",
+  "keyBenefits": [
+    "24/7 Automation – AI agents work round the clock to handle tasks efficiently",
+    "Smart Decision-Making – AI-driven insights for improved business operations",
+    "Seamless Integration – Connect AI agents with CRMs, ERPs, and communication platforms",
+    "Personalized Customer Interactions – AI adapts to user behavior and preferences"
+  ],
+  "keyFeatures": [
+    "AI & Machine Learning-Based Virtual Assistants",
+    "Automated Customer Support & Sales Assistance",
+    "AI-Driven Data Analysis & Insights",
+    "Integration with Business Software & Cloud Platforms",
+    "24/7 Performance Monitoring & Optimization"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Intelligent Process Automation",
+      "text": "Enhance business efficiency with AI-powered automation."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Seamless AI Integration",
+      "text": "Deploy AI agents across multiple platforms for business growth."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What industries can benefit from AI agents?",
+      "answer": "Any business with a repetitive, multi-step task that currently requires manual effort — the specific industry matters less than whether that kind of task actually exists in your workflow."
+    },
+    {
+      "question": "Can AI agents be customized for my business needs?",
+      "answer": "Yes — the agent is built around the specific task and systems you need it to interact with, not a generic assistant retrofitted to your business."
+    },
+    {
+      "question": "Do you provide ongoing support and training for AI agents?",
+      "answer": "Yes, including monitoring the agent's actions early on and adjusting its scope over time as it proves reliable on the tasks it's handling."
+    }
+  ]
+}

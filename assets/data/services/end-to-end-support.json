@@ -1,0 +1,47 @@
+{
+  "name": "End-to-End Support",
+  "containerId": "end-to-end-support-container",
+  "image": "assets/img/products/end-to-end-support.jpeg",
+  "overview": "This is different from our ongoing Managed Support relationship — End-to-End Support covers a specific project from first conversation through to completion and stabilization, whether that's a platform migration, a new system rollout, or an infrastructure overhaul. One team stays with the project the whole way through, rather than handing it between different specialists at each phase with context lost at every handoff.",
+  "additionalInfo": "Continuity across a project's phases is the actual value here — the person who scoped the requirements is still involved when something needs adjusting during implementation, not a different contact who has to be brought up to speed from scratch.",
+  "keyBenefits": [
+    "24/7 Dedicated Assistance – Immediate resolution of technical issues anytime.",
+    "Seamless IT Management – End-to-end support for hardware, software, and cloud solutions.",
+    "Enhanced Security – Proactive monitoring and threat prevention to safeguard data.",
+    "Optimized Business Operations – Ensuring minimal downtime and smooth workflows.",
+    "Scalable Support – Flexible solutions to match your business growth and needs."
+  ],
+  "keyFeatures": [
+    "IT Helpdesk & Remote Troubleshooting",
+    "Cloud Infrastructure Support (Google Cloud, Azure, AWS)",
+    "Cybersecurity Monitoring & Threat Management",
+    "Software Installation & Maintenance",
+    "Backup, Recovery & Disaster Management"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Comprehensive IT Support",
+      "text": "From setup to troubleshooting, we cover all aspects of IT infrastructure and security."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Proactive Monitoring & Management",
+      "text": "We prevent downtime and security threats with continuous system monitoring."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What does End-to-End Support cover?",
+      "answer": "A specific project's full lifecycle — planning, implementation, and stabilization afterward — rather than ongoing day-to-day helpdesk support, which is covered separately under Managed Support."
+    },
+    {
+      "question": "Do you provide support for cloud-based services?",
+      "answer": "Yes, project support extends across Google Cloud, Azure, and AWS environments as needed for whatever the specific project involves."
+    },
+    {
+      "question": "How can End-to-End Support improve business efficiency?",
+      "answer": "Having one team follow a project from start to finish avoids the context loss that happens when a project gets handed between different specialists at each stage."
+    }
+  ]
+}

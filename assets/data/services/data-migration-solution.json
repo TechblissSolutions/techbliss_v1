@@ -1,0 +1,46 @@
+{
+  "name": "Data Migration",
+  "containerId": "data-migration-container",
+  "image": "assets/img/products/data-migration.jpeg",
+  "overview": "The risk in any data migration isn't the transfer itself, it's what doesn't get checked afterward — a database migration that completes without errors but silently drops a few thousand records, or a file transfer that changes folder permissions along the way. We run a validation pass after every migration, comparing record counts and spot-checking data integrity against the source, before calling a migration complete rather than just confirming the job finished.",
+  "additionalInfo": "We always have a rollback plan documented before starting, not just for the migration itself but for the systems that depend on the data being moved. If something surfaces after the fact, there's a defined path back rather than a scramble to reconstruct what changed.",
+  "keyBenefits": [
+    "Seamless & Secure Transfer – Migrate data with minimal risk and zero data loss",
+    "Minimal Downtime – Ensure business continuity during migration",
+    "Cross-Platform Compatibility – Move data across various cloud and on-premise systems",
+    "Post-Migration Support – 24/7 assistance for smooth transitions"
+  ],
+  "keyFeatures": [
+    "Cloud & On-Premise Data Migration",
+    "Email Migration (Google Workspace, Microsoft 365, Zoho Mail, etc.)",
+    "Database & Server Migration",
+    "Data Integrity & Security Assurance",
+    "24/7 Monitoring & Support"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Risk-Free Data Transfer",
+      "text": "Ensure a secure and error-free migration process with expert handling."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Migration Support",
+      "text": "Get round-the-clock assistance to ensure a smooth transition."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What types of data can you migrate?",
+      "answer": "Email, cloud storage, databases, and applications — the validation approach differs by data type, since a database migration needs different integrity checks than a file transfer."
+    },
+    {
+      "question": "How long does data migration take?",
+      "answer": "It scales with volume and complexity rather than a fixed timeline — a few mailboxes moves much faster than a full database with years of records and dependent applications."
+    },
+    {
+      "question": "Do you provide data security during migration?",
+      "answer": "Yes — data stays encrypted in transit, and we verify data integrity after the transfer completes rather than assuming a successful job log means nothing was lost."
+    }
+  ]
+}

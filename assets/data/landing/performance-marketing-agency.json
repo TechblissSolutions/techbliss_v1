@@ -1,0 +1,158 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fas fa-chart-line",
+    "eyebrow": "ROI-Driven Performance Marketing Agency",
+    "titleHtml": "The Performance Marketing <span class=\"landing-accent-text\">Agency</span> That Reports on ROAS",
+    "subheading": "TechBliss Solutions is a performance marketing agency running Google and Meta ad campaigns optimized for cost-per-lead and return on ad spend — not impressions dressed up to look like progress.",
+    "trustBadges": [
+      { "icon": "fas fa-chart-line", "text": "ROAS-Focused" },
+      { "icon": "fab fa-google", "text": "Google Ads Certified" },
+      { "icon": "fab fa-meta", "text": "Meta Ads Managed" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" }
+    ],
+    "primaryCta": { "text": "Get a Free Ad Audit", "href": "#contact", "icon": "fas fa-magnifying-glass-chart" },
+    "secondaryCta": { "text": "See Our Process", "href": "#contact", "icon": "fas fa-route" },
+    "stats": [
+      { "value": "3x", "label": "Average ROAS Improvement" },
+      { "value": "24/7", "label": "Campaign Monitoring" },
+      { "value": "13+", "label": "Years Managing Ad Spend" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Why ROAS, Not Reach",
+    "title": "What a Performance Marketing Agency Should Be Measured On",
+    "text": "Reach and impressions look good in a slide deck but don't pay the bills — a performance marketing agency should be judged on cost-per-lead and return on ad spend, full stop. TechBliss Solutions manages Google and Meta ad budgets with weekly optimization toward the metrics that actually matter to your business: qualified leads and revenue, not vanity numbers.",
+    "cards": [
+      { "icon": "fas fa-chart-line", "title": "ROAS Is the Scoreboard", "text": "Every campaign is judged on return on ad spend, not reach or impressions." },
+      { "icon": "fas fa-sync-alt", "title": "Weekly Budget Optimization", "text": "Spend shifts toward what's converting on a weekly cadence, not a quarterly review." },
+      { "icon": "fas fa-bullseye", "title": "Precise Audience Targeting", "text": "Campaigns targeted by real buyer intent signals, not broad demographic guesses." },
+      { "icon": "fas fa-file-invoice-dollar", "title": "Transparent Spend Reporting", "text": "You see exactly where every rupee of ad spend went and what it returned." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Offer",
+    "title": "Our Performance Marketing Agency Services",
+    "items": [
+      { "icon": "fab fa-google", "title": "Google Ads Management", "text": "Search, display, and shopping campaigns optimized for cost-per-lead." },
+      { "icon": "fab fa-meta", "title": "Meta Ads Management", "text": "Facebook and Instagram ad campaigns built around conversion, not just reach." },
+      { "icon": "fas fa-file-alt", "title": "Landing Page Optimization", "text": "Pages built and tested specifically to convert paid traffic." },
+      { "icon": "fas fa-bullseye", "title": "Audience & Retargeting Strategy", "text": "Precise targeting and retargeting to reduce wasted ad spend." },
+      { "icon": "fas fa-flask", "title": "A/B Testing & Creative Optimization", "text": "Continuous testing of ad creative and copy to improve conversion rates." },
+      { "icon": "fas fa-chart-bar", "title": "ROAS Reporting", "text": "Weekly and monthly reporting tied directly to return on ad spend." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "How We Price",
+    "title": "Performance Marketing Agency Packages",
+    "text": "Performance marketing engagements are scoped to your ad spend and platform mix — here's the general shape of our packages.",
+    "plans": [
+      { "name": "Starter", "price": "₹20,000", "period": "month + ad spend", "desc": "For businesses testing their first structured paid campaign", "features": ["1 ad platform managed", "Landing page review", "Monthly reporting", "Email support"], "cta": { "text": "Start Here", "href": "#contact" } },
+      { "name": "Growth", "price": "₹45,000", "period": "month + ad spend", "desc": "For businesses scaling ad spend across platforms", "features": ["2-3 ad platforms managed", "A/B testing included", "Retargeting campaigns", "Bi-weekly reporting"], "featured": true, "featuredLabel": "Most Popular", "cta": { "text": "Choose Growth", "href": "#contact" } },
+      { "name": "Enterprise", "price": "Custom", "period": "", "desc": "For larger budgets needing dedicated management", "features": ["Dedicated media buyer", "Advanced attribution modeling", "Creative production included", "Weekly reporting"], "cta": { "text": "Talk to Sales", "href": "#contact" } },
+      { "name": "Campaign-Based", "price": "Custom", "period": "", "desc": "For a single product launch or seasonal push", "features": ["Scoped campaign deliverables", "Fixed timeline", "One-time reporting", "No long-term contract"], "cta": { "text": "Get a Quote", "href": "#contact" } }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Performance Marketing Agency Clients Have Achieved",
+    "items": [
+      { "value": "3x", "label": "Average ROAS Improvement" },
+      { "value": "35%", "label": "Average Cost-Per-Lead Reduction" },
+      { "value": "100+", "label": "Ad Accounts Managed" },
+      { "value": "24/7", "label": "Campaign Monitoring" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "Our Stack",
+    "title": "Platforms Our Performance Marketing Agency Manages",
+    "items": [
+      { "icon": "fab fa-google", "text": "Google Ads" },
+      { "icon": "fab fa-meta", "text": "Meta Ads" },
+      { "icon": "fab fa-linkedin", "text": "LinkedIn Ads" },
+      { "icon": "fas fa-chart-line", "text": "Google Analytics" },
+      { "icon": "fas fa-file-alt", "text": "Landing Page Tools" },
+      { "icon": "fas fa-flask", "text": "A/B Testing Tools" },
+      { "icon": "fas fa-sync-alt", "text": "Retargeting Pixels" },
+      { "icon": "fas fa-chart-bar", "text": "Attribution Dashboards" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Businesses Choose TechBliss as Their Performance Marketing Agency",
+    "text": "We've managed ad budgets for startups spending their first ten thousand rupees and for businesses running six-figure monthly spend across platforms. What stays consistent is that we report on ROAS, not impressions.",
+    "cta": { "text": "Get a Free Audit", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-chart-line", "title": "ROAS-First Reporting", "text": "Every campaign judged on return on ad spend, not reach." },
+      { "icon": "fas fa-sync-alt", "title": "Weekly Optimization", "text": "Budget shifts toward what's converting on a weekly basis." },
+      { "icon": "fas fa-bullseye", "title": "Precise Targeting", "text": "Campaigns built around real buyer intent, not broad guesses." },
+      { "icon": "fas fa-file-invoice-dollar", "title": "Transparent Spend Reporting", "text": "You see exactly where every rupee went and what it returned." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "Available for in-person strategy sessions across Delhi NCR, Noida, and Ghaziabad." },
+      { "icon": "fas fa-comments", "title": "One Point of Contact", "text": "A dedicated media buyer who knows your account history." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Performance Marketing Agency Process",
+    "steps": [
+      { "title": "Account & Funnel Audit", "text": "We review your current ad accounts, landing pages, and conversion funnel." },
+      { "title": "Campaign Build", "text": "Campaigns are built with clear targeting, creative, and conversion tracking." },
+      { "title": "Optimize Weekly", "text": "Budget and creative are adjusted weekly based on real performance data." },
+      { "title": "Report on ROAS", "text": "Reporting ties every rupee of spend back to leads and revenue generated." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries Our Performance Marketing Agency Supports",
+    "items": [
+      { "icon": "fas fa-building", "text": "Startups & SMBs" },
+      { "icon": "fas fa-industry", "text": "Manufacturing" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-hospital", "text": "Healthcare Clinics" },
+      { "icon": "fas fa-graduation-cap", "text": "Education Institutes" },
+      { "icon": "fas fa-home", "text": "Real Estate" },
+      { "icon": "fas fa-truck", "text": "Logistics" },
+      { "icon": "fas fa-briefcase", "text": "Professional Services" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Performance Marketing Agency",
+    "items": [
+      { "quote": "Our previous agency reported on reach and impressions every month. TechBliss showed us cost-per-lead from week one and actually brought it down.", "name": "Rohan Mehta", "role": "Marketing Director, Noida" },
+      { "quote": "Weekly budget shifts toward what's converting made a real difference compared to our old set-it-and-forget-it campaigns.", "name": "Priya Nair", "role": "Founder, Ghaziabad" },
+      { "quote": "Our ROAS nearly tripled once TechBliss rebuilt our targeting and retargeting strategy from scratch.", "name": "Amit Verma", "role": "CEO, AV Logistics, Delhi NCR" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Performance Marketing Agency",
+    "items": [
+      { "question": "What does a performance marketing agency actually do?", "answer": "A performance marketing agency manages paid advertising campaigns — typically Google and Meta ads — optimized specifically for measurable outcomes like cost-per-lead and return on ad spend, rather than brand awareness metrics." },
+      { "question": "How much does a performance marketing agency cost?", "answer": "Management fees typically start around ₹20,000 per month plus ad spend, scaling to custom enterprise pricing for larger, multi-platform budgets." },
+      { "question": "What is ROAS and why does it matter?", "answer": "ROAS, or return on ad spend, measures revenue generated for every rupee spent on advertising — it's the core metric a performance marketing agency should be judged on, rather than reach or impressions." },
+      { "question": "How often are campaigns optimized?", "answer": "We optimize budget allocation and creative performance on a weekly basis, rather than waiting for a quarterly review to make changes." },
+      { "question": "Does a performance marketing agency manage both Google and Meta ads?", "answer": "Yes, most engagements cover both Google Ads and Meta Ads, with LinkedIn Ads often added for B2B-focused campaigns." },
+      { "question": "How long before performance marketing shows results?", "answer": "Paid campaigns can generate initial data and leads within days, though meaningful ROAS optimization typically develops over the first 4-8 weeks as data accumulates." },
+      { "question": "Do I need my own landing pages for performance marketing?", "answer": "We can work with your existing landing pages or build new ones optimized specifically for ad conversion, depending on your current setup." },
+      { "question": "Is performance marketing suitable for small businesses?", "answer": "Yes, our Starter package is scoped for businesses testing their first structured paid campaign with a smaller budget." }
+    ]
+  },
+  "cta": {
+    "title": "Ready for a Performance Marketing Agency That Reports on ROAS?",
+    "text": "Get a free audit of your current ad accounts — no obligation, just a clear picture of where spend is being wasted.",
+    "primaryCta": { "text": "Get My Free Audit", "href": "#contact", "icon": "fas fa-magnifying-glass-chart" },
+    "secondaryCta": { "text": "Talk to Our Team", "href": "#contact", "icon": "fas fa-comments" }
+  },
+  "related": {
+    "title": "Explore Our Other TechBliss Services",
+    "items": [
+      { "icon": "fas fa-bullhorn", "text": "Digital Marketing Agency", "href": "digital-marketing-agency.html" },
+      { "icon": "fas fa-funnel-dollar", "text": "Lead Generation Company", "href": "lead-generation-company.html" },
+      { "icon": "fab fa-instagram", "text": "Social Media Management", "href": "social-media-management.html" },
+      { "icon": "fas fa-search", "text": "SEO and AEO Agency", "href": "seo-aeo-agency.html" },
+      { "icon": "fab fa-linkedin", "text": "LinkedIn Automation Agency", "href": "linkedin-automation-agency.html" },
+      { "icon": "fas fa-robot", "text": "AI Automation Agency", "href": "ai-automation-agency.html" }
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fab fa-microsoft",
+    "eyebrow": "Microsoft 365 Enterprise E5",
+    "titleHtml": "Microsoft 365 <span class=\"landing-accent-text\">Enterprise E5</span> Setup & Support for Advanced Threat Protection",
+    "subheading": "E5 is the practical top tier of Microsoft 365 — everything in E3, plus Defender for Office 365 P2, Defender for Endpoint P2, Insider Risk Management, Communication Compliance, eDiscovery Premium, Entra ID P2, and Power BI Pro. TechBliss configures every one of these so they're actually enforced, not licensed and left idle.",
+    "trustBadges": [
+      { "icon": "fas fa-shield-virus", "text": "Defender P2 Advanced Threat Protection" },
+      { "icon": "fas fa-user-secret", "text": "Insider Risk Management" },
+      { "icon": "fas fa-search-plus", "text": "eDiscovery Premium" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" }
+    ],
+    "primaryCta": { "text": "Talk to a Licensing Expert", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "Top", "label": "Practical Security & Compliance Tier" },
+      { "value": "P2", "label": "Defender & Entra ID Protection" },
+      { "value": "24/7", "label": "Admin & Security Support" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad Coverage" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who This Tier Is For",
+    "title": "Why Regulated and High-Risk Organizations Move to E5",
+    "text": "Enterprise E3 covers scale and a solid compliance baseline, but it stops short of advanced threat protection and premium compliance tooling. E5 adds what E3 leaves out: Defender for Office 365 P2 for automated investigation and response to phishing and malware, Defender for Endpoint P2 for advanced device threat detection, Defender for Identity and Defender for Cloud Apps for lateral-movement detection, Attack Simulation Training for phishing readiness testing, Entra ID P2 with Privileged Identity Management and Access Reviews, Insider Risk Management and Communication Compliance for internal threat detection, eDiscovery Premium for legal holds and advanced search, and Power BI Pro bundled in. This is the tier organizations move to when regulatory obligations, past security incidents, or the sensitivity of the data they hold demand it — not a tier to license by default. We configure each of these capabilities individually rather than leaving them at whatever Microsoft sets as default.",
+    "cards": [
+      { "icon": "fas fa-shield-virus", "title": "Defender P2 Across the Board", "text": "Office 365, Endpoint, Identity, and Cloud Apps protection working together instead of as isolated, unmonitored licenses." },
+      { "icon": "fas fa-user-secret", "title": "Insider Risk Management", "text": "Policies that flag risky internal behavior — mass downloads before resignation, unusual data movement — before it becomes an incident." },
+      { "icon": "fas fa-search-plus", "title": "eDiscovery Premium", "text": "Advanced search, legal hold, and analytics for litigation or regulatory requests that Standard eDiscovery can't handle." },
+      { "icon": "fas fa-user-shield", "title": "Entra ID P2 & PIM", "text": "Privileged Identity Management and Access Reviews so admin rights are time-bound and regularly re-certified, not permanent by default." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Microsoft 365 Enterprise E5 Services We Provide",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "License Procurement & Migration from E3", "text": "E5 licensed directly or upgraded from an existing E3 tenant without a full re-migration." },
+      { "icon": "fas fa-shield-virus", "title": "Defender P2 Suite Configuration", "text": "Office 365, Endpoint, Identity, and Cloud Apps Defender products configured to work together with alerts routed correctly." },
+      { "icon": "fas fa-user-secret", "title": "Insider Risk & Communication Compliance", "text": "Policies tuned to your organization's actual risk indicators, reviewed with legal and HR stakeholders before going live." },
+      { "icon": "fas fa-search-plus", "title": "eDiscovery Premium Setup", "text": "Legal hold and advanced search configured so your legal team can respond to litigation or regulatory requests directly." },
+      { "icon": "fas fa-key", "title": "Entra ID P2, PIM & Access Reviews", "text": "Privileged Identity Management enforced so admin access is time-bound, with recurring access reviews scheduled." },
+      { "icon": "fas fa-headset", "title": "24/7 Security-First Support", "text": "A response for Defender alerts, compliance flags, and account issues around the clock, not just business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Plans & Pricing",
+    "title": "Microsoft 365 Enterprise E5 Pricing",
+    "text": "E5 is licensed per user per month with annual billing commitment and no user cap. Contact us for current pricing — Enterprise agreement terms and existing licensing commitments affect the effective rate, so we don't publish a flat number here.",
+    "plans": [
+      {
+        "name": "Enterprise E3",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "No user cap, full desktop apps, DLP, and unlimited archiving",
+        "features": ["No user cap", "Data Loss Prevention", "Azure Information Protection P1", "See our E3 deep-dive page"],
+        "cta": { "text": "See Enterprise E3", "href": "microsoft-365-enterprise-e3.html" }
+      },
+      {
+        "name": "Enterprise E5",
+        "price": "Contact Us",
+        "period": "user/month",
+        "desc": "Everything in E3, plus advanced threat protection and premium compliance",
+        "features": ["Defender for Office 365 & Endpoint P2", "Insider Risk Management", "eDiscovery Premium", "Entra ID P2 with PIM & Access Reviews"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Talk to Us", "href": "#contact" }
+      },
+      {
+        "name": "Business Premium",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "For organizations under 300 users needing baseline security",
+        "features": ["Capped at 300 users", "Intune & Defender for Business", "Entra ID P1", "See our Business Premium deep-dive page"],
+        "cta": { "text": "See Business Premium", "href": "microsoft-365-business-premium.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Enterprise E5 Clients Have Achieved",
+    "items": [
+      { "value": "P2", "label": "Defender Suite Fully Configured" },
+      { "value": "100%", "label": "Admin Roles Under PIM Time-Bound Access" },
+      { "value": "0", "label": "Unmonitored Insider Risk Alerts" },
+      { "value": "24/7", "label": "Security & Compliance Support" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Advanced Security & Compliance Tools in Enterprise E5",
+    "items": [
+      { "icon": "fas fa-shield-virus", "text": "Defender for Office 365 P2" },
+      { "icon": "fas fa-laptop-medical", "text": "Defender for Endpoint P2" },
+      { "icon": "fas fa-user-secret", "text": "Defender for Identity" },
+      { "icon": "fas fa-cloud-download-alt", "text": "Defender for Cloud Apps" },
+      { "icon": "fas fa-key", "text": "Entra ID P2 & PIM" },
+      { "icon": "fas fa-search-plus", "text": "eDiscovery Premium" },
+      { "icon": "fas fa-chart-bar", "text": "Power BI Pro" },
+      { "icon": "fas fa-phone-alt", "text": "Teams Phone Ready" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Regulated Organizations Choose TechBliss for E5 Rollouts",
+    "text": "E5's biggest risk is being licensed and half-configured — Defender P2 running in default mode, Insider Risk policies never tuned, PIM never enforced. We've taken over E5 tenants where every one of these was true. Our rollout goes through every premium capability individually, with your legal, HR, and IT stakeholders involved in the policies that touch their areas.",
+    "cta": { "text": "Start Your E5 Rollout", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-shield-virus", "title": "Defender Suite Actually Monitored", "text": "Office 365, Endpoint, Identity, and Cloud Apps alerts routed and reviewed, not left in a dashboard no one checks." },
+      { "icon": "fas fa-user-secret", "title": "Insider Risk Policies With Stakeholder Sign-Off", "text": "Built with legal and HR involved, so policies are enforceable and not just technically switched on." },
+      { "icon": "fas fa-search-plus", "title": "eDiscovery Ready Before You Need It", "text": "Legal hold and search configured proactively, not scrambled together after a litigation notice arrives." },
+      { "icon": "fas fa-key", "title": "PIM Enforced, Not Just Licensed", "text": "Admin roles genuinely time-bound with recurring access reviews scheduled and followed up on." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "In-person support available across Delhi NCR, Noida, and Ghaziabad." },
+      { "icon": "fas fa-user-tie", "title": "Dedicated Security-Aware Contact", "text": "One contact who understands your compliance obligations, not a rotating support queue." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Enterprise E5 Rollout Process",
+    "steps": [
+      { "title": "Security & Compliance Assessment", "text": "We review your regulatory obligations and existing E3 configuration to identify which E5 capabilities matter most." },
+      { "title": "Defender Suite Configuration", "text": "Office 365, Endpoint, Identity, and Cloud Apps Defender products configured and integrated, with alert routing agreed on upfront." },
+      { "title": "Insider Risk, eDiscovery & PIM Setup", "text": "Policies built with legal, HR, and IT stakeholders, then enforced rather than left at default." },
+      { "title": "Training & Ongoing Support", "text": "Admin and staff training delivered, followed by 24/7 support for security alerts and compliance issues." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Rely on Enterprise E5",
+    "items": [
+      { "icon": "fas fa-university", "text": "Banking & Financial Services" },
+      { "icon": "fas fa-hospital", "text": "Healthcare & Pharma" },
+      { "icon": "fas fa-balance-scale", "text": "Law Firms" },
+      { "icon": "fas fa-shield-alt", "text": "Government Contractors" },
+      { "icon": "fas fa-industry", "text": "Large Manufacturing" },
+      { "icon": "fas fa-building", "text": "Multi-National Enterprises" },
+      { "icon": "fas fa-graduation-cap", "text": "Higher Education" },
+      { "icon": "fas fa-briefcase", "text": "Professional & Consulting Services" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Enterprise E5 Rollouts",
+    "items": [
+      { "quote": "Our compliance team needed eDiscovery Premium ready before an audit, not during one. TechBliss had legal hold and search working within the timeline we gave them.", "name": "Kabir Sethi", "role": "General Counsel, Delhi NCR" },
+      { "quote": "Insider Risk Management flagged unusual file activity from an account before HR even opened an investigation. That single catch justified the E5 upgrade.", "name": "Meenal Kapoor", "role": "CISO, Financial Services Firm" },
+      { "quote": "PIM was licensed but never enforced under our old provider. TechBliss made every admin role time-bound and set up recurring access reviews we actually follow now.", "name": "Arjun Talwar", "role": "IT Head, Noida" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Microsoft 365 Enterprise E5",
+    "items": [
+      { "question": "What does E5 add on top of E3?", "answer": "E5 adds Defender for Office 365 P2, Defender for Endpoint P2, Defender for Identity, Defender for Cloud Apps, Attack Simulation Training, Entra ID P2 with PIM and Access Reviews, Insider Risk Management, Communication Compliance, eDiscovery Premium, Premium Audit, and Power BI Pro — none of which are included in E3." },
+      { "question": "Is E5 the highest Microsoft 365 tier?", "answer": "For practical purposes, yes — E5 is the top tier for feature coverage in our current comparison, matching the highest enterprise tier available." },
+      { "question": "Do we need E5, or is E3 enough?", "answer": "If your organization has specific regulatory eDiscovery requirements, handles sensitive data at scale, or needs advanced threat detection beyond standard anti-phishing, E5 is worth the upgrade. Otherwise E3 may cover your needs without paying for unused capability — we assess this honestly before recommending either." },
+      { "question": "Can you upgrade our existing E3 tenant to E5?", "answer": "Yes, we handle the license upgrade and configure the additional Defender, compliance, and identity features without requiring a full re-migration." },
+      { "question": "How much does Microsoft 365 Enterprise E5 cost?", "answer": "E5 is licensed per user per month with annual billing commitment. Contact us for current pricing, since enterprise agreement terms and existing commitments affect the effective rate." },
+      { "question": "Does E5 include Power BI Pro?", "answer": "Yes, Power BI Pro is bundled into E5, whereas it is not included in E3 or Business Premium." },
+      { "question": "What is Insider Risk Management and do we need it configured beyond licensing?", "answer": "It's a compliance tool that flags risky internal behavior like mass downloads before resignation. Yes — it requires policy configuration with legal and HR input to be enforceable, not just default settings." },
+      { "question": "Do you configure eDiscovery Premium, or just enable the license?", "answer": "We fully configure legal hold, advanced search, and analytics with your legal team's input, not just flip the license on." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to License and Configure Enterprise E5?",
+    "text": "Get a free assessment of your organization's E5 licensing and advanced security configuration — no obligation, just a clear plan.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Our Other Microsoft 365 Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "M365 Full Plan Comparison", "href": "m365-comparison.html" },
+      { "icon": "fab fa-microsoft", "text": "Microsoft 365 Overview", "href": "microsoft-365.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Premium Deep Dive", "href": "microsoft-365-business-premium.html" },
+      { "icon": "fas fa-building", "text": "Enterprise E3 Deep Dive", "href": "microsoft-365-enterprise-e3.html" },
+      { "icon": "fab fa-google", "text": "Google Workspace Reseller", "href": "google-workspace-reseller.html" },
+      { "icon": "fas fa-cogs", "text": "Cloud & Business Automation", "href": "cloud-business-automation.html" }
+    ]
+  }
+}

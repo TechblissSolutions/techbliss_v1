@@ -1,0 +1,46 @@
+{
+  "name": "E-Commerce Marketing",
+  "containerId": "ecommerce-marketing-container",
+  "image": "assets/img/products/ecommerce-marketing.jpeg",
+  "overview": "Online stores have a marketing problem most other businesses don't: the majority of shopping carts get abandoned before checkout, and a huge share of a store's product catalog probably isn't showing up correctly in Google Shopping feeds at all. We set up product feed optimization so listings actually surface in shopping results, and build abandoned-cart recovery sequences (email and SMS) that bring a meaningful share of those lost carts back to complete the purchase.",
+  "additionalInfo": "Retention costs less than new-customer acquisition, and it's the piece store owners chasing growth tend to under-invest in — repeat-purchase email flows and post-purchase follow-up keep existing customers coming back instead of treating every sale as a one-time transaction.",
+  "keyBenefits": [
+    "Increased Online Sales – Drive conversions through strategic marketing",
+    "Targeted Advertising – Reach potential customers with data-driven ads",
+    "SEO Optimization – Improve product visibility on search engines",
+    "Customer Retention – Build long-term relationships with personalized campaigns"
+  ],
+  "keyFeatures": [
+    "Google Shopping & Paid Ads Management",
+    "SEO & Product Listing Optimization",
+    "Social Media Advertising & Influencer Marketing",
+    "Email & SMS Marketing Campaigns",
+    "24/7 Analytics Tracking & Performance Optimization"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Data-Driven eCommerce Growth",
+      "text": "Leverage analytics and insights to scale your online store effectively."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "24/7 Campaign Optimization",
+      "text": "Continuously monitor and refine marketing efforts for maximum ROI."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does eCommerce marketing help my online store?",
+      "answer": "It closes the two biggest revenue gaps most stores have — products that aren't visible in shopping results, and shoppers who add to cart but never complete checkout."
+    },
+    {
+      "question": "Which platforms do you advertise on?",
+      "answer": "Google Shopping, Meta, and Amazon, depending on where your specific product category gets found and purchased."
+    },
+    {
+      "question": "Can you help with abandoned cart recovery?",
+      "answer": "Yes — automated email and SMS sequences follow up on abandoned carts, timed to reach shoppers while the purchase is still fresh in mind rather than days later."
+    }
+  ]
+}

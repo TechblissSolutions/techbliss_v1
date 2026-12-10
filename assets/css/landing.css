@@ -1,0 +1,663 @@
+/* Shared styles for the enterprise landing-page series (Google Workspace Reseller,
+   Digital Marketing Agency, AI Automation Agency, etc). Reuses TechBliss theme
+   variables (--theme-color, --title-color, --body-color, --smoke-color, --title-font,
+   --body-font) plus the site's real accent orange (#c97400, used on the homepage hero)
+   so these pages match the rest of the site without redesigning it. */
+
+:root {
+  --landing-accent: #c97400;
+}
+
+.bg-smoke { background-color: var(--smoke-color3); }
+
+/* Sleeker nav on the landing-page series only — the theme default (80px logo,
+   15px top/bottom padding) reads as bulky for these denser, content-heavy pages. */
+.header-logo { padding-top: 8px; padding-bottom: 8px; }
+.header-logo img { max-height: 46px; }
+
+/* Real TechBliss photo-banner hero (same breadcumb-wrapper + data-bg-src pattern as
+   every other inner page) with a dark scrim so the richer hero copy stays readable,
+   instead of a flat corporate gradient block. */
+.landing-hero {
+  /* This element also carries the shared .breadcumb-wrapper class (style.min.css),
+     which sets its own fixed height/padding for plain inner-page banners — those
+     are neutralized here (height:auto, padding:0) so the fluid min-height/clamp()
+     values below are the only thing controlling this hero's size. */
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+  height: auto;
+  min-height: min(78vh, 640px);
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+.landing-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(8,14,28,0.9) 0%, rgba(8,14,28,0.8) 60%, rgba(8,14,28,0.68) 100%);
+  z-index: 1;
+}
+.landing-hero > .container { position: relative; z-index: 2; }
+/* The theme's header is position:absolute over the hero (header-absolute), so the
+   hero needs real top clearance or the nav overlaps the eyebrow badge/H1.
+   Fluid by design: clamp() ties padding/font-size to a mix of viewport width AND
+   height, so the hero keeps adjusting continuously at every screen size instead
+   of jumping at a couple of fixed breakpoints. min-height (not height) means the
+   box always grows to fit its content instead of clipping it on short screens. */
+.landing-hero .breadcumb-content {
+  text-align: left;
+  padding-top: clamp(70px, 10vh + 4vw, 160px);
+  padding-bottom: clamp(24px, 4vh + 2vw, 60px);
+}
+.landing-hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 50px; padding: 8px 18px; color: #fff; font-size: 14px; font-weight: 500;
+}
+.landing-hero-eyebrow i { color: var(--landing-accent); }
+.landing-hero .hero-title { color: #fff; font-size: clamp(26px, 2.6vw + 3vh, 50px); line-height: 1.22; letter-spacing: -0.5px; margin-top: clamp(10px, 2vh, 20px); }
+.landing-hero .hero-title .landing-accent-text { color: var(--landing-accent); }
+.landing-hero p { color: rgba(255,255,255,0.85); font-size: clamp(14.5px, 1vw + 1vh, 17.5px); max-width: 540px; }
+
+/* Soft downward scroll cue under the hero copy, only where there's room for it */
+.landing-hero .breadcumb-content::after {
+  content: '';
+  display: none;
+}
+@media (min-width: 992px) {
+  .landing-scroll-cue {
+    position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%);
+    color: rgba(255,255,255,0.55); font-size: 20px; z-index: 2;
+    animation: landingScrollCue 1.8s ease-in-out infinite;
+  }
+}
+.landing-scroll-cue { display: none; }
+@media (min-width: 992px) { .landing-scroll-cue { display: block; } }
+@keyframes landingScrollCue {
+  0%, 100% { transform: translateX(-50%) translateY(0); opacity: 0.4; }
+  50% { transform: translateX(-50%) translateY(8px); opacity: 0.9; }
+}
+
+.landing-trust-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+.landing-trust-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.16);
+  border-radius: 50px; padding: 8px 16px; font-size: 13px; color: #fff; font-weight: 500;
+}
+.landing-trust-badge i { color: var(--landing-accent); }
+
+/* Only ever used on the dark hero/CTA backgrounds — theme's own transparent white-outline button */
+.th-btn.style2 { color: #fff; }
+.th-btn.style2:hover { color: var(--title-color); }
+
+/* 3D floating stat-card cluster — replaces the flat glass panel. A perspective
+   stage holds a spinning accent ring behind a grid of cards that tilt toward the
+   cursor (see lrInitHero3D in landing-render.js) and idle-float when there's no
+   pointer (touch devices), each pushed to its own depth via translateZ(--depth). */
+.landing-3d-stage {
+  position: relative;
+  height: clamp(220px, 30vh + 10vw, 380px);
+  perspective: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.landing-3d-stage::before {
+  content: '';
+  position: absolute;
+  width: clamp(200px, 26vh + 8vw, 340px); height: clamp(200px, 26vh + 8vw, 340px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,116,0,0.35) 0%, rgba(0,139,222,0.18) 45%, transparent 72%);
+  filter: blur(6px);
+}
+.landing-3d-ring {
+  position: absolute;
+  width: clamp(170px, 23vh + 7vw, 300px); height: clamp(170px, 23vh + 7vw, 300px);
+  border-radius: 50%;
+  border: 2px dashed rgba(255,255,255,0.18);
+  animation: landingRingSpin 18s linear infinite;
+}
+.landing-3d-ring::before {
+  content: '';
+  position: absolute; inset: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(201,116,0,0.35);
+}
+@keyframes landingRingSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+.landing-3d-cluster {
+  position: relative;
+  width: 100%; height: 100%;
+  max-width: 340px;
+  transform-style: preserve-3d;
+  transition: transform 0.2s ease-out;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-content: center;
+}
+.landing-3d-card {
+  transform: translateZ(var(--depth, 20px));
+  background: rgba(255,255,255,0.97);
+  border-radius: 16px;
+  padding: 22px 14px;
+  text-align: center;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+  animation: landingCardFloat 5s ease-in-out infinite;
+  animation-delay: calc(var(--depth, 20px) * -0.03s);
+}
+.landing-3d-card:nth-child(2n) { animation-direction: alternate-reverse; }
+@keyframes landingCardFloat {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -8px; }
+}
+.landing-3d-num { font-family: var(--title-font); font-size: clamp(20px, 2vh + 1vw, 28px); font-weight: 700; color: var(--theme-color); }
+.landing-3d-label { font-size: clamp(10.5px, 1vh + 0.4vw, 12px); color: var(--body-color); margin-top: 4px; line-height: 1.4; }
+
+@media (max-width: 991px) {
+  .landing-3d-stage { margin-top: 20px; }
+}
+
+.landing-intro-card {
+  background: #fff; border: 1px solid var(--th-border-color); border-radius: 16px;
+  padding: 30px 26px; height: 100%; transition: 0.3s;
+}
+.landing-intro-card:hover { transform: translateY(-4px); box-shadow: 0 8px 40px rgba(0,0,0,0.08); }
+.landing-intro-icon { font-size: 34px; color: var(--theme-color); margin-bottom: 14px; }
+
+.landing-service-card { position: relative; }
+.landing-service-num {
+  position: absolute; top: 18px; right: 22px; font-size: 34px; font-weight: 700;
+  color: var(--smoke-color2); font-family: var(--title-font);
+}
+.landing-service-icon {
+  width: 60px; height: 60px; border-radius: 50%; background: var(--smoke-color2);
+  display: flex; align-items: center; justify-content: center; font-size: 26px;
+  color: var(--theme-color); margin-bottom: 16px;
+}
+
+/* Pricing cards */
+.landing-price-card {
+  background: #fff; border: 1px solid var(--th-border-color); border-radius: 18px;
+  padding: 34px 26px; height: 100%; text-align: center; position: relative; transition: 0.3s;
+}
+.landing-price-card:hover { transform: translateY(-4px); box-shadow: 0 10px 40px rgba(0,0,0,0.08); }
+.landing-price-card.is-featured {
+  border: 2px solid var(--theme-color); box-shadow: 0 10px 40px rgba(0,139,222,0.16);
+}
+.landing-price-badge {
+  position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+  background: var(--landing-accent); color: #fff; font-size: 12px; font-weight: 600;
+  padding: 6px 16px; border-radius: 50px; white-space: nowrap;
+}
+.landing-price-value {
+  font-family: var(--title-font); font-size: 36px; font-weight: 700; color: var(--theme-color);
+  margin: 14px 0 6px;
+}
+.landing-price-value span { font-size: 14px; font-weight: 400; color: var(--body-color); }
+.landing-price-desc { font-size: 13.5px; color: var(--body-color); margin-bottom: 18px; }
+.landing-price-features { list-style: none; margin: 0 0 24px; padding: 0; text-align: left; }
+.landing-price-features li { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; margin-bottom: 10px; color: var(--title-color); }
+.landing-price-features li i { color: var(--theme-color); margin-top: 3px; }
+
+.landing-why-item { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 18px; }
+.landing-why-icon {
+  width: 48px; height: 48px; min-width: 48px; border-radius: 12px; background: var(--smoke-color2);
+  display: flex; align-items: center; justify-content: center; font-size: 20px; color: var(--theme-color);
+}
+
+.landing-process-step { text-align: center; padding: 0 10px; }
+.landing-process-num {
+  width: 56px; height: 56px; border-radius: 50%; background: var(--theme-color); color: #fff;
+  font-size: 20px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 16px; font-family: var(--title-font);
+}
+
+.landing-industry-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.landing-industry-tag {
+  display: inline-flex; align-items: center; gap: 8px; background: #fff;
+  border: 1px solid var(--th-border-color); border-radius: 10px; padding: 12px 20px;
+  font-size: 14px; font-weight: 500; color: var(--title-color);
+}
+.landing-industry-tag i { color: var(--theme-color); }
+
+/* Achievement stats strip */
+.landing-achieve-box {
+  background: linear-gradient(135deg, var(--title-color), var(--theme-color));
+  border-radius: 16px; padding: 30px 16px; text-align: center; color: #fff; height: 100%;
+}
+.landing-achieve-num { font-family: var(--title-font); font-size: 38px; font-weight: 700; color: var(--landing-accent); }
+.landing-achieve-label { font-size: 14px; opacity: 0.9; margin-top: 6px; }
+
+/* Included-apps / tools strip */
+.landing-tool-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.landing-tool-badge {
+  display: inline-flex; align-items: center; gap: 10px; background: #fff;
+  border: 1px solid var(--th-border-color); border-radius: 10px; padding: 12px 20px;
+  font-size: 14px; font-weight: 500; color: var(--title-color); transition: 0.3s;
+}
+.landing-tool-badge:hover { border-color: var(--theme-color); background: var(--smoke-color3); }
+.landing-tool-badge i { color: var(--theme-color); font-size: 18px; }
+
+.landing-testi-card { height: 100%; }
+
+.landing-cta-section {
+  background: linear-gradient(135deg, var(--title-color), var(--theme-color));
+  border-radius: 24px; padding: 60px 40px;
+}
+
+/* Digisoft-style: compact fixed-height scroll box, pipe-separated links
+   wrapping across rows. Every item is a real clickable <a> (see lrRelated in
+   landing-render.js) pointing at an actual page for this product+type, so
+   there's nothing to click that 404s. */
+.landing-related-scroll {
+  max-height: 220px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 10px;
+}
+.landing-related-scroll::-webkit-scrollbar { width: 5px; }
+.landing-related-scroll::-webkit-scrollbar-track { background: transparent; }
+.landing-related-scroll::-webkit-scrollbar-thumb { background: var(--th-border-color); border-radius: 10px; }
+.landing-related-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 12px;
+}
+.landing-related-item {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--title-color);
+  white-space: nowrap;
+  padding: 0 14px;
+  position: relative;
+  transition: color 0.2s;
+}
+.landing-related-item i { color: var(--theme-color); margin-right: 6px; font-size: 12px; }
+.landing-related-item:hover { color: var(--theme-color); }
+.landing-related-item::after {
+  content: '|';
+  position: absolute;
+  right: -2px;
+  color: var(--th-border-color);
+}
+.landing-related-item:last-child::after { content: none; }
+@media (max-width: 575px) {
+  .landing-related-scroll { max-height: 260px; }
+  .landing-related-item { font-size: 12.5px; padding: 0 10px; }
+}
+
+@media (max-width: 575px) {
+  /* Mobile header collapses to just logo + hamburger, so it needs far less
+     top clearance than the full desktop nav — tighten the gap above the H1.
+     (Font-size/padding above this point are already fluid via clamp(), so
+     only the mobile-specific eyebrow/price/achieve tweaks stay as hard rules.) */
+  .landing-hero-eyebrow { font-size: 12px; padding: 6px 14px; }
+  .landing-price-card { padding: 26px 20px; }
+  .landing-achieve-num { font-size: 30px; }
+}
+
+/* Footer link spacing — requested tweak, scoped to landing pages via landing.css
+   rather than the shared style.min.css so it doesn't affect the rest of the site. */
+.footer-widget.widget_archive a,
+.footer-widget.widget_categories a,
+.footer-widget.widget_meta a,
+.footer-widget.widget_nav_menu a,
+.footer-widget.widget_pages a {
+  padding: 0 0 0 20px;
+  min-height: auto;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Breathing room between the footer phone number and the social icons below it */
+.footer-widget .th-social { margin-top: 14px; }
+
+/* ============================================================
+   PILOT: google-workspace-reseller.html — Homepage-aligned
+   visual language. Scoped to #landing-google-workspace-reseller
+   so city pages (different container IDs) are unaffected.
+   Roll out to all landing pages by removing the ID prefix.
+   ============================================================ */
+
+/* --- Hero: mesh gradient replaces dark photo background --- */
+#landing-google-workspace-reseller .landing-hero {
+  background-image: none !important;
+  background-color: oklch(0.973 0.009 260);
+  min-height: min(92vh, 740px);
+}
+#landing-google-workspace-reseller .landing-hero::before {
+  background:
+    radial-gradient(60% 80% at 12% 15%,
+      color-mix(in oklab, oklch(0.6 0.16 245) 22%, transparent)),
+    radial-gradient(55% 65% at 88% 82%,
+      color-mix(in oklab, oklch(0.77 0.17 66) 18%, transparent)),
+    radial-gradient(40% 50% at 55% 48%,
+      color-mix(in oklab, oklch(0.43 0.15 258) 10%, transparent)),
+    linear-gradient(160deg, oklch(0.973 0.009 260) 0%, oklch(0.952 0.013 258) 100%);
+}
+
+#landing-google-workspace-reseller .landing-hero-eyebrow {
+  background: rgba(255,255,255,0.65);
+  border-color: color-mix(in oklab, oklch(0.6 0.16 245) 25%, transparent);
+  color: oklch(0.43 0.15 258);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+#landing-google-workspace-reseller .landing-hero-eyebrow i { color: oklch(0.6 0.16 245); }
+
+#landing-google-workspace-reseller .landing-hero .hero-title { color: oklch(0.22 0.05 270); }
+#landing-google-workspace-reseller .landing-hero .hero-title .landing-accent-text {
+  background: linear-gradient(100deg, oklch(0.77 0.17 66), oklch(0.83 0.13 72));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+#landing-google-workspace-reseller .landing-hero p { color: oklch(0.4 0.06 265); }
+
+#landing-google-workspace-reseller .landing-trust-badge {
+  background: rgba(255,255,255,0.7);
+  border-color: color-mix(in oklab, oklch(0.6 0.16 245) 20%, transparent);
+  color: oklch(0.22 0.05 270);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+#landing-google-workspace-reseller .landing-trust-badge i { color: oklch(0.6 0.16 245); }
+
+#landing-google-workspace-reseller .landing-3d-num { color: oklch(0.6 0.16 245); }
+#landing-google-workspace-reseller .landing-3d-ring {
+  border-color: color-mix(in oklab, oklch(0.6 0.16 245) 30%, transparent);
+}
+#landing-google-workspace-reseller .landing-3d-ring::before {
+  border-color: color-mix(in oklab, oklch(0.77 0.17 66) 40%, transparent);
+}
+
+#landing-google-workspace-reseller .landing-hero .th-btn.style2 {
+  color: oklch(0.43 0.15 258);
+  border-color: color-mix(in oklab, oklch(0.43 0.15 258) 50%, transparent);
+}
+#landing-google-workspace-reseller .landing-hero .th-btn.style2:hover { color: oklch(0.22 0.05 270); }
+
+#landing-google-workspace-reseller .landing-scroll-cue {
+  color: color-mix(in oklab, oklch(0.43 0.15 258) 50%, transparent);
+}
+
+/* --- Intro cards: glassmorphism, matches homepage Bento grid --- */
+#landing-google-workspace-reseller .landing-intro-card {
+  background: rgba(255,255,255,0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid color-mix(in oklab, oklch(0.6 0.16 245) 15%, transparent);
+  box-shadow:
+    0 1px 2px color-mix(in oklab, oklch(0.43 0.15 258) 6%, transparent),
+    0 12px 32px -12px color-mix(in oklab, oklch(0.6 0.16 245) 22%, transparent);
+  border-radius: 20px;
+}
+#landing-google-workspace-reseller .landing-intro-card:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 1px 2px color-mix(in oklab, oklch(0.43 0.15 258) 8%, transparent),
+    0 20px 48px -16px color-mix(in oklab, oklch(0.6 0.16 245) 30%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #landing-google-workspace-reseller .landing-3d-card,
+  #landing-google-workspace-reseller .landing-3d-ring,
+  #landing-google-workspace-reseller .landing-scroll-cue { animation: none; }
+  #landing-google-workspace-reseller .landing-intro-card:hover { transform: none; }
+}
+
+/* ============================================================
+   PILOT continuation — services, pricing, why-choose, process,
+   achievements, testimonials, FAQ, CTA, related.
+   All scoped to #landing-google-workspace-reseller.
+   ============================================================ */
+
+/* --- Services section: remove dark photo bg, use light surface --- */
+#landing-google-workspace-reseller .th-radius2[data-bg-src] {
+  background-image: none !important;
+  background-color: oklch(0.955 0.013 258);
+}
+#landing-google-workspace-reseller .th-radius2[data-bg-src] .sub-title,
+#landing-google-workspace-reseller .th-radius2[data-bg-src] .sec-title { color: oklch(0.22 0.05 270); }
+#landing-google-workspace-reseller .service_box {
+  background: rgba(255,255,255,0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid color-mix(in oklab, oklch(0.6 0.16 245) 15%, transparent);
+  border-radius: 20px;
+  box-shadow: 0 1px 2px color-mix(in oklab, oklch(0.43 0.15 258) 5%, transparent),
+              0 8px 24px -8px color-mix(in oklab, oklch(0.6 0.16 245) 18%, transparent);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+#landing-google-workspace-reseller .service_box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1px 2px color-mix(in oklab, oklch(0.43 0.15 258) 8%, transparent),
+              0 20px 40px -12px color-mix(in oklab, oklch(0.6 0.16 245) 28%, transparent);
+}
+#landing-google-workspace-reseller .landing-service-num { color: color-mix(in oklab, oklch(0.6 0.16 245) 18%, transparent); }
+#landing-google-workspace-reseller .landing-service-icon {
+  background: color-mix(in oklab, oklch(0.6 0.16 245) 10%, transparent);
+  color: oklch(0.6 0.16 245);
+}
+
+/* --- Pricing cards: featured = blue accent ring --- */
+#landing-google-workspace-reseller .landing-price-card {
+  border-radius: 20px;
+  box-shadow: 0 1px 2px color-mix(in oklab, oklch(0.43 0.15 258) 5%, transparent),
+              0 8px 24px -8px color-mix(in oklab, oklch(0.6 0.16 245) 15%, transparent);
+}
+#landing-google-workspace-reseller .landing-price-card.is-featured {
+  border-color: oklch(0.6 0.16 245);
+  box-shadow: 0 0 0 1px oklch(0.6 0.16 245),
+              0 20px 48px -12px color-mix(in oklab, oklch(0.6 0.16 245) 30%, transparent);
+}
+#landing-google-workspace-reseller .landing-price-badge {
+  background: linear-gradient(100deg, oklch(0.77 0.17 66), oklch(0.83 0.13 72));
+}
+#landing-google-workspace-reseller .landing-price-value { color: oklch(0.6 0.16 245); }
+#landing-google-workspace-reseller .landing-price-features li i { color: oklch(0.6 0.16 245); }
+
+/* --- Why Choose: two-column checklist with blue icons --- */
+#landing-google-workspace-reseller .landing-why-icon { color: oklch(0.6 0.16 245); font-size: 22px; }
+#landing-google-workspace-reseller .landing-why-item {
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in oklab, oklch(0.6 0.16 245) 12%, transparent);
+  background: rgba(255,255,255,0.65);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  margin-bottom: 12px;
+  gap: 14px;
+}
+
+/* --- Industries: pill tags matching homepage chip style --- */
+#landing-google-workspace-reseller .landing-industry-tag {
+  border: 1px solid color-mix(in oklab, oklch(0.6 0.16 245) 25%, transparent);
+  background: rgba(255,255,255,0.7);
+  color: oklch(0.43 0.15 258);
+  border-radius: 50px;
+  padding: 8px 18px;
+  font-size: 13.5px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 4px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: background 0.2s, transform 0.2s;
+}
+#landing-google-workspace-reseller .landing-industry-tag:hover {
+  background: color-mix(in oklab, oklch(0.6 0.16 245) 10%, rgba(255,255,255,0.9));
+  transform: translateY(-2px);
+}
+#landing-google-workspace-reseller .landing-industry-tag i { color: oklch(0.6 0.16 245); }
+
+/* --- Process steps: amber large number, glassmorphism card --- */
+#landing-google-workspace-reseller .landing-process-step {
+  background: rgba(255,255,255,0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid color-mix(in oklab, oklch(0.6 0.16 245) 15%, transparent);
+  border-radius: 20px;
+  padding: 32px 24px;
+  height: 100%;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+#landing-google-workspace-reseller .landing-process-step:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px -12px color-mix(in oklab, oklch(0.6 0.16 245) 25%, transparent);
+}
+#landing-google-workspace-reseller .landing-process-num {
+  font-family: var(--title-font, "Barlow", sans-serif);
+  font-size: clamp(32px, 3vw, 48px);
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 12px;
+  background: linear-gradient(100deg, oklch(0.77 0.17 66), oklch(0.83 0.13 72));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* --- Achievements: bold blue numbers, clean grid on surface --- */
+#landing-google-workspace-reseller .landing-achieve-box {
+  text-align: center;
+  padding: 28px 20px;
+  background: rgba(255,255,255,0.72);
+  border: 1px solid color-mix(in oklab, oklch(0.6 0.16 245) 15%, transparent);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+#landing-google-workspace-reseller .landing-achieve-num {
+  font-size: clamp(32px, 3.5vw, 48px);
+  font-weight: 800;
+  color: oklch(0.6 0.16 245);
+  font-family: var(--title-font, "Barlow", sans-serif);
+  line-height: 1.1;
+}
+#landing-google-workspace-reseller .landing-achieve-label {
+  font-size: 13.5px;
+  color: oklch(0.43 0.15 258);
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* --- Tools/apps icon strip: pill tags --- */
+#landing-google-workspace-reseller .landing-tool-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.72);
+  border: 1px solid color-mix(in oklab, oklch(0.6 0.16 245) 18%, transparent);
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: oklch(0.43 0.15 258);
+  margin: 5px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background 0.2s, transform 0.2s;
+}
+#landing-google-workspace-reseller .landing-tool-badge:hover {
+  background: color-mix(in oklab, oklch(0.6 0.16 245) 10%, rgba(255,255,255,0.9));
+  transform: translateY(-2px);
+}
+#landing-google-workspace-reseller .landing-tool-badge i { color: oklch(0.6 0.16 245); font-size: 18px; }
+
+/* --- Testimonials: glassmorphism cards on gradient bg (keep section dark) --- */
+#landing-google-workspace-reseller .landing-testi-card.testi-grid {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+}
+#landing-google-workspace-reseller .landing-testi-card .testi-grid_text { color: rgba(255,255,255,0.9); }
+#landing-google-workspace-reseller .landing-testi-card .box-title { color: #fff; }
+#landing-google-workspace-reseller .landing-testi-card .testi-grid_desig { color: oklch(0.77 0.17 66); }
+
+/* --- FAQ accordion: clean homepage Faq style --- */
+#landing-google-workspace-reseller .accordion-card.style2 {
+  border: 1px solid color-mix(in oklab, oklch(0.6 0.16 245) 15%, transparent);
+  border-radius: 14px;
+  margin-bottom: 10px;
+  background: rgba(255,255,255,0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  overflow: hidden;
+}
+#landing-google-workspace-reseller .accordion-card.style2.active,
+#landing-google-workspace-reseller .accordion-card.style2:has(.accordion-button:not(.collapsed)) {
+  border-color: oklch(0.6 0.16 245);
+  box-shadow: 0 4px 20px -4px color-mix(in oklab, oklch(0.6 0.16 245) 20%, transparent);
+}
+#landing-google-workspace-reseller .accordion-button { font-weight: 600; color: oklch(0.22 0.05 270); }
+#landing-google-workspace-reseller .accordion-button:not(.collapsed) { color: oklch(0.6 0.16 245); background: rgba(255,255,255,0.9); }
+#landing-google-workspace-reseller .faq-text { color: oklch(0.4 0.06 265); line-height: 1.7; }
+
+/* --- CTA section: homepage-style amber/blue gradient panel --- */
+#landing-google-workspace-reseller .landing-cta-section {
+  background: var(--gradient-panel,
+    radial-gradient(60% 80% at 15% 20%, color-mix(in oklab, oklch(0.6 0.16 245) 85%, transparent), transparent),
+    radial-gradient(50% 70% at 90% 80%, color-mix(in oklab, oklch(0.77 0.17 66) 70%, transparent), transparent),
+    linear-gradient(135deg, oklch(0.43 0.15 258), oklch(0.32 0.12 262)));
+  border-radius: 24px;
+  padding: clamp(40px, 6vw, 80px) clamp(24px, 5vw, 80px);
+}
+/* sec-title.text-white already white — ensure amber gradient overrides for the main title */
+#landing-google-workspace-reseller .landing-cta-section .sec-title.text-white {
+  background: linear-gradient(100deg, #fff 60%, oklch(0.83 0.13 72));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: clamp(22px, 2.4vw, 36px);
+}
+
+/* --- Related links scroll: homepage chip style --- */
+#landing-google-workspace-reseller .landing-related-item {
+  border: 1px solid color-mix(in oklab, oklch(0.6 0.16 245) 20%, transparent);
+  background: rgba(255,255,255,0.7);
+  color: oklch(0.43 0.15 258);
+  border-radius: 50px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background 0.2s, transform 0.2s;
+}
+#landing-google-workspace-reseller .landing-related-item:hover {
+  background: color-mix(in oklab, oklch(0.6 0.16 245) 10%, rgba(255,255,255,0.95));
+  transform: translateY(-2px);
+  color: oklch(0.6 0.16 245);
+}
+#landing-google-workspace-reseller .landing-related-item i { color: oklch(0.6 0.16 245); }
+
+/* --- Section heading accent: sub-title matches homepage Eyebrow --- */
+#landing-google-workspace-reseller .sub-title {
+  color: oklch(0.6 0.16 245) !important;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 12px !important;
+}
+
+/* Reduced motion: disable all pilot transitions/transforms */
+@media (prefers-reduced-motion: reduce) {
+  #landing-google-workspace-reseller .service_box,
+  #landing-google-workspace-reseller .landing-process-step,
+  #landing-google-workspace-reseller .landing-industry-tag,
+  #landing-google-workspace-reseller .landing-tool-badge,
+  #landing-google-workspace-reseller .landing-related-item { transition: none; }
+  #landing-google-workspace-reseller .service_box:hover,
+  #landing-google-workspace-reseller .landing-process-step:hover,
+  #landing-google-workspace-reseller .landing-industry-tag:hover,
+  #landing-google-workspace-reseller .landing-tool-badge:hover,
+  #landing-google-workspace-reseller .landing-related-item:hover { transform: none; }
+}

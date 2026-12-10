@@ -1,0 +1,191 @@
+﻿{
+  "hero": {
+    "bgImage": "/assets/img/gallery/service_bg_18.jpg",
+    "badgeIcon": "fab fa-microsoft",
+    "eyebrow": "Microsoft 365 Business Standard",
+    "titleHtml": "Microsoft 365 Business Standard <span class=\"landing-accent-text\">Setup & Support</span> for Growing Teams",
+    "subheading": "Business Standard adds fully installed desktop Office apps — Word, Excel, PowerPoint, Outlook, plus Access and Clipchamp on Windows and Microsoft Loop — on top of everything in Business Basic, still capped at 300 users. It's the tier for teams that have outgrown browser-only Office but don't yet need Intune device management or Defender for Business. TechBliss configures it correctly and supports it after go-live.",
+    "trustBadges": [
+      { "icon": "fas fa-file-word", "text": "Full Desktop Office Apps" },
+      { "icon": "fas fa-video", "text": "Teams With Meeting Recording" },
+      { "icon": "fas fa-headset", "text": "24/7 Support" },
+      { "icon": "fas fa-database", "text": "Access & Clipchamp Included" }
+    ],
+    "primaryCta": { "text": "Talk to a Licensing Expert", "href": "#contact", "icon": "fas fa-comments" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" },
+    "stats": [
+      { "value": "300", "label": "User License Cap on This Tier" },
+      { "value": "1TB", "label": "OneDrive Storage Per User" },
+      { "value": "24/7", "label": "Admin & Support Coverage" },
+      { "value": "NCR", "label": "Delhi, Noida & Ghaziabad Coverage" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Who This Tier Is For",
+    "title": "Why Growing Teams Move From Basic to Standard",
+    "text": "Business Basic covers a team that's fine working entirely in the browser. Business Standard exists for the moment that stops being enough — someone needs Excel's full desktop feature set for a complex model, a client expects a properly formatted Word document sent as an attachment rather than a web link, or the team wants Microsoft Loop for collaborative workspaces and Clipchamp for quick video edits. Standard installs the full desktop versions of Word, Excel, PowerPoint, and Outlook on up to five devices per user, adds Access for Windows-based database work, and keeps the same 300-user cap and Teams/SharePoint/OneDrive foundation as Basic. What it deliberately doesn't include is Intune device management, Defender for Business, or Entra ID P1 conditional access — those are Premium-tier features. We configure Standard so the desktop apps, licensing, and device activation all work cleanly across a team's laptops from day one.",
+    "cards": [
+      { "icon": "fas fa-file-word", "title": "Desktop Office Apps", "text": "Word, Excel, PowerPoint, and Outlook fully installed and activated across up to five devices per licensed user." },
+      { "icon": "fas fa-database", "title": "Access & Clipchamp", "text": "Access for Windows-based database applications and Clipchamp for quick video editing, both included at no extra license cost." },
+      { "icon": "fas fa-project-diagram", "title": "Microsoft Loop", "text": "Collaborative workspaces for teams that need shared, live-editing documents beyond a standard Word file." },
+      { "icon": "fas fa-life-ring", "title": "Support That Knows the Tier", "text": "Our team configures Standard daily and knows exactly where it stops — and when a client actually needs Premium instead." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Handle",
+    "title": "Microsoft 365 Business Standard Services We Provide",
+    "items": [
+      { "icon": "fas fa-shopping-cart", "title": "License Procurement", "text": "Business Standard seats provisioned under one invoice, sized against your actual headcount within the 300-user cap for this tier." },
+      { "icon": "fas fa-desktop", "title": "Desktop App Deployment", "text": "Word, Excel, PowerPoint, and Outlook installed and activated across your team's laptops and desktops, up to five devices per user." },
+      { "icon": "fas fa-exchange-alt", "title": "Mailbox & Data Migration", "text": "Exchange Online mailboxes, SharePoint, and OneDrive migrated from your current provider with mail flow validated before go-live." },
+      { "icon": "fas fa-video", "title": "Teams & Meeting Recording", "text": "Teams configured with meeting recording and channel structure that matches how your departments actually collaborate." },
+      { "icon": "fas fa-database", "title": "Access & Loop Rollout", "text": "Access database templates and Loop workspaces set up for teams that need them, not left unused after license activation." },
+      { "icon": "fas fa-headset", "title": "24/7 Technical Support", "text": "Locked accounts, activation failures, or Teams issues get a response around the clock, not just during business hours." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Plans & Pricing",
+    "title": "Microsoft 365 Business Standard Pricing",
+    "text": "Business Standard is licensed per user with a 300-user cap on this tier, billed monthly or annually. Below is our current starting price — final invoicing is sized to your exact headcount and any annual commitment terms.",
+    "plans": [
+      {
+        "name": "Business Basic",
+        "price": "₹167",
+        "period": "user/month",
+        "desc": "Web and mobile Office apps with Exchange, Teams, and SharePoint",
+        "features": ["Web & mobile Office apps only", "Exchange Online mailbox", "Teams chat & meetings", "See our Basic deep-dive page"],
+        "cta": { "text": "See Business Basic", "href": "microsoft-365-business-basic.html" }
+      },
+      {
+        "name": "Business Standard",
+        "price": "₹843",
+        "period": "user/month",
+        "desc": "Fully installed desktop Office apps for teams that need them",
+        "features": ["Desktop Word, Excel, PowerPoint, Outlook", "Access & Clipchamp (Windows)", "Microsoft Loop", "1TB OneDrive per user", "Capped at 300 users"],
+        "featured": true,
+        "featuredLabel": "This Plan",
+        "cta": { "text": "Talk to Us", "href": "#contact" }
+      },
+      {
+        "name": "Business Premium",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "Everything in Standard, plus Intune, Defender, and Entra ID P1",
+        "features": ["Intune device management", "Defender for Business", "Entra ID P1 conditional access", "See our Premium deep-dive page"],
+        "cta": { "text": "See Business Premium", "href": "microsoft-365-business-premium.html" }
+      },
+      {
+        "name": "Enterprise E3",
+        "price": "Contact Us",
+        "period": "",
+        "desc": "For organizations beyond the 300-user cap needing unlimited scale",
+        "features": ["No user cap", "Unlimited mailbox archiving", "Data Loss Prevention", "See our E3 deep-dive page"],
+        "cta": { "text": "See Enterprise E3", "href": "microsoft-365-enterprise-e3.html" }
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Track Record",
+    "title": "What Our Business Standard Clients Have Achieved",
+    "items": [
+      { "value": "500+", "label": "Desktop App Seats Activated" },
+      { "value": "24hr", "label": "Average Migration Turnaround" },
+      { "value": "0", "label": "Failed Device Activations After Rollout" },
+      { "value": "24/7", "label": "Support Response Availability" }
+    ]
+  },
+  "tools": {
+    "eyebrow": "What's Included",
+    "title": "Apps and Tools in Microsoft 365 Business Standard",
+    "items": [
+      { "icon": "fas fa-envelope", "text": "Exchange Online" },
+      { "icon": "fas fa-users", "text": "Microsoft Teams" },
+      { "icon": "fas fa-cloud", "text": "SharePoint & OneDrive" },
+      { "icon": "fas fa-file-word", "text": "Desktop Word, Excel, PowerPoint" },
+      { "icon": "fas fa-envelope-open-text", "text": "Desktop Outlook" },
+      { "icon": "fas fa-database", "text": "Access (Windows)" },
+      { "icon": "fas fa-video", "text": "Clipchamp Video Editor" },
+      { "icon": "fas fa-project-diagram", "text": "Microsoft Loop" }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Growing Teams Choose TechBliss for Standard Rollouts",
+    "text": "Desktop Office activation problems are the most common support ticket we see on this tier — a user signed into the wrong account, a device count silently maxed out, or Outlook stuck syncing after a migration. We handle activation and device management as part of rollout, not as a support ticket you open after something breaks.",
+    "cta": { "text": "Start Your Rollout", "href": "#contact" },
+    "items": [
+      { "icon": "fas fa-desktop", "title": "Clean Desktop Activation", "text": "Office installed and activated correctly across every device from day one, with device counts tracked so nobody gets locked out later." },
+      { "icon": "fas fa-exchange-alt", "title": "Zero-Loss Migration", "text": "Mailboxes, calendars, and files migrated from your current provider with mail flow validated before go-live." },
+      { "icon": "fas fa-video", "title": "Teams Configured to Match Your Team", "text": "Channels, recording settings, and permissions set up around how departments actually work, not a generic default." },
+      { "icon": "fas fa-clock", "title": "24/7 Support", "text": "Activation failures and lockouts get a response outside business hours too." },
+      { "icon": "fas fa-map-marker-alt", "title": "Based in East Delhi", "text": "In-person support available across Delhi NCR, Noida, and Ghaziabad, not just remote tickets." },
+      { "icon": "fas fa-arrow-up", "title": "Honest Upgrade Guidance", "text": "If your team's growth or compliance needs point to Premium, we'll say so before you overpay or undersecure." }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Our Business Standard Rollout Process",
+    "steps": [
+      { "title": "License & Cap Assessment", "text": "We confirm your headcount fits the 300-user cap and size licenses against actual desktop app needs." },
+      { "title": "Migration & Domain Setup", "text": "Mailboxes, SharePoint, and OneDrive migrated with DNS and mail flow validated before go-live." },
+      { "title": "Desktop App Deployment", "text": "Word, Excel, PowerPoint, and Outlook installed and activated across your team's devices." },
+      { "title": "Teams Rollout & Ongoing Support", "text": "Teams and Loop configured for real workflows, followed by 24/7 support for activation and account issues." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Serve",
+    "title": "Industries That Rely on Business Standard",
+    "items": [
+      { "icon": "fas fa-briefcase", "text": "Professional Services" },
+      { "icon": "fas fa-calculator", "text": "Accounting Firms" },
+      { "icon": "fas fa-home", "text": "Real Estate Agencies" },
+      { "icon": "fas fa-shopping-bag", "text": "E-commerce & Retail" },
+      { "icon": "fas fa-industry", "text": "Manufacturing SMBs" },
+      { "icon": "fas fa-building", "text": "Growing Startups" },
+      { "icon": "fas fa-graduation-cap", "text": "Training & Coaching Firms" },
+      { "icon": "fas fa-hand-holding-usd", "text": "Financial Advisory" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Feedback",
+    "title": "What Clients Say About Our Business Standard Rollouts",
+    "items": [
+      { "quote": "We'd outgrown the browser-only apps months before we called TechBliss. The desktop install rollout across our 30 laptops was done in a single afternoon.", "name": "Vikram Chaudhary", "role": "Operations Head, Noida" },
+      { "quote": "TechBliss migrated our old email provider over a weekend with zero downtime and every desktop app activated before Monday morning.", "name": "Meenal Joshi", "role": "Office Manager, Delhi NCR" },
+      { "quote": "They were honest that we didn't need Premium yet, which saved us money we put toward our next hire instead.", "name": "Arjun Sethi", "role": "Founder, Accounting Firm, Ghaziabad" }
+    ]
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions — Microsoft 365 Business Standard",
+    "items": [
+      { "question": "What does Business Standard include that Business Basic doesn't?", "answer": "Business Standard adds fully installed desktop versions of Word, Excel, PowerPoint, and Outlook across up to five devices per user, plus Access for Windows and Clipchamp for video editing and Microsoft Loop — none of which are included in Business Basic." },
+      { "question": "Is there a user limit on Business Standard?", "answer": "Yes, Business Standard is capped at 300 users per tenant, the same limit as Basic and Premium. Organizations beyond that should look at Enterprise E3 or E5." },
+      { "question": "Does Business Standard include Intune or Defender for Business?", "answer": "No, device management and advanced endpoint security are Business Premium features. If your team needs Intune enrollment or Defender for Business, we'll recommend Premium instead." },
+      { "question": "How much does Microsoft 365 Business Standard cost?", "answer": "Business Standard starts at ₹843 per user per month, billed monthly or annually. Final invoicing is sized to your exact headcount, and annual commitment terms can shift your effective rate slightly." },
+      { "question": "Can you migrate our existing email and files to Business Standard?", "answer": "Yes, we migrate mailboxes, calendars, SharePoint, and OneDrive files from your current provider and validate mail flow before your team's next working day." },
+      { "question": "How many devices can each user install desktop Office on?", "answer": "Each licensed user can install the desktop apps on up to five devices — PCs, Macs, tablets, and phones combined — and we track activation so nobody hits that limit unexpectedly." },
+      { "question": "What happens if our company grows past 300 users?", "answer": "We handle the transition to Enterprise E3 or E5 licensing, migrating your existing mailbox and Teams configuration rather than starting from scratch." },
+      { "question": "Is support included after the Business Standard setup?", "answer": "Yes, our service includes 24/7 support for activation failures, account lockouts, and Teams issues, not just support during initial rollout." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Move Your Team Onto Full Desktop Office Apps?",
+    "text": "Get a free assessment of your Business Standard licensing, migration, and desktop app rollout — no obligation, just a clear plan.",
+    "primaryCta": { "text": "Book a Free Assessment", "href": "#contact", "icon": "fas fa-calendar-check" },
+    "secondaryCta": { "text": "Compare All M365 Plans", "href": "m365-comparison.html", "icon": "fas fa-table" }
+  },
+  "related": {
+    "title": "Explore Our Other Microsoft 365 Services",
+    "items": [
+      { "icon": "fas fa-table", "text": "M365 Full Plan Comparison", "href": "m365-comparison.html" },
+      { "icon": "fab fa-microsoft", "text": "Microsoft 365 Overview", "href": "microsoft-365.html" },
+      { "icon": "fas fa-cloud", "text": "Business Basic Deep Dive", "href": "microsoft-365-business-basic.html" },
+      { "icon": "fas fa-shield-alt", "text": "Business Premium Deep Dive", "href": "microsoft-365-business-premium.html" },
+      { "icon": "fas fa-building", "text": "Enterprise E3 Deep Dive", "href": "microsoft-365-enterprise-e3.html" },
+      { "icon": "fas fa-shield-virus", "text": "Enterprise E5 Deep Dive", "href": "microsoft-365-enterprise-e5.html" },
+      { "icon": "fas fa-user-clock", "text": "Frontline F1 Deep Dive", "href": "microsoft-365-frontline-f1.html" },
+      { "icon": "fas fa-user-shield", "text": "Frontline F3 Deep Dive", "href": "microsoft-365-frontline-f3.html" },
+      { "icon": "fas fa-layer-group", "text": "Enterprise E1 Deep Dive", "href": "microsoft-365-enterprise-e1.html" }
+    ]
+  }
+}

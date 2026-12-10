@@ -1,0 +1,47 @@
+{
+  "name": "Cloud Telephony",
+  "containerId": "cloud-telephony-container",
+  "image": "assets/img/products/cloud-telephony.jpeg",
+  "overview": "A physical PBX box in a server room is exactly the kind of infrastructure that becomes a liability the moment a team goes remote or hybrid — cloud telephony replaces it with a virtual phone system that works the same whether someone's in the office or on their phone at home. We set up virtual numbers, IVR call routing, and call recording, connected to your CRM so incoming calls automatically pull up the right customer record instead of an agent starting from scratch on every call.",
+  "additionalInfo": "Call analytics matter more than most businesses initially realize — knowing which calls are getting missed, how long customers wait on hold, and which agents handle the highest volume turns phone support from a black box into something you can actually manage and improve.",
+  "keyBenefits": [
+    "Cost-Effective – Reduce infrastructure costs with cloud-based communication.",
+    "Scalability – Easily scale up or down based on business needs.",
+    "AI-Powered Call Analytics – Gain insights for improved call performance.",
+    "Seamless CRM Integration – Connect with CRM for enhanced customer interactions.",
+    "Anywhere Access – Make and receive calls from any location via the cloud."
+  ],
+  "keyFeatures": [
+    "Virtual Number & IVR Solutions",
+    "VoIP & SIP Trunking for Business Calls",
+    "Call Forwarding, Recording & Analytics",
+    "AI-Powered Call Insights & Monitoring",
+    "CRM & Helpdesk Integration"
+  ],
+  "benefitsWithProduct": [
+    {
+      "icon": "assets/img/icon/service_feature_1.svg",
+      "title": "Seamless Connectivity",
+      "text": "Ensure uninterrupted business communication with cloud-based calling solutions."
+    },
+    {
+      "icon": "assets/img/icon/service_feature_2.svg",
+      "title": "Intelligent Call Management",
+      "text": "Automate call routing, track performance, and improve response times with AI."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is Cloud Telephony, and how does it work?",
+      "answer": "It's a phone system that runs over the internet instead of physical phone lines — calls are routed, recorded, and managed through software rather than hardware sitting in your office."
+    },
+    {
+      "question": "Can I integrate cloud telephony with my CRM?",
+      "answer": "Yes — Zoho, Salesforce, and similar CRMs connect directly, so incoming calls surface the caller's existing record automatically."
+    },
+    {
+      "question": "Is Cloud Telephony suitable for remote teams?",
+      "answer": "Yes, that's actually one of the strongest use cases — calls work identically whether an employee is in the office or working from home, on any device with an internet connection."
+    }
+  ]
+}
